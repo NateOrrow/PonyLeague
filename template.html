@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PonyLeague Weekly</title>
+<meta name="claude:search" content="A weekly round-up page for a ten-team fantasy football league. Shows the week's scoreboard with captain bonuses, two championship tables (points for, and record) each with a week-by-week race chart, weekly awards and next week's draft order. Styled like the back page of a sports newspaper.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE sports weekly, read on a phone in a group chat
+   IDEA the back page of a Monday sports paper: scoreboard, league table, notebook
+   PICTURE the scoreboard up top, then a gap-to-the-leader race chart across the full width
+   COLOUR white paper, near-black ink, scoreboard band in ink, red #d7261e for the leader and winners, slate for support
+   TYPE Barlow Condensed for headlines and scores, Inter for text
+   LAYOUT laptop: headline strip, scoreboard left with table right, chart full width, notes in three columns; phone: one column in that order */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111416);--ink:light-dark(#111,#eceff1);--mute:light-dark(#5d6468,#9aa3a8);--rule:light-dark(#d9dde0,#2c3236);--red:light-dark(#d7261e,#ff5a4f);--slate:light-dark(#2b5d7d,#7fb3d3);--board:light-dark(#111,#05080a);--panel:light-dark(#f1f4f6,#1a1f22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(22px,3.5vw,48px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,.num,.tag{font-family:"Barlow Condensed","Arial Narrow",sans-serif}
+.mast{border-bottom:3px solid var(--ink);padding-block:14px}
+.mast .wrap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.tag{background:var(--red);color:#fff;font-weight:700;font-size:22px;padding:2px 10px;letter-spacing:.01em}
+.mast span{color:var(--mute);font-size:14px}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.01em;margin:18px 0 8px;text-wrap:balance;font-weight:700}
+.dek{font-size:17px;max-width:68ch;margin:0 0 4px;color:var(--ink)}
+.top{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+h2{font-size:26px;line-height:1.1;margin:0 0 10px;font-weight:700}
+.board{background:var(--board);color:#f4f4f4;padding:6px 16px}
+.game{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:4px 10px;padding:14px 0;border-bottom:1px solid #2d3337}
+.game:last-child{border-bottom:0}
+.sd{display:flex;flex-direction:column;gap:2px}.s1{text-align:right;align-items:flex-end}
+.hd{display:flex;align-items:center;gap:10px;margin-bottom:4px}.s1 .hd{flex-direction:row-reverse}
+.hd img,.av{width:44px;height:44px;border-radius:50%;flex:none;background:#2d3337;object-fit:cover}
+.mid{display:flex;flex-direction:column;align-items:center;gap:6px;padding-top:10px}.mg{font-size:13px;color:#a9b2b7;text-align:center;line-height:1.3}.mg b{color:#f4f4f4;font-weight:600}
+.wu{grid-column:1/-1;margin:10px 0 0;padding-top:10px;border-top:1px dashed #2d3337;font-size:14px;line-height:1.5;color:#d5dbde}
+.vs{font:600 13px Inter,sans-serif;color:#7d878c;border:1px solid #3a4246;border-radius:6px;padding:2px 7px}
+.tm{font-weight:600;line-height:1.25;text-wrap:balance}
+.meta{font-size:13px;color:#a9b2b7}
+.num{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:30px;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cap{font-size:13px;color:#a9b2b7;margin-top:4px}
+.note{grid-column:1/-1;font-size:13px;color:#cfd6da;text-align:center;border-top:1px dashed #2d3337;padding-top:8px;margin-top:6px}
+td .u{display:block;font-size:13px;color:var(--mute);font-weight:400}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th{font-size:13px;font-weight:600;color:var(--mute);text-align:right;padding:6px 6px;border-bottom:2px solid var(--ink)}
+td{padding:7px 6px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
+th:nth-child(2),td:nth-child(2){text-align:left}
+tr.lead td{font-weight:600}tr.lead td:nth-child(2){color:var(--red)}
+.mv{font-size:13px;width:2.2em}.up{color:#1f8a4c}.dn{color:var(--red)}
+.small{font-size:13px;color:var(--mute);margin:8px 0 0}
+.fig{position:relative;height:360px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Inter,system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.side-notes{display:grid;gap:28px}.side-notes>div{border-top:3px solid var(--ink);padding-top:10px}
+.ch{font-size:clamp(30px,4vw,40px);margin:0 0 4px}.find{margin:0 0 16px;font-size:17px;max-width:68ch}
+h3{font-size:17px;margin:28px 0 8px;font-weight:600}
+.champ .scroll{max-width:860px}
+.draftwrap{max-width:620px;margin-inline:0}
+@media(min-width:1000px){.draftwrap{margin-inline:auto 0;max-width:1240px}.draftwrap ol{columns:2;column-gap:40px}.draftwrap li{break-inside:avoid}}
+dl{margin:0}dt{font-size:13px;color:var(--mute);margin-top:12px}dd{margin:0;font-weight:500}
+ol{margin:0;padding:0;list-style:none}ol li{display:flex;gap:10px;padding:6px 0;border-bottom:1px solid var(--rule)}
+ol b{font-family:"Barlow Condensed",sans-serif;font-size:20px;width:1.6em;text-align:right;color:var(--slate)}
+ol span:last-child{margin-left:auto;color:var(--mute);font-variant-numeric:tabular-nums}
+footer{color:var(--mute);font-size:13px;border-top:1px solid var(--rule)}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.num{font-size:24px}.hd{gap:6px}.hd img,.av{width:34px;height:34px}.game{gap:4px 6px}.tm{font-size:15px}td:nth-child(2){white-space:normal}table{font-size:13px}th,td{padding:6px 4px}.hide{display:none}.fig{height:300px}}
+@media(prefers-reduced-motion:no-preference){.race path{stroke-dasharray:2000;stroke-dashoffset:2000;animation:draw 1.2s ease-out forwards}@keyframes draw{to{stroke-dashoffset:0}}}
+</style>
+</head>
+<body>
+<header class="band mast"><div class="wrap"><div class="tag">PonyLeague</div><span id="when">2026 season, week {{WEEK}}</span></div></header>
+<section class="band" style="padding-top:8px"><div class="wrap">
+  <h1 id="head">Week {{WEEK}}</h1>
+  <p class="dek" id="dek"></p>
+  <aside id="note" hidden style="border-left:4px solid var(--red);padding:4px 0 4px 14px;margin:16px 0 0;max-width:68ch"><b style="font-family:'Barlow Condensed',sans-serif;font-size:20px">From the commissioner</b><p style="margin:2px 0 0"></p></aside>
+  <div class="top" style="margin-top:22px">
+    <div><h2>Scoreboard</h2><div class="board" id="board"></div><p class="small">Total = team points plus the captain's points again. Closest game first. Positions are on the PonyLeague Championship table. Projections are Sleeper's, scored with league settings.</p></div>
+    <div class="side-notes"><div><h2>The notebook</h2><dl id="awards"></dl></div><div><h2>Captains</h2><dl id="caps"></dl></div></div>
+  </div>
+</div></section>
+<section class="band champ" style="background:var(--panel)"><div class="wrap">
+  <h2 class="ch">PonyLeague Championship</h2>
+  <p class="find" id="pts-find"></p>
+  <div class="scroll"><table id="tbl"><thead><tr><th></th><th>Team</th><th>PF</th><th>Gap</th><th>Avg</th><th class="hide">High</th><th class="hide">Week</th></tr></thead><tbody></tbody></table></div>
+  <p class="small">Ranked on points for. Arrow shows the move since last week.</p>
+  <h3>Points behind the leader, week by week</h3>
+  <div class="fig"><svg id="race" class="race" role="img" aria-label="Points behind the leader by week"></svg></div>
+</div></section>
+<section class="band champ"><div class="wrap">
+  <h2 class="ch">Record Championship</h2>
+  <p class="find" id="rec-find"></p>
+  <div class="scroll"><table id="rtbl"><thead><tr><th></th><th>Team</th><th>W-L</th><th>Win %</th><th>PD</th><th>GB</th><th class="hide">PF</th></tr></thead><tbody></tbody></table></div>
+  <p class="small">Ranked on win percentage, then points difference (PF minus PA), then points for. GB is games behind the leader.</p>
+  <h3>Games behind the leader, week by week</h3>
+  <div class="fig"><svg id="rrace" class="race" role="img" aria-label="Games behind the record leader by week"></svg></div>
+</div></section>
+<section class="band" style="background:var(--panel)"><div class="wrap draftwrap">
+  <div><h2>Next week's draft</h2><ol id="draft"></ol><p class="small">Lowest score this week picks first.</p></div>
+</div></section>
+<footer class="band"><div class="wrap">Scores from Sleeper, captains from the league sheet. All-time comparisons use the PonyLeague record book from 2023.</div></footer>
+<script>
+{
+const D=/*DATA*/null;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const f2=n=>Number(n).toFixed(2), tn=t=>t, at=t=>esc(tn(t)), un=t=>esc((D.info[t]||{}).name||'');
+const ord=n=>n+(['th','st','nd','rd'][(n%100-20)%10]||['th','st','nd','rd'][n%100]||'th');
+const A=D.award, T=D.table, lead=T[0], second=T[1];
+const hiMargin=A.high.total-[...D.games.flat()].map(r=>r.total).sort((a,b)=>b-a)[1];
+const lowStory=A.low_rank&&A.low_rank<=5&&!(A.high_rank&&A.high_rank<=5);
+document.getElementById('head').textContent=lowStory?tn(A.low.team)+' crashes to '+f2(A.low.total)+', the '+ord(A.low_rank)+' lowest score in league history':(A.best_cap&&A.best_cap.team===A.high.team?A.high.capn+' captaincy carries '+tn(A.high.team)+' to '+f2(A.high.total):tn(A.high.team)+' tops the week with '+f2(A.high.total));
+let dek=lowStory?tn(A.high.team)+' had the week\'s best score with '+f2(A.high.total)+', '+f2(hiMargin)+' clear of anyone else. ':'That was '+f2(hiMargin)+' clear of anyone else. ';
+dek+= lead.move===0?tn(lead.team)+' stays top of the table, '+f2(-second.gap)+' ahead of '+tn(second.team)+'. ':tn(lead.team)+' goes top, '+f2(-second.gap)+' ahead of '+tn(second.team)+'. ';
+if(lowStory){}else if(A.low_rank&&A.low_rank<=7) dek+='At the other end, '+tn(A.low.team)+"'s "+f2(A.low.total)+' is the '+ord(A.low_rank)+' lowest score in league history.';
+else dek+='Low score: '+tn(A.low.team)+' with '+f2(A.low.total)+'.';
+const C=D.copy||{};
+if(C.headline) document.getElementById('head').textContent=C.headline;
+document.getElementById('dek').textContent=C.dek||dek;
+if(C.note){const n=document.getElementById('note');n.hidden=false;n.querySelector('p').textContent=C.note;}
+const pos={};T.forEach(d=>pos[d.team]=d);
+const side=(r,i,m)=>{const d=pos[r.team],inf=D.info[r.team]||{},cls=m===0?'':((i===0)===(m>0)?'win':'lose');
+  return '<div class="sd s'+i+' '+cls+'"><div class="hd">'+(inf.img?'<img src="'+esc(inf.img)+'" alt="" width="44" height="44">':'<span class="av"></span>')+'<span class="num">'+f2(r.total)+'</span></div>'+
+  '<div class="tm">'+at(r.team)+'</div><div class="meta">'+ord(d.pos)+' &middot; '+d.w+'-'+d.l+(d.d?'-'+d.d:'')+'</div>'+
+  '<div class="cap">'+(r.capn?'C: '+esc(r.capn)+' +'+f2(r.cap):'Captain not entered')+'<br>Team '+f2(r.pts)+'</div></div>';};
+document.getElementById('board').innerHTML=D.games.map(g=>{
+  const m=g[0].total-g[1].total, flip=g[0].pts<g[1].pts;
+  return '<div class="game">'+side(g[0],0,m)+'<div class="mid"><div class="vs">v</div><div class="mg">Margin<br><b>'+f2(m)+'</b></div></div>'+side(g[1],1,m)+
+  (g[0].writeup?'<p class="wu">'+esc(g[0].writeup)+'</p>':'')+'</div>';
+}).join('');
+const thisWeek={};D.games.flat().forEach(r=>thisWeek[r.team]=r.total);
+const mv=k=>'<td class="mv '+(k>0?'up':k<0?'dn':'')+'">'+(k>0?'&#9650;'+k:k<0?'&#9660;'+(-k):'')+'</td>';
+const rec=d=>d.w+'-'+d.l+(d.d?'-'+d.d:'');
+document.querySelector('#tbl tbody').innerHTML=T.map(d=>'<tr class="'+(d.pos===1?'lead':'')+'">'+mv(d.move)+'<td>'+d.pos+'. '+at(d.team)+'</td><td>'+f2(d.pf)+'</td><td>'+(d.pos===1?'':f2(d.gap))+'</td><td>'+f2(d.avg)+'</td><td class="hide">'+f2(d.high)+'</td><td class="hide">'+f2(thisWeek[d.team])+'</td></tr>').join('');
+const R=D.rec;
+document.querySelector('#rtbl tbody').innerHTML=R.map(d=>'<tr class="'+(d.rec_pos===1?'lead':'')+'">'+mv(d.rec_move)+'<td>'+d.rec_pos+'. '+at(d.team)+'</td><td>'+rec(d)+'</td><td>'+d.pct.toFixed(3).replace(/^0/,'')+'</td><td>'+(d.pd>0?'+':'')+f2(d.pd)+'</td><td>'+(d.gb?d.gb:'')+'</td><td class="hide">'+f2(d.pf)+'</td></tr>').join('');
+const item=(k,v)=>'<dt>'+esc(k)+'</dt><dd>'+v+'</dd>';
+let aw=item('High score',at(A.high.team)+', '+f2(A.high.total)+(A.high_rank&&A.high_rank<=7?' ('+ord(A.high_rank)+' best ever)':''))
+ +item('Low score',at(A.low.team)+', '+f2(A.low.total)+(A.low_rank&&A.low_rank<=7?' ('+ord(A.low_rank)+' worst ever)':''))
+ +item('Average and median',f2(A.avg)+' and '+f2(A.median));
+if(A.unlucky) aw+=item('Unluckiest loser',at(A.unlucky.team)+', lost with '+f2(A.unlucky.total)+' (the '+ord(A.unlucky.rank)+' best score)');
+if(A.lucky) aw+=item('Luckiest winner',at(A.lucky.team)+', won with '+f2(A.lucky.total)+' (the '+ord(A.lucky.rank)+' best score)');
+document.getElementById('awards').innerHTML=aw;
+let cp='';
+if(A.best_cap) cp+=item('Best captain',esc(A.best_cap.capn)+' for '+at(A.best_cap.team)+', +'+f2(A.best_cap.cap));
+if(A.worst_cap) cp+=item('Worst captain',esc(A.worst_cap.capn)+' for '+at(A.worst_cap.team)+', +'+f2(A.worst_cap.cap));
+cp+=item('Biggest lift',A.lift.lift>0?at(A.lift.team)+', up '+A.lift.lift+' places on the week thanks to the armband':'Nobody moved up the week rankings');
+cp+=item('Games the captain decided',A.flips.length?A.flips.map(p=>at(p[0])+' over '+at(p[1])).join(', '):'None');
+document.getElementById('caps').innerHTML=cp;
+document.getElementById('draft').innerHTML=D.draft.map(r=>'<li><b>'+r[0]+'</b><span>'+at(r[1])+'</span><span>'+f2(r[2])+'</span></li>').join('');
+const chart=(s,series,order,step,fmt)=>{
+  const draw=()=>{
+  const W=s.clientWidth,H=s.clientHeight,narrow=W<520,ml=narrow?40:48,mr=narrow?118:140,mt=14,mb=30;
+  const n=D.week,minV=Math.min(...Object.values(series).flat()),lo=Math.min(-step,Math.floor(minV/step)*step);
+  const x=i=>ml+(n===1?0:i*(W-ml-mr)/(n-1)), y=v=>mt+(v/lo)*(H-mt-mb);
+  const tick=narrow&&(-lo/step)>5?step*2:step;
+  let g='';
+  for(let v=0;v>=lo;v-=tick){g+='<line x1="'+ml+'" x2="'+(W-mr)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="var(--rule)"/><text x="'+(ml-8)+'" y="'+(y(v)+4)+'" text-anchor="end" fill="var(--mute)">'+fmt(v)+'</text>';}
+  for(let i=0;i<n;i++){if(narrow&&i%2&&i!==n-1)continue;g+='<text x="'+x(i)+'" y="'+(H-8)+'" text-anchor="middle" fill="var(--mute)">'+(i===0?'Wk 1':i+1)+'</text>';}
+  const labs=order.map((t,k)=>({t,k,y:y(series[t][n-1])})).sort((a,b)=>a.y-b.y||a.k-b.k);
+  for(let i=1;i<labs.length;i++)if(labs[i].y-labs[i-1].y<15)labs[i].y=labs[i-1].y+15;
+  const over=labs[labs.length-1].y-(H-mb+6);if(over>0)labs.forEach(l=>l.y-=over);
+  [...order].reverse().forEach(t=>{const k=order.indexOf(t),c=k===0?'var(--red)':k<3?'var(--slate)':'var(--mute)';
+    g+='<path d="'+series[t].map((v,i)=>(i?'L':'M')+x(i).toFixed(1)+','+y(v).toFixed(1)).join('')+'" fill="none" stroke="'+c+'" stroke-width="'+(k<3?3:1.5)+'" opacity="'+(k<3?1:.55)+'" stroke-linejoin="round"/>';});
+  labs.forEach(l=>{const c=l.k===0?'var(--red)':l.k<3?'var(--slate)':'var(--mute)';g+='<text x="'+(W-mr+8)+'" y="'+(l.y+4)+'" fill="'+c+'" font-weight="'+(l.k<3?600:400)+'">'+at(l.t)+'</text>';});
+  s.innerHTML=g;};
+  const ro=new ResizeObserver(draw);ro.observe(s);
+};
+chart(document.getElementById('race'),D.race,T.map(d=>d.team),50,v=>v);
+chart(document.getElementById('rrace'),D.rec_race,R.map(d=>d.team),1,v=>v?-v:'Lead');
+const r0=R[0],r1=R[1];
+document.getElementById('pts-find').textContent=tn(lead.team)+(lead.move>0?' goes top, ':' leads by ')+f2(-second.gap)+' from '+tn(second.team)+(T[2]?', with '+tn(T[2].team)+' a further '+f2(second.gap-T[2].gap)+' back.':'.');
+document.getElementById('rec-find').textContent=tn(r0.team)+' leads at '+rec(r0)+(r1.gb?', '+r1.gb+' game'+(r1.gb===1?'':'s')+' clear of '+tn(r1.team)+' ('+rec(r1)+').':', level with '+tn(r1.team)+' and ahead on points difference.');
+}
+</script>
+</body>
+</html>
