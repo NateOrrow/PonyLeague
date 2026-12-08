@@ -1,5 +1,9 @@
 """Turns docs/latest.json into a Discord webhook message: next week's draft board."""
-import json, sys
+import json, os, sys
+
+role = os.environ.get("ROLE", "").strip()   # numeric role ID; mentions only ping from message content, never from an embed
+if role and not role.isdigit():
+    sys.exit(f"DISCORD_ROLE_ID must be the numeric role ID, not {role!r}")
 
 d = json.load(open(sys.argv[1]))
 width = max(len(t) for _, t, _ in d["draft"])
@@ -10,7 +14,8 @@ if d.get("draft_url"):
 links.append(f"[Week {d['week']} round-up]({d['page']})")
 print(json.dumps({
     "username": "PonyLeague",
-    "allowed_mentions": {"parse": []},
+    "content": f"<@&{role}> the week {d['next_week']} draft order is in" if role else "",
+    "allowed_mentions": {"parse": [], "roles": [role] if role else []},
     "embeds": [{
         "title": f"Week {d['next_week']} draft order",
         "url": d.get("draft_url") or d["page"],
