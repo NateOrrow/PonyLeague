@@ -214,7 +214,7 @@ document.querySelector('#top10 tbody').innerHTML=AT.top.map((r,i)=>row(r,i,true)
 document.querySelector('#bot10 tbody').innerHTML=AT.bottom.map((r,i)=>row(r,i,false)).join('');
 const R=AT.records,gm=g=>{const [w,l]=g.ta>=g.tb?[[g.a,g.ta],[g.b,g.tb]]:[[g.b,g.tb],[g.a,g.ta]];return at(w[0])+' '+f2(w[1])+' v '+at(l[0])+' '+f2(l[1])+', '+wk(g.s,g.w);};
 const rc=(k,big,v)=>'<div><dt>'+esc(k)+'</dt><dd><b>'+big+'</b>'+v+'</dd></div>';
-const streak=x=>x[1][0]+' games, '+at(x[0])+' ('+wk(x[1][1][0],x[1][1][1])+' to '+wk(x[1][2][0],x[1][2][1])+')';
+const streak=(x,how)=>x[1][0]+' games, '+at(x[0])+' ('+wk(x[1][1][0],x[1][1][1])+' to '+wk(x[1][2][0],x[1][2][1])+')'+(x[1][3]?'. '+how+' '+at(x[1][3][0])+', '+wk(x[1][3][1],x[1][3][2]):'. Still going');
 document.getElementById('recs').innerHTML=
  rc('Biggest win',f2(Math.abs(R.big.ta-R.big.tb)),gm(R.big))
 +rc('Closest game',f2(Math.abs(R.close.ta-R.close.tb)),gm(R.close))
@@ -222,8 +222,8 @@ document.getElementById('recs').innerHTML=
 +rc('Lowest-scoring game',f2(R.loc.ta+R.loc.tb),gm(R.loc))
 +rc('Highest losing score',f2(Math.min(R.lose_hi.ta,R.lose_hi.tb)),gm(R.lose_hi))
 +rc('Lowest winning score',f2(Math.max(R.win_lo.ta,R.win_lo.tb)),gm(R.win_lo))
-+rc('Longest winning run',R.ws[1][0],streak(R.ws).replace(/^\d+ games, /,'wins, '))
-+rc('Longest losing run',R.ls[1][0],streak(R.ls).replace(/^\d+ games, /,'defeats, '))
++rc('Longest winning run',R.ws[1][0],streak(R.ws,'Ended by').replace(/^\d+ games, /,'wins, '))
++rc('Longest losing run',R.ls[1][0],streak(R.ls,'Ended with a win over').replace(/^\d+ games, /,'defeats, '))
 +rc('Best season average',f2(R.sbest[2]),at(R.sbest[0])+', '+R.sbest[1]+' ('+R.sbest[3]+' weeks)')
 +rc('Worst season average',f2(R.sworst[2]),at(R.sworst[0])+', '+R.sworst[1]+' ('+R.sworst[3]+' weeks)')
 +rc('Most weeks as top scorer',R.tops.tops,at(R.tops.t)+', in '+R.tops.n+' weeks played')

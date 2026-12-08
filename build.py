@@ -402,20 +402,23 @@ def alltime(W, weeks):
     for y, w, a, ta, b, tb in sorted(games):
         ra = "W" if ta > tb else "L" if ta < tb else "D"
         rb = {"W": "L", "L": "W", "D": "D"}[ra]
-        for t, r in ((a, ra), (b, rb)):
+        for t, r, o in ((a, ra, b), (b, rb, a)):
             car[t][{"W": "w", "L": "l", "D": "d"}[r]] += 1
-            car[t]["streak"].append((r, y, w))
+            car[t]["streak"].append((r, y, w, o))
         res.append(dict(s=y, w=w, a=a, ta=ta, b=b, tb=tb, m=round(abs(ta - tb), 2), c=round(ta + tb, 2)))
 
     def run(seq, want):
-        best, cur, start = (0, None, None), 0, None
-        for r, y, w in seq:
+        """Longest run of `want`: (length, first (season, week), last (season, week), who ended it as [mgr, season, week] or None if it never ended)."""
+        runs, cur = [], None
+        for r, y, w, o in seq:
             if r == want:
-                cur += 1; start = start or (y, w)
-                if cur > best[0]: best = (cur, start, (y, w))
-            else:
-                cur, start = 0, None
-        return best
+                cur = cur or [0, (y, w), None, None]
+                cur[0] += 1; cur[2] = (y, w)
+            elif cur:
+                cur[3] = [o, y, w]; runs.append(cur); cur = None
+        if cur:
+            runs.append(cur)
+        return tuple(max(runs, key=lambda x: x[0])) if runs else (0, None, None, None)
     career = []
     for t, c in car.items():
         g = c["w"] + c["l"] + c["d"]
