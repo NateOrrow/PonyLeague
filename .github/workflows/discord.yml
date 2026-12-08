@@ -1,0 +1,25 @@
+# Posts next week's draft board to Discord when a new week is published.
+# Needs a repository secret named DISCORD_WEBHOOK (Discord channel > Edit Channel > Integrations > Webhooks).
+# Runs after GitHub Pages has rebuilt, so the link already shows the new week.
+# Re-publishing the same week does not post again. To post by hand: Actions > Discord draft board > Run workflow.
+name: Discord draft board
+on:
+  page_build:
+  workflow_dispatch:
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - name: Post if a new week went up
+        env:
+          HOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          MANUAL: ${{ github.event_name == 'workflow_dispatch' }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "No DISCORD_WEBHOOK secret yet, nothing posted."; exit 0; fi
+          now=$(jq -r .week docs/latest.json)
+          before=$(git show HEAD~1:docs/latest.json 2>/dev/null | jq -r .week 2>/dev/null || echo none)
+          if [ "$MANUAL" != "true" ] && [ "$now" = "$before" ]; then echo "Week $now already posted."; exit 0; fi
+          python3 .github/discord_post.py docs/latest.json > payload.json
+          curl -fsS -H "Content-Type: application/json" -d @payload.json "$HOOK"

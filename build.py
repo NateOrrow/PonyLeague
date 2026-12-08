@@ -17,6 +17,7 @@ API = "https://api.sleeper.app/v1"
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
 OUT = os.path.join(HERE, "out")
+SITE = "https://nateorrow.github.io/PonyLeague"
 SHEET_NAME = {"Haz8925": "Haz"}            # Sleeper name -> sheet name
 FIX_TOTAL = {(12, "GregKett"): 104.80, (9, "p0nyboy1"): 129.66}  # sheet maths is right, Sleeper override mistyped
 # All-time lists from the sheet's All Time Scores tab (2023 onwards), top 7 shown there
@@ -593,7 +594,19 @@ def build(W):
     os.makedirs(OUT, exist_ok=True)
     tpl = open(f"{HERE}/template.html").read()
     html = tpl.replace("/*DATA*/null", json.dumps(data).replace("</", "<\\/")).replace("{{WEEK}}", str(W))
+    title = copy.get("headline") or f"Week {W}"
+    desc = copy.get("dek") or f"PonyLeague week {W}: results, both championships and next week's draft."
+    esc = lambda x: x.replace("&", "&amp;").replace('"', "&quot;").replace("<", "&lt;")
+    page = f"{SITE}/weeks/week-{W}.html"
+    og = (f'<meta property="og:type" content="article">\n<meta property="og:site_name" content="PonyLeague">\n'
+          f'<meta property="og:title" content="{esc(title)}">\n<meta property="og:description" content="{esc(desc)}">\n'
+          f'<meta property="og:url" content="{page}">\n<meta name="theme-color" content="#d7261e">\n')
+    html = html.replace("<title>PonyLeague Weekly</title>", f"<title>PonyLeague week {W}: {esc(title)}</title>\n" + og, 1)
     open(f"{OUT}/week-{W}.html", "w").write(html)
+    # what the Discord post is made from (see .github/workflows/discord.yml)
+    json.dump(dict(week=W, next_week=W + 1, headline=title, page=page, draft_url=copy.get("draft_url") or "",
+                   draft=[[r["next_pick"], r["team"], round(r["total"], 2)] for r in draft]),
+              open(f"{OUT}/post-{W}.json", "w"), indent=2)
     print("DRAFT ONLY: review out/week-%d.html, then: python3 build.py publish %d" % (W, W))
     with open(f"{OUT}/sheet-rows-{W}.tsv", "w") as f:
         f.write("Scores tab (Week, Team, Team Pts, Captain, Cap Pts)\n")
@@ -626,6 +639,7 @@ def publish(W):
     latest = max(int(f[5:-5]) for f in os.listdir(f"{docs}/weeks") if f.startswith("week-"))
     if W >= latest:
         shutil.copy(f"{OUT}/week-{W}.html", f"{docs}/index.html")
+        shutil.copy(f"{OUT}/post-{W}.json", f"{docs}/latest.json")   # a new week here triggers the Discord post
     print("copied week", W, "into docs/. Commit and push to make it live.")
 
 
