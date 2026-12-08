@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
 <title>PonyLeague Weekly</title>
 <meta name="claude:search" content="A weekly round-up page for a ten-team fantasy football league. Shows the week's scoreboard with captain bonuses, two championship tables (points for, and record) each with a week-by-week race chart, weekly awards and next week's draft order. Styled like the back page of a sports newspaper.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,8 +15,8 @@
    COLOUR white paper, near-black ink, scoreboard band in ink, red #d7261e for the leader and winners, slate for support
    TYPE Barlow Condensed for headlines and scores, Inter for text
    LAYOUT laptop: headline strip, scoreboard left with table right, chart full width, notes in three columns; phone: one column in that order */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#111416);--ink:light-dark(#111,#eceff1);--mute:light-dark(#5d6468,#9aa3a8);--rule:light-dark(#d9dde0,#2c3236);--red:light-dark(#d7261e,#ff5a4f);--slate:light-dark(#2b5d7d,#7fb3d3);--board:light-dark(#111,#05080a);--panel:light-dark(#f1f4f6,#1a1f22);--gold:light-dark(#a87b00,#e8c547);--silver:light-dark(#6f7a82,#c3cbd1);--bronze:light-dark(#9a5a26,#d9925a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--bg:light-dark(#fff,#111416);--ink:light-dark(#111,#eceff1);--mute:light-dark(#5d6468,#9aa3a8);--rule:light-dark(#d9dde0,#2c3236);--red:light-dark(#d7261e,#ff5a4f);--slate:light-dark(#2b5d7d,#7fb3d3);--board:light-dark(#111,#05080a);--panel:light-dark(#f1f4f6,#1a1f22);--gold:light-dark(#a87b00,#e8c547);--silver:light-dark(#6f7a82,#c3cbd1);--bronze:light-dark(#9a5a26,#d9925a)}
+:root[data-theme=light]{color-scheme:dark}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 .band{padding-block:clamp(22px,3.5vw,48px);padding-inline:max(5vw,16px)}
