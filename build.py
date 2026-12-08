@@ -436,6 +436,15 @@ def facts(W):
                 x = stats.get(p, {}); st = x.get("stats", {})
                 k = ("def_snp", "tm_def_snp") if pos.get(p) in ("DL", "LB", "DB") else ("off_snp", "tm_off_snp")
                 snap = f"{st.get(k[0], 0) / st[k[1]]:.0%}" if st.get(k[1]) else "n/a"
+                usual = []
+                for pw in range(max(1, W - 4), W):
+                    if os.path.exists(f"{DATA}/stats{pw}.json"):
+                        ps = next((y["stats"] for y in load(f"stats{pw}") if y["player_id"] == p), {})
+                        if ps.get(k[1]) and ps.get(k[0]):
+                            usual.append(ps[k[0]] / ps[k[1]])
+                if usual and st.get(k[1]):
+                    avg = sum(usual) / len(usual)
+                    snap += f" (usual {avg:.0%})" + ("  <-- WELL BELOW USUAL" if st.get(k[0], 0) / st[k[1]] < avg * 0.85 else "")
                 out.append(f"   {names.get(p, p):24} {pos.get(p) or '':3} {x.get('team', '')} v {x.get('opponent', '')}  proj {proj.get(p, 0):6.2f}  scored {m['players_points'].get(p, 0):6.2f}  snaps {snap}")
             for p in m["players"]:
                 if p not in m["starters"]:
