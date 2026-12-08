@@ -39,7 +39,10 @@ def fetch():
         json.dump(get(f"/league/{LEAGUE}/matchups/{w}"), open(f"{DATA}/m{w}.json", "w"))
     pos = "&".join(f"position[]={p}" for p in ["QB", "RB", "WR", "TE", "DL", "LB", "DB", "K"])
     for w in range(1, int(state["week"]) + 1):
-        for kind in ("projections", "stats"):
+        drafts = get(f"/league/{LEAGUE}/drafts")
+    if drafts:
+        json.dump(get(f"/draft/{drafts[-1]['draft_id']}"), open(f"{DATA}/draft1.json", "w"))
+    for kind in ("projections", "stats"):
             with urllib.request.urlopen(f"https://api.sleeper.app/{kind}/nfl/{state['season']}/{w}?season_type=regular&{pos}", timeout=60) as r:
                 open(f"{DATA}/{kind[:4] if kind == 'projections' else 'stats'}{w}.json", "wb").write(r.read())
     allp = get("/players/nfl")
@@ -241,6 +244,66 @@ def writeups(W, games, team_rows, copy):
     return out
 
 
+SLOT_POS = {"QB": {"QB"}, "FLEX": {"RB", "WR", "TE"}, "IDP_FLEX": {"DL", "LB", "DB"}}
+
+
+def season_trends(W):
+    """Draft position v score, captain hits and misses, points left on the bench: weeks 1 to W."""
+    import openpyxl
+    users = {u["user_id"]: u["display_name"] for u in load("users")}
+    team = {r["roster_id"]: SHEET_NAME.get(users[r["owner_id"]], users[r["owner_id"]]) for r in load("rosters")}
+    names, pos = load("names"), load("pos")
+    slots = [x for x in load("league")["roster_positions"] if x != "BN"]
+    sheet = openpyxl.load_workbook(f"{HERE}/sheet/ponyleague-2026.xlsx", data_only=True)["Scores"]
+    total, cap_pts, pick = {}, {}, {1: {}}
+    d1 = load("draft1")  # Sleeper keeps only the week 1 draft; later orders come from the sheet's Next Draft Pick
+    for uid, slot in (d1.get("draft_order") or {}).items():
+        nm = users.get(uid)
+        if nm:
+            pick[1][SHEET_NAME.get(nm, nm)] = slot
+    for r in sheet.iter_rows(min_row=2, values_only=True):
+        if r[0] and r[5] and int(r[0]) <= W:
+            w, t = int(r[0]), r[1].lstrip("@")
+            total[(w, t)], cap_pts[(w, t)] = r[5], r[4]
+            pick.setdefault(w + 1, {})[t] = r[13]
+    missing = set(range(1, 11)) - set(pick[1].values())
+    for t in {k[1] for k in total} - set(pick[1]):
+        if len(missing) == 1:
+            pick[1][t] = missing.pop()  # a manager who has since left the league
+    by_pick = {p: [] for p in range(1, 11)}
+    for w in range(1, W + 1):
+        for (ww, t), v in total.items():
+            if ww == w and t in pick.get(w, {}):
+                by_pick[pick[w][t]].append(v)
+    caps, bench = {}, {}
+    for w in range(1, W + 1):
+        for m in load(f"m{w}"):
+            t = team[m["roster_id"]]
+            caps.setdefault(t, [])
+            pts = [m["players_points"].get(p, 0) for p in m["starters"]]
+            if not any(p not in ("0", None) for p in m["starters"]) or cap_pts.get((w, t)) is None:
+                caps[t].append(None)  # no lineup in Sleeper that week
+                continue
+            top, cp = max(pts), cap_pts[(w, t)]
+            caps[t].append(dict(hit=cp >= top - 0.01, missed=round(top - cp, 2)))
+            for b in m.get("players") or []:
+                if b in m["starters"]:
+                    continue
+                gain = max([m["players_points"].get(b, 0) - pts[i] for i, s in enumerate(m["starters"])
+                            if pos.get(b) in SLOT_POS.get(slots[i], set())] + [0])
+                if gain > 0:
+                    bench.setdefault(t, []).append((w, gain))
+    # per week, the single best bench-for-starter swap
+    left = {t: round(sum(max([g for ww, g in bench.get(t, []) if ww == w] + [0]) for w in range(1, W + 1)), 2) for t in caps}
+    weeks_left = {t: len({ww for ww, g in bench.get(t, [])}) for t in caps}
+    return dict(
+        by_pick=[[p, round(statistics.mean(v), 2) if v else None, len(v)] for p, v in by_pick.items()],
+        avg_pick={t: round(statistics.mean([pick[w][t] for w in range(1, W + 1) if t in pick.get(w, {})]), 1) for t in caps},
+        caps={t: v for t, v in caps.items()},
+        bench=sorted([[t, left[t], weeks_left[t]] for t in caps], key=lambda x: -x[1]),
+    )
+
+
 def build(W):
     names = load("names")
     caps_in = json.load(open(f"{HERE}/captains.json")) if os.path.exists(f"{HERE}/captains.json") else {}
@@ -374,7 +437,7 @@ def build(W):
     for wk in weeks.values():
         for r in wk:
             r.pop("m", None); r.pop("starters", None)
-    data = dict(info=team_info(), copy=copy, week=W, season="2026", games=games, table=now,
+    data = dict(trends=season_trends(W), info=team_info(), copy=copy, week=W, season="2026", games=games, table=now,
                 rec=sorted(now, key=lambda d: d["rec_pos"]), rec_race=rec_race, award=award, race=race,
                 draft=[[r["next_pick"], r["team"], r["total"]] for r in draft])
     os.makedirs(OUT, exist_ok=True)

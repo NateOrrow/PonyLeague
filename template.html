@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>PonyLeague Weekly</title>
-<meta name="claude:search" content="A weekly round-up page for a ten-team fantasy football league. Shows the week's scoreboard with captain bonuses, two championship tables (points for, and record) each with a week-by-week race chart, weekly awards and next week's draft order. Styled like the back page of a sports newspaper.">
+<meta name="claude:search" content="A weekly round-up page for a ten-team fantasy football league. Shows the week's scoreboard with captain bonuses, two championship tables (points for, and record) each with a week-by-week race chart, a season trends graphic (draft position, captain hits, bench points), weekly awards and next week's draft order. Styled like the back page of a sports newspaper.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -67,6 +67,23 @@ ol{margin:0;padding:0;list-style:none}ol li{display:flex;gap:10px;padding:6px 0;
 ol b{font-family:"Barlow Condensed",sans-serif;font-size:20px;width:1.6em;text-align:right;color:var(--slate)}
 ol span:last-child{margin-left:auto;color:var(--mute);font-variant-numeric:tabular-nums}
 footer{color:var(--mute);font-size:13px;border-top:1px solid var(--rule)}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:8px}
+.tp{border-top:3px solid var(--ink);padding-top:6px}.tp h3{margin:6px 0 2px}.tp .small{margin:0 0 14px}
+.picks{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;align-items:end;height:170px;border-bottom:1px solid var(--rule)}
+.pk{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:13px}
+.pk i{display:block;width:100%;background:var(--mute);opacity:.55;border-radius:3px 3px 0 0}
+.pk.best i{background:var(--gold);opacity:1}.pk.worst i{background:var(--red);opacity:.9}
+.pk b{font-weight:600;font-size:12px;margin-bottom:3px;white-space:nowrap}
+.pkx{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;text-align:center;font-size:13px;color:var(--mute);margin-top:4px}
+.ap{margin-top:16px;font-size:13px;color:var(--mute)}.ap b{color:var(--ink);font-weight:600}
+.cr{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3.6em;gap:8px;align-items:center;padding:5px 0;border-bottom:1px solid var(--rule);font-size:14px}
+.sq{display:flex;gap:3px;flex-wrap:nowrap}.sq i{flex:1;max-width:14px;aspect-ratio:1;border-radius:2px;background:var(--rule)}
+.sq i.h{background:var(--gold)}.sq i.x{background:repeating-linear-gradient(45deg,var(--rule) 0 2px,transparent 2px 4px)}
+.cr span:last-child,.br span:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.br{display:grid;grid-template-columns:7.5em minmax(0,1fr) 5.2em;gap:8px;align-items:center;padding:5px 0;border-bottom:1px solid var(--rule);font-size:14px}
+.bar{height:12px;border-radius:0 3px 3px 0;background:var(--slate)}.br.lead .bar{background:var(--red)}
+.cr span:first-child,.br span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:1000px){.tri{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.num{font-size:24px}.hd{gap:6px}.hd img,.av{width:34px;height:34px}.game{gap:4px 6px}.tm{font-size:15px}td:nth-child(2){white-space:normal}table{font-size:13px}th,td{padding:6px 4px}.hide{display:none}.fig{height:300px}}
 @media(prefers-reduced-motion:no-preference){.race path{stroke-dasharray:2000;stroke-dashoffset:2000;animation:draw 1.2s ease-out forwards}@keyframes draw{to{stroke-dashoffset:0}}}
@@ -98,6 +115,16 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--rule)}
   <p class="small">Ranked on win percentage, then points difference (PF minus PA), then points for. GB is games behind the leader.</p>
   <h3>Games behind the leader, week by week</h3>
   <div class="fig"><svg id="rrace" class="race" role="img" aria-label="Games behind the record leader by week"></svg></div>
+</div></section>
+<section class="band trends"><div class="wrap">
+  <h2 class="ch">The season so far</h2>
+  <p class="find" id="tr-find"></p>
+  <div class="tri">
+    <div class="tp"><h3>Draft position</h3><p class="small">Average score in the week, by draft pick. Lowest score picks first the following week.</p><div class="picks" id="picks"></div><div class="ap" id="ap"></div></div>
+    <div class="tp"><h3>Captain hits and misses</h3><p class="small">Each square is a week. Gold: the captain was the team's top scorer. The number is bonus points missed against the best possible pick.</p><div id="caprows"></div></div>
+    <div class="tp"><h3>Points left on the bench</h3><p class="small">Each week's best bench-for-starter swap, added up. The number in brackets is how many weeks it happened.</p><div id="benchrows"></div></div>
+  </div>
+  <p class="small">Haz's weeks 1 to 5 were run by previous managers, and Sleeper has no Haz lineup for week 5 (hatched). Week 1 draft order is from Sleeper; later weeks follow the league rule.</p>
 </div></section>
 <section class="band" style="background:var(--panel)"><div class="wrap draftwrap">
   <div><h2>Next week's draft</h2><ol id="draft"></ol><p class="small">Lowest score this week picks first.</p></div>
@@ -137,6 +164,18 @@ const rec=d=>d.w+'-'+d.l+(d.d?'-'+d.d:'');
 document.querySelector('#tbl tbody').innerHTML=T.map(d=>'<tr class="'+(d.pos<=3?'m'+d.pos:'')+'">'+mv(d.move)+'<td>'+(d.pos<=3?'<span class="md"></span>':'')+d.pos+'. '+at(d.team)+'</td><td>'+f2(d.pf)+'</td><td>'+(d.pos===1?'':f2(d.gap))+'</td><td>'+f2(d.avg)+'</td><td class="hide">'+f2(d.high)+'</td><td class="hide">'+f2(thisWeek[d.team])+'</td></tr>').join('');
 const R=D.rec;
 document.querySelector('#rtbl tbody').innerHTML=R.map(d=>'<tr class="'+(d.rec_pos<=3?'m'+d.rec_pos:'')+'">'+mv(d.rec_move)+'<td>'+(d.rec_pos<=3?'<span class="md"></span>':'')+d.rec_pos+'. '+at(d.team)+'</td><td>'+rec(d)+'</td><td>'+d.pct.toFixed(3).replace(/^0/,'')+'</td><td>'+(d.pd>0?'+':'')+f2(d.pd)+'</td><td>'+(d.gb?d.gb:'')+'</td><td class="hide">'+f2(d.pf)+'</td></tr>').join('');
+const TR=D.trends;
+{const bp=TR.by_pick.filter(x=>x[1]!=null),mx=Math.max(...bp.map(x=>x[1])),mn=Math.min(...bp.map(x=>x[1])),lo=Math.floor(mn/10)*10-10;
+document.getElementById('picks').innerHTML=bp.map(x=>'<div class="pk'+(x[1]===mx?' best':x[1]===mn?' worst':'')+'"><b>'+Math.round(x[1])+'</b><i style="height:'+((x[1]-lo)/(mx-lo)*85+5).toFixed(1)+'%"></i></div>').join('');
+document.getElementById('picks').insertAdjacentHTML('afterend','<div class="pkx">'+bp.map(x=>'<span>'+x[0]+'</span>').join('')+'</div>');
+const ap=Object.entries(TR.avg_pick).sort((a,b)=>a[1]-b[1]);
+document.getElementById('ap').innerHTML='Earliest average pick: <b>'+at(ap[0][0])+'</b> ('+ap[0][1]+'). Latest: <b>'+at(ap[ap.length-1][0])+'</b> ('+ap[ap.length-1][1]+').';
+const cr=Object.entries(TR.caps).map(([t,v])=>[t,v,v.filter(x=>x&&x.hit).length,v.reduce((a,x)=>a+(x?x.missed:0),0)]).sort((a,b)=>a[3]-b[3]);
+document.getElementById('caprows').innerHTML=cr.map(r=>'<div class="cr"><span>'+at(r[0])+'</span><span class="sq">'+r[1].map(x=>'<i class="'+(x==null?'x':x.hit?'h':'')+'"></i>').join('')+'</span><span>'+f2(r[3]).replace(/\.\d+$/,'')+'</span></div>').join('');
+const bm=Math.max(...TR.bench.map(x=>x[1]));
+document.getElementById('benchrows').innerHTML=TR.bench.map((r,i)=>'<div class="br'+(i===0?' lead':'')+'"><span>'+at(r[0])+'</span><span><i class="bar" style="display:block;width:'+(r[1]/bm*100).toFixed(1)+'%"></i></span><span>'+f2(r[1]).replace(/\.\d+$/,'')+' ('+r[2]+')</span></div>').join('');
+const best=bp.find(x=>x[1]===mx),worst=bp.find(x=>x[1]===mn);
+document.getElementById('tr-find').textContent='Pick '+best[0]+' has averaged '+f2(best[1])+' a week and pick '+worst[0]+' '+f2(worst[1])+'. '+at(cr[0][0])+' has missed the fewest captain points, '+at(cr[cr.length-1][0])+' the most'+(TR.bench[0][0]===cr[cr.length-1][0]?', and has also left the most on the bench.':', and '+at(TR.bench[0][0])+' has left the most on the bench.');}
 const item=(k,v)=>'<dt>'+esc(k)+'</dt><dd>'+v+'</dd>';
 let aw=item('High score',at(A.high.team)+', '+f2(A.high.total)+(A.high_rank&&A.high_rank<=7?' ('+ord(A.high_rank)+' best ever)':''))
  +item('Low score',at(A.low.team)+', '+f2(A.low.total)+(A.low_rank&&A.low_rank<=7?' ('+ord(A.low_rank)+' worst ever)':''))
