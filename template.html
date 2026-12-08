@@ -14,7 +14,7 @@
    COLOUR white paper, near-black ink, scoreboard band in ink, red #d7261e for the leader and winners, slate for support
    TYPE Barlow Condensed for headlines and scores, Inter for text
    LAYOUT laptop: headline strip, scoreboard left with table right, chart full width, notes in three columns; phone: one column in that order */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#111416);--ink:light-dark(#111,#eceff1);--mute:light-dark(#5d6468,#9aa3a8);--rule:light-dark(#d9dde0,#2c3236);--red:light-dark(#d7261e,#ff5a4f);--slate:light-dark(#2b5d7d,#7fb3d3);--board:light-dark(#111,#05080a);--panel:light-dark(#f1f4f6,#1a1f22)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111416);--ink:light-dark(#111,#eceff1);--mute:light-dark(#5d6468,#9aa3a8);--rule:light-dark(#d9dde0,#2c3236);--red:light-dark(#d7261e,#ff5a4f);--slate:light-dark(#2b5d7d,#7fb3d3);--board:light-dark(#111,#05080a);--panel:light-dark(#f1f4f6,#1a1f22);--gold:light-dark(#a87b00,#e8c547);--silver:light-dark(#6f7a82,#c3cbd1);--bronze:light-dark(#9a5a26,#d9925a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -49,7 +49,8 @@ table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
 th{font-size:13px;font-weight:600;color:var(--mute);text-align:right;padding:6px 6px;border-bottom:2px solid var(--ink)}
 td{padding:7px 6px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
 th:nth-child(2),td:nth-child(2){text-align:left}
-tr.lead td{font-weight:600}tr.lead td:nth-child(2){color:var(--red)}
+tr.m1 td{font-weight:600}tr.m1 td:nth-child(2){color:var(--gold)}tr.m2 td:nth-child(2){color:var(--silver);font-weight:600}tr.m3 td:nth-child(2){color:var(--bronze);font-weight:600}
+.md{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:1px}tr.m1 .md{background:var(--gold)}tr.m2 .md{background:var(--silver)}tr.m3 .md{background:var(--bronze)}
 .mv{font-size:13px;width:2.2em}.up{color:#1f8a4c}.dn{color:var(--red)}
 .small{font-size:13px;color:var(--mute);margin:8px 0 0}
 .fig{position:relative;height:360px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
@@ -132,9 +133,9 @@ document.getElementById('board').innerHTML=D.games.map(g=>{
 const thisWeek={};D.games.flat().forEach(r=>thisWeek[r.team]=r.total);
 const mv=k=>'<td class="mv '+(k>0?'up':k<0?'dn':'')+'">'+(k>0?'&#9650;'+k:k<0?'&#9660;'+(-k):'')+'</td>';
 const rec=d=>d.w+'-'+d.l+(d.d?'-'+d.d:'');
-document.querySelector('#tbl tbody').innerHTML=T.map(d=>'<tr class="'+(d.pos===1?'lead':'')+'">'+mv(d.move)+'<td>'+d.pos+'. '+at(d.team)+'</td><td>'+f2(d.pf)+'</td><td>'+(d.pos===1?'':f2(d.gap))+'</td><td>'+f2(d.avg)+'</td><td class="hide">'+f2(d.high)+'</td><td class="hide">'+f2(thisWeek[d.team])+'</td></tr>').join('');
+document.querySelector('#tbl tbody').innerHTML=T.map(d=>'<tr class="'+(d.pos<=3?'m'+d.pos:'')+'">'+mv(d.move)+'<td>'+(d.pos<=3?'<span class="md"></span>':'')+d.pos+'. '+at(d.team)+'</td><td>'+f2(d.pf)+'</td><td>'+(d.pos===1?'':f2(d.gap))+'</td><td>'+f2(d.avg)+'</td><td class="hide">'+f2(d.high)+'</td><td class="hide">'+f2(thisWeek[d.team])+'</td></tr>').join('');
 const R=D.rec;
-document.querySelector('#rtbl tbody').innerHTML=R.map(d=>'<tr class="'+(d.rec_pos===1?'lead':'')+'">'+mv(d.rec_move)+'<td>'+d.rec_pos+'. '+at(d.team)+'</td><td>'+rec(d)+'</td><td>'+d.pct.toFixed(3).replace(/^0/,'')+'</td><td>'+(d.pd>0?'+':'')+f2(d.pd)+'</td><td>'+(d.gb?d.gb:'')+'</td><td class="hide">'+f2(d.pf)+'</td></tr>').join('');
+document.querySelector('#rtbl tbody').innerHTML=R.map(d=>'<tr class="'+(d.rec_pos<=3?'m'+d.rec_pos:'')+'">'+mv(d.rec_move)+'<td>'+(d.rec_pos<=3?'<span class="md"></span>':'')+d.rec_pos+'. '+at(d.team)+'</td><td>'+rec(d)+'</td><td>'+d.pct.toFixed(3).replace(/^0/,'')+'</td><td>'+(d.pd>0?'+':'')+f2(d.pd)+'</td><td>'+(d.gb?d.gb:'')+'</td><td class="hide">'+f2(d.pf)+'</td></tr>').join('');
 const item=(k,v)=>'<dt>'+esc(k)+'</dt><dd>'+v+'</dd>';
 let aw=item('High score',at(A.high.team)+', '+f2(A.high.total)+(A.high_rank&&A.high_rank<=7?' ('+ord(A.high_rank)+' best ever)':''))
  +item('Low score',at(A.low.team)+', '+f2(A.low.total)+(A.low_rank&&A.low_rank<=7?' ('+ord(A.low_rank)+' worst ever)':''))
@@ -149,6 +150,7 @@ cp+=item('Biggest lift',A.lift.lift>0?at(A.lift.team)+', up '+A.lift.lift+' plac
 cp+=item('Games the captain decided',A.flips.length?A.flips.map(p=>at(p[0])+' over '+at(p[1])).join(', '):'None');
 document.getElementById('caps').innerHTML=cp;
 document.getElementById('draft').innerHTML=D.draft.map(r=>'<li><b>'+r[0]+'</b><span>'+at(r[1])+'</span><span>'+f2(r[2])+'</span></li>').join('');
+const medal=k=>['var(--gold)','var(--silver)','var(--bronze)'][k]||'var(--mute)';
 const chart=(s,series,order,step,fmt)=>{
   const draw=()=>{
   const W=s.clientWidth,H=s.clientHeight,narrow=W<520,ml=narrow?40:48,mr=narrow?118:140,mt=14,mb=30;
@@ -161,9 +163,9 @@ const chart=(s,series,order,step,fmt)=>{
   const labs=order.map((t,k)=>({t,k,y:y(series[t][n-1])})).sort((a,b)=>a.y-b.y||a.k-b.k);
   for(let i=1;i<labs.length;i++)if(labs[i].y-labs[i-1].y<15)labs[i].y=labs[i-1].y+15;
   const over=labs[labs.length-1].y-(H-mb+6);if(over>0)labs.forEach(l=>l.y-=over);
-  [...order].reverse().forEach(t=>{const k=order.indexOf(t),c=k===0?'var(--red)':k<3?'var(--slate)':'var(--mute)';
+  [...order].reverse().forEach(t=>{const k=order.indexOf(t),c=medal(k);
     g+='<path d="'+series[t].map((v,i)=>(i?'L':'M')+x(i).toFixed(1)+','+y(v).toFixed(1)).join('')+'" fill="none" stroke="'+c+'" stroke-width="'+(k<3?3:1.5)+'" opacity="'+(k<3?1:.55)+'" stroke-linejoin="round"/>';});
-  labs.forEach(l=>{const c=l.k===0?'var(--red)':l.k<3?'var(--slate)':'var(--mute)';g+='<text x="'+(W-mr+8)+'" y="'+(l.y+4)+'" fill="'+c+'" font-weight="'+(l.k<3?600:400)+'">'+at(l.t)+'</text>';});
+  labs.forEach(l=>{const c=medal(l.k);g+='<text x="'+(W-mr+8)+'" y="'+(l.y+4)+'" fill="'+c+'" font-weight="'+(l.k<3?600:400)+'">'+at(l.t)+'</text>';});
   s.innerHTML=g;};
   const ro=new ResizeObserver(draw);ro.observe(s);
 };
