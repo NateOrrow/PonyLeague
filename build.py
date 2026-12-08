@@ -308,11 +308,10 @@ def season_trends(W):
 PAST = {2023: "973879960072953856", 2024: "1124849809983819776", 2025: "1255517224970485760"}
 ALIAS = {"danhall76": "dontbeamelt", "IronPatriot": "IronPatriot1", "nate_": "Nate_", "Haz8925": "Haz"}
 # Team-weeks where Sleeper's total is missing or plainly wrong, settled from the league sheets.
-#   value = corrected total, or None to leave the score (and its game) out
+#   value = corrected total, or None to leave the score (and its game) out.
+# Totals below team points (e.g. 2024 week 5) were league decisions: Sleeper's figure stands.
 HIST_FIX = {
     (2023, 13, "IronPatriot1"): 28.0,     # Sleeper 0, record book 28.00
-    (2023, 17, "FirstOverall"): None,     # Sleeper override 22.00 on 90.92 team points: a typo, true total unknown
-    (2024, 13, "Oriain"): None,           # Sleeper override 102.26 on 17.60 team points: not possible, unknown
     (2025, 3, "GregKett"): 48.76,         # no override in Sleeper; record book 48.76
     (2025, 1, "GregKett"): 98.84,         # Sleeper 98.82; 74.44 + 24.40 = 98.84
     (2025, 1, "Nate_"): 101.54,           # Sleeper 102.54; 81.42 + 20.12 = 101.54
