@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>PonyLeague Weekly</title>
-<meta name="claude:search" content="A weekly round-up page for a ten-team fantasy football league. Shows the week's scoreboard with captain bonuses, two championship tables (points for, and record) each with a week-by-week race chart, a season trends graphic (draft position, captain hits, bench points), weekly awards and next week's draft order. Styled like the back page of a sports newspaper.">
+<meta name="claude:search" content="A weekly round-up page for a ten-team fantasy football league. Shows the week's scoreboard with captain bonuses, two championship tables (points for, and record) each with a week-by-week race chart, a season trends graphic (draft position, captain hits, bench points), weekly awards, next week's draft order, and all-time records with head-to-head. Styled like the back page of a sports newspaper.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -84,6 +84,19 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--rule)}
 .bar{height:12px;border-radius:0 3px 3px 0;background:var(--slate)}.br.lead .bar{background:var(--red)}
 .cr span:first-child,.br span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media(max-width:1000px){.tri{grid-template-columns:minmax(0,1fr)}}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.two h3{margin-top:4px}
+#bot10 tr:first-child td:nth-child(2){color:var(--red);font-weight:600}
+.recs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(20px,3vw,40px);margin:0}
+.recs>div{border-top:1px solid var(--rule);padding:10px 0}.recs dt{font-size:13px;color:var(--mute)}.recs dd{margin:2px 0 0;font-weight:500}
+.recs dd b{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:24px;font-weight:700;margin-right:6px}
+#career tr.old td{color:var(--mute)}#career .tagx{font-size:12px;color:var(--mute);margin-left:6px}
+.h2hn{margin:0 0 16px;padding-left:1.1em;max-width:75ch}.h2hn li{margin:4px 0}
+table.grid{width:auto;font-size:13px}table.grid th,table.grid td{text-align:center;padding:5px 4px;min-width:3.6em}
+table.grid th.rh{text-align:left;white-space:nowrap;padding-right:10px;color:var(--ink);border-bottom:1px solid var(--rule)}
+table.grid thead th{writing-mode:vertical-rl;transform:rotate(180deg);text-align:left;padding:6px 4px;height:8.5em;white-space:nowrap;color:var(--ink);font-weight:500}
+table.grid td.self{background:var(--rule)}
+@media(max-width:900px){.two,.recs{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.num{font-size:24px}.hd{gap:6px}.hd img,.av{width:34px;height:34px}.game{gap:4px 6px}.tm{font-size:15px}td:nth-child(2){white-space:normal}table{font-size:13px}th,td{padding:6px 4px}.hide{display:none}.fig{height:300px}}
 @media(prefers-reduced-motion:no-preference){.race path{stroke-dasharray:2000;stroke-dashoffset:2000;animation:draw 1.2s ease-out forwards}@keyframes draw{to{stroke-dashoffset:0}}}
@@ -100,7 +113,10 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--rule)}
     <div class="side-notes"><div><h2>The notebook</h2><dl id="awards"></dl></div><div><h2>Captains</h2><dl id="caps"></dl></div></div>
   </div>
 </div></section>
-<section class="band champ" style="background:var(--panel)"><div class="wrap">
+<section class="band" style="background:var(--panel)"><div class="wrap draftwrap">
+  <div><h2>Next week's draft</h2><ol id="draft"></ol><p class="small">Lowest score this week picks first.</p></div>
+</div></section>
+<section class="band champ"><div class="wrap">
   <h2 class="ch">PonyLeague Championship</h2>
   <p class="find" id="pts-find"></p>
   <div class="scroll"><table id="tbl"><thead><tr><th></th><th>Team</th><th>PF</th><th>Gap</th><th>Avg</th><th class="hide">High</th><th class="hide">Week</th></tr></thead><tbody></tbody></table></div>
@@ -108,7 +124,7 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--rule)}
   <h3>Points behind the leader, week by week</h3>
   <div class="fig"><svg id="race" class="race" role="img" aria-label="Points behind the leader by week"></svg></div>
 </div></section>
-<section class="band champ"><div class="wrap">
+<section class="band champ" style="background:var(--panel)"><div class="wrap">
   <h2 class="ch">Record Championship</h2>
   <p class="find" id="rec-find"></p>
   <div class="scroll"><table id="rtbl"><thead><tr><th></th><th>Team</th><th>W-L</th><th>Win %</th><th>PD</th><th>GB</th><th class="hide">PF</th></tr></thead><tbody></tbody></table></div>
@@ -126,8 +142,23 @@ footer{color:var(--mute);font-size:13px;border-top:1px solid var(--rule)}
   </div>
   <p class="small">Haz's weeks 1 to 5 were run by previous managers, and Sleeper has no Haz lineup for week 5 (hatched). Week 1 draft order is from Sleeper; later weeks follow the league rule.</p>
 </div></section>
-<section class="band" style="background:var(--panel)"><div class="wrap draftwrap">
-  <div><h2>Next week's draft</h2><ol id="draft"></ol><p class="small">Lowest score this week picks first.</p></div>
+<section class="band alltime" style="background:var(--panel)"><div class="wrap">
+  <h2 class="ch">All time</h2>
+  <p class="find" id="at-find"></p>
+  <div class="two">
+    <div><h3>Top 10 scores</h3><div class="scroll"><table id="top10"><thead><tr><th></th><th>Manager</th><th>Score</th><th>Week</th></tr></thead><tbody></tbody></table></div></div>
+    <div><h3>Bottom 10 scores</h3><div class="scroll"><table id="bot10"><thead><tr><th></th><th>Manager</th><th>Score</th><th>Week</th></tr></thead><tbody></tbody></table></div></div>
+  </div>
+  <h3>Records</h3>
+  <dl class="recs" id="recs"></dl>
+  <h3>Managers</h3>
+  <div class="scroll"><table id="career"><thead><tr><th></th><th>Manager</th><th>Seasons</th><th>W-L</th><th>Win %</th><th>Avg</th><th class="hide">Best</th><th title="Weeks as the top scorer">Tops</th><th title="Weeks as the lowest scorer">Lows</th></tr></thead><tbody></tbody></table></div>
+  <p class="small">Sorted on win percentage. Tops and lows count the weeks a manager had the highest or lowest score in the league. Streaks run across seasons.</p>
+  <h3>Head to head</h3>
+  <ul class="h2hn" id="h2hn"></ul>
+  <div class="scroll"><table class="grid" id="h2h"></table></div>
+  <p class="small">Current managers only. Read across: each row is that manager's record against the column. Blue is a winning record, red a losing one.</p>
+  <p class="small" id="at-notes"></p>
 </div></section>
 <footer class="band"><div class="wrap">Scores from Sleeper, captains from the league sheet. All-time comparisons use the PonyLeague record book from 2023.</div></footer>
 <script>
@@ -176,6 +207,49 @@ const bm=Math.max(...TR.bench.map(x=>x[1]));
 document.getElementById('benchrows').innerHTML=TR.bench.map((r,i)=>'<div class="br'+(i===0?' lead':'')+'"><span>'+at(r[0])+'</span><span><i class="bar" style="display:block;width:'+(r[1]/bm*100).toFixed(1)+'%"></i></span><span>'+f2(r[1]).replace(/\.\d+$/,'')+' ('+r[2]+')</span></div>').join('');
 const best=bp.find(x=>x[1]===mx),worst=bp.find(x=>x[1]===mn);
 document.getElementById('tr-find').textContent='Pick '+best[0]+' has averaged '+f2(best[1])+' a week and pick '+worst[0]+' '+f2(worst[1])+'. '+at(cr[0][0])+' has missed the fewest captain points, '+at(cr[cr.length-1][0])+' the most'+(TR.bench[0][0]===cr[cr.length-1][0]?', and has also left the most on the bench.':', and '+at(TR.bench[0][0])+' has left the most on the bench.');}
+const AT=D.alltime;
+{const wk=(y,w)=>'Wk '+w+" '"+String(y).slice(2);
+const row=(r,i,med)=>'<tr class="'+(med&&i<3?'m'+(i+1):'')+'"><td>'+(med&&i<3?'<span class="md"></span>':'')+(i+1)+'</td><td>'+at(r[0])+'</td><td>'+f2(r[1])+'</td><td>'+wk(r[2],r[3])+'</td></tr>';
+document.querySelector('#top10 tbody').innerHTML=AT.top.map((r,i)=>row(r,i,true)).join('');
+document.querySelector('#bot10 tbody').innerHTML=AT.bottom.map((r,i)=>row(r,i,false)).join('');
+const R=AT.records,gm=g=>{const [w,l]=g.ta>=g.tb?[[g.a,g.ta],[g.b,g.tb]]:[[g.b,g.tb],[g.a,g.ta]];return at(w[0])+' '+f2(w[1])+' v '+at(l[0])+' '+f2(l[1])+', '+wk(g.s,g.w);};
+const rc=(k,big,v)=>'<div><dt>'+esc(k)+'</dt><dd><b>'+big+'</b>'+v+'</dd></div>';
+const streak=x=>x[1][0]+' games, '+at(x[0])+' ('+wk(x[1][1][0],x[1][1][1])+' to '+wk(x[1][2][0],x[1][2][1])+')';
+document.getElementById('recs').innerHTML=
+ rc('Biggest win',f2(Math.abs(R.big.ta-R.big.tb)),gm(R.big))
++rc('Closest game',f2(Math.abs(R.close.ta-R.close.tb)),gm(R.close))
++rc('Highest-scoring game',f2(R.hic.ta+R.hic.tb),gm(R.hic))
++rc('Lowest-scoring game',f2(R.loc.ta+R.loc.tb),gm(R.loc))
++rc('Highest losing score',f2(Math.min(R.lose_hi.ta,R.lose_hi.tb)),gm(R.lose_hi))
++rc('Lowest winning score',f2(Math.max(R.win_lo.ta,R.win_lo.tb)),gm(R.win_lo))
++rc('Longest winning run',R.ws[1][0],streak(R.ws).replace(/^\d+ games, /,'wins, '))
++rc('Longest losing run',R.ls[1][0],streak(R.ls).replace(/^\d+ games, /,'defeats, '))
++rc('Best season average',f2(R.sbest[2]),at(R.sbest[0])+', '+R.sbest[1]+' ('+R.sbest[3]+' weeks)')
++rc('Worst season average',f2(R.sworst[2]),at(R.sworst[0])+', '+R.sworst[1]+' ('+R.sworst[3]+' weeks)')
++rc('Most weeks as top scorer',R.tops.tops,at(R.tops.t)+', in '+R.tops.n+' weeks played')
++rc('Most weeks as lowest scorer',R.lows.lows,at(R.lows.t)+', in '+R.lows.n+' weeks played');
+const yrs=a=>a.length===1?String(a[0]):"'"+String(a[0]).slice(2)+" to '"+String(a[a.length-1]).slice(2);
+document.querySelector('#career tbody').innerHTML=AT.career.map((c,i)=>'<tr class="'+(c.active?'':'old')+'"><td>'+(i+1)+'</td><td>'+at(c.t)+(c.active?'':'<span class="tagx">former</span>')+'</td><td>'+yrs(c.seasons)+'</td><td>'+c.w+'-'+c.l+(c.d?'-'+c.d:'')+'</td><td>'+c.pct.toFixed(3).replace(/^0/,'')+'</td><td>'+f2(c.avg)+'</td><td class="hide">'+f2(c.hi[0])+'</td><td>'+c.tops+'</td><td>'+c.lows+'</td></tr>').join('');
+const H=AT.h2h,act=AT.career.filter(c=>c.active).map(c=>c.t),pairs=[];
+for(const a in H)for(const b in H[a]){const e=H[a][b],g=e.w+e.l+e.d;pairs.push({a,b,g,w:e.w,l:e.l,d:e.d,pd:e.pf-e.pa,pct:(e.w+e.d/2)/g});}
+const live=pairs.filter(p=>act.includes(p.a)&&act.includes(p.b));
+const most=live.filter(p=>p.a<p.b).sort((x,y)=>y.g-x.g||Math.abs(y.pd)-Math.abs(x.pd))[0];
+const lop=live.filter(p=>p.g>=5).sort((x,y)=>y.pct-x.pct||y.pd-x.pd)[0];
+const lvl=live.filter(p=>p.g>=6&&p.w===p.l&&p.pd>0).sort((x,y)=>y.pd-x.pd)[0];
+const pdw=live.filter(p=>p.g>=5&&p.pct<=.5).sort((x,y)=>y.pd-x.pd)[0];
+const notes=[];
+const rr=p=>p.w+'-'+p.l+(p.d?'-'+p.d:'');
+if(lop) notes.push('The most one-sided rivalry: '+at(lop.a)+' is '+rr(lop)+' against '+at(lop.b)+', and '+f2(lop.pd)+' points ahead over those games.');
+if(most) notes.push('The most-played fixture is '+at(most.a)+' v '+at(most.b)+', '+most.g+' times. '+(most.w===most.l?'It is level at '+most.w+' wins each.':at(most.w>most.l?most.a:most.b)+' leads '+Math.max(most.w,most.l)+'-'+Math.min(most.w,most.l)+'.'));
+if(lvl) notes.push('Level on wins, not on points: '+at(lvl.a)+' v '+at(lvl.b)+' stands at '+lvl.w+'-'+lvl.l+', but '+at(lvl.a)+' has outscored '+at(lvl.b)+' by '+f2(lvl.pd)+' in those games.');
+if(pdw&&(!lvl||pdw.a!==lvl.a||pdw.b!==lvl.b)) notes.push('Points don\'t always follow: '+at(pdw.a)+' is only '+rr(pdw)+' against '+at(pdw.b)+' despite outscoring them by '+f2(pdw.pd)+'.');
+document.getElementById('h2hn').innerHTML=notes.map(n=>'<li>'+n+'</li>').join('');
+let g='<thead><tr><th></th>'+act.map(t=>'<th>'+at(t)+'</th>').join('')+'</tr></thead><tbody>';
+for(const a of act){g+='<tr><th class="rh">'+at(a)+'</th>';for(const b of act){if(a===b){g+='<td class="self"></td>';continue;}const e=(H[a]||{})[b];if(!e){g+='<td></td>';continue;}const n=e.w+e.l+e.d,p=(e.w+e.d/2)/n,k=Math.abs(p-.5)*2*Math.min(1,n/4);
+g+='<td title="'+at(a)+' v '+at(b)+': '+e.w+'-'+e.l+(e.d?'-'+e.d:'')+', '+(e.pf-e.pa>0?'+':'')+f2(e.pf-e.pa)+'" style="background:color-mix(in srgb,'+(p>.5?'var(--slate)':p<.5?'var(--red)':'transparent')+' '+Math.round(k*55)+'%,transparent)">'+e.w+'-'+e.l+(e.d?'-'+e.d:'')+'</td>';}g+='</tr>';}
+document.getElementById('h2h').innerHTML=g+'</tbody>';
+document.getElementById('at-find').textContent=AT.n_scores+' scores and '+AT.n_games+' games since 2023. '+at(AT.top[0][0])+"'s "+f2(AT.top[0][1])+' is still the one to beat, and '+at(R.lows.t)+' has finished bottom of the week more often than anyone else ('+R.lows.lows+' times).';
+document.getElementById('at-notes').textContent="From Sleeper's history of every PonyLeague season, checked against the league sheets. 2023 and 2024 were eight-team leagues. 2025 is counted to week 9, the last week captains were recorded. Sleeper has no captain totals for 2024 weeks 4 and 9, so those games are left out; the record book's high and low for week 9 are kept. Two scores are left out because Sleeper's totals can't be right and the true ones aren't recorded: FirstOverall in 2023 week 17 and Oriain in 2024 week 13. Callumkb ran the Haz team in 2026 weeks 1 to 4. dontbeamelt played 2023 as danhall76.";}
 const item=(k,v)=>'<dt>'+esc(k)+'</dt><dd>'+v+'</dd>';
 let aw=item('High score',at(A.high.team)+', '+f2(A.high.total)+(A.high_rank&&A.high_rank<=7?' ('+ord(A.high_rank)+' best ever)':''))
  +item('Low score',at(A.low.team)+', '+f2(A.low.total)+(A.low_rank&&A.low_rank<=7?' ('+ord(A.low_rank)+' worst ever)':''))

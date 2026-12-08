@@ -304,6 +304,154 @@ def season_trends(W):
     )
 
 
+# ---------- all time ----------
+PAST = {2023: "973879960072953856", 2024: "1124849809983819776", 2025: "1255517224970485760"}
+ALIAS = {"danhall76": "dontbeamelt", "IronPatriot": "IronPatriot1", "nate_": "Nate_", "Haz8925": "Haz"}
+# Team-weeks where Sleeper's total is missing or plainly wrong, settled from the league sheets.
+#   value = corrected total, or None to leave the score (and its game) out
+HIST_FIX = {
+    (2023, 13, "IronPatriot1"): 28.0,     # Sleeper 0, record book 28.00
+    (2023, 17, "FirstOverall"): None,     # Sleeper override 22.00 on 90.92 team points: a typo, true total unknown
+    (2024, 13, "Oriain"): None,           # Sleeper override 102.26 on 17.60 team points: not possible, unknown
+    (2025, 3, "GregKett"): 48.76,         # no override in Sleeper; record book 48.76
+    (2025, 1, "GregKett"): 98.84,         # Sleeper 98.82; 74.44 + 24.40 = 98.84
+    (2025, 1, "Nate_"): 101.54,           # Sleeper 102.54; 81.42 + 20.12 = 101.54
+}
+# Weeks Sleeper has without captain totals. Only the record book's weekly high and low survive.
+HIST_PARTIAL = {(2024, 4): [], (2024, 9): [("IronPatriot1", 159.6), ("dontbeamelt", 51.76)]}
+HIST_LAST = {2023: 18, 2024: 17, 2025: 9}   # last week the league ran captains that season
+HAZ_2026 = {1: "Callumkb", 2: "Callumkb", 3: "Callumkb", 4: "Callumkb"}
+
+
+def fetch_history():
+    os.makedirs(f"{DATA}/hist", exist_ok=True)
+    for y, lid in PAST.items():
+        ms = {w: get(f"/league/{lid}/matchups/{w}") for w in range(1, 19)}
+        json.dump(dict(users=get(f"/league/{lid}/users"), rosters=get(f"/league/{lid}/rosters"), matchups=ms),
+                  open(f"{DATA}/hist/{y}.json", "w"))
+
+
+def old_sheet_week(tab):
+    """2025 weekly tab from the old 'PonyLeague' sheet: rows of team, team pts, captain, cap pts, total."""
+    import openpyxl
+    path = f"{HERE}/sheet/ponyleague-old.xlsx"
+    if not os.path.exists(path):
+        return {}
+    out = {}
+    for r in openpyxl.load_workbook(path, data_only=True)[tab].iter_rows(values_only=True):
+        v = [x for x in r if x is not None]
+        if len(v) >= 5 and isinstance(v[0], str) and isinstance(v[4], (int, float)) and isinstance(v[1], (int, float)):
+            out[ALIAS.get(v[0], v[0])] = round(v[4], 2)
+    return out
+
+
+def alltime(W, weeks):
+    scores, games = [], []          # scores: (season, week, mgr, total); games: (season, week, a, ta, b, tb)
+    if not os.path.exists(f"{DATA}/hist/2023.json"):
+        fetch_history()
+    for y in PAST:
+        H = json.load(open(f"{DATA}/hist/{y}.json"))
+        nm = {u["user_id"]: ALIAS.get(u["display_name"], u["display_name"]) for u in H["users"]}
+        own = {r["roster_id"]: nm.get(r["owner_id"], "?") for r in H["rosters"]}
+        for w in range(1, HIST_LAST[y] + 1):
+            if (y, w) in HIST_PARTIAL:
+                scores += [(y, w, t, v) for t, v in HIST_PARTIAL[(y, w)]]
+                continue
+            ms = H["matchups"].get(str(w)) or []
+            book = old_sheet_week(f"2025 Week {w}") if y == 2025 and w == 9 else {}
+            rows = {}
+            for m in ms:
+                t = own[m["roster_id"]]
+                v = book.get(t) if book else (m.get("custom_points") if m.get("custom_points") is not None else m.get("points"))
+                v = HIST_FIX.get((y, w, t), v)
+                rows[t] = (m["matchup_id"], None if v is None else round(v, 2))
+            for t, (mid, v) in rows.items():
+                if v is not None:
+                    scores.append((y, w, t, v))
+            for t, (mid, v) in rows.items():
+                o = [(u, x) for u, (mm, x) in rows.items() if mm == mid and u != t]
+                if o and t < o[0][0] and v is not None and o[0][1] is not None:
+                    games.append((y, w, t, v, o[0][0], o[0][1]))
+    for w, rows in weeks.items():
+        if w > W:
+            continue
+        mg = lambda t: HAZ_2026.get(w, t) if t == "Haz" else t
+        for r in rows:
+            scores.append((2026, w, mg(r["team"]), r["total"]))
+            if r["team"] < r["opp"]:
+                games.append((2026, w, mg(r["team"]), r["total"], mg(r["opp"]), r["opp_total"]))
+
+    tag = lambda s: [s[2], s[3], s[0], s[1]]
+    by = sorted(scores, key=lambda s: -s[3])
+    top, bottom = [tag(s) for s in by[:10]], [tag(s) for s in by[::-1][:10]]
+
+    # career table
+    car = {}
+    for y, w, t, v in scores:
+        c = car.setdefault(t, dict(n=0, pts=0, seasons=set(), hi=None, lo=None, tops=0, lows=0, w=0, l=0, d=0, streak=[]))
+        c["n"] += 1; c["pts"] += v; c["seasons"].add(y)
+        if c["hi"] is None or v > c["hi"][0]: c["hi"] = (v, y, w)
+        if c["lo"] is None or v < c["lo"][0]: c["lo"] = (v, y, w)
+    wk = {}
+    for y, w, t, v in scores:
+        wk.setdefault((y, w), []).append((v, t))
+    for k, lst in wk.items():
+        lst.sort()   # in the two partial weeks only the high and low are known, which is all this needs
+        car[lst[-1][1]]["tops"] += 1
+        car[lst[0][1]]["lows"] += 1
+    res = []
+    for y, w, a, ta, b, tb in sorted(games):
+        ra = "W" if ta > tb else "L" if ta < tb else "D"
+        rb = {"W": "L", "L": "W", "D": "D"}[ra]
+        for t, r in ((a, ra), (b, rb)):
+            car[t][{"W": "w", "L": "l", "D": "d"}[r]] += 1
+            car[t]["streak"].append((r, y, w))
+        res.append(dict(s=y, w=w, a=a, ta=ta, b=b, tb=tb, m=round(abs(ta - tb), 2), c=round(ta + tb, 2)))
+
+    def run(seq, want):
+        best, cur, start = (0, None, None), 0, None
+        for r, y, w in seq:
+            if r == want:
+                cur += 1; start = start or (y, w)
+                if cur > best[0]: best = (cur, start, (y, w))
+            else:
+                cur, start = 0, None
+        return best
+    career = []
+    for t, c in car.items():
+        g = c["w"] + c["l"] + c["d"]
+        ws, ls = run(c["streak"], "W"), run(c["streak"], "L")
+        career.append(dict(t=t, seasons=sorted(c["seasons"]), n=c["n"], avg=round(c["pts"] / c["n"], 2), g=g, w=c["w"], l=c["l"], d=c["d"],
+                           pct=round((c["w"] + c["d"] / 2) / g, 3) if g else None, hi=c["hi"], lo=c["lo"], tops=c["tops"], lows=c["lows"],
+                           ws=ws, ls=ls, active=2026 in c["seasons"] and t != "Callumkb"))
+    career.sort(key=lambda c: (-(c["pct"] or 0), -c["avg"]))
+
+    # records
+    big = max(res, key=lambda g: g["m"]); close = min(res, key=lambda g: (g["m"], -g["c"]))
+    hic = max(res, key=lambda g: g["c"]); loc = min(res, key=lambda g: g["c"])
+    lose_hi = max(res, key=lambda g: min(g["ta"], g["tb"])); win_lo = min(res, key=lambda g: max(g["ta"], g["tb"]))
+    sw = max(career, key=lambda c: c["ws"][0]); sl = max(career, key=lambda c: c["ls"][0])
+    seas = {}
+    for y, w, t, v in scores:
+        seas.setdefault((y, t), []).append(v)
+    sbest = max(((y, t, sum(v) / len(v), len(v)) for (y, t), v in seas.items() if len(v) >= 8), key=lambda x: x[2])
+    sworst = min(((y, t, sum(v) / len(v), len(v)) for (y, t), v in seas.items() if len(v) >= 8), key=lambda x: x[2])
+    gm = lambda g: dict(s=g["s"], w=g["w"], a=g["a"], ta=g["ta"], b=g["b"], tb=g["tb"])
+    records = dict(big=gm(big), close=gm(close), hic=gm(hic), loc=gm(loc), lose_hi=gm(lose_hi), win_lo=gm(win_lo),
+                   ws=[sw["t"], sw["ws"]], ls=[sl["t"], sl["ls"]],
+                   sbest=[sbest[1], sbest[0], round(sbest[2], 2), sbest[3]], sworst=[sworst[1], sworst[0], round(sworst[2], 2), sworst[3]],
+                   tops=max(career, key=lambda c: c["tops"]), lows=max(career, key=lambda c: c["lows"]))
+
+    # head to head
+    h2h = {}
+    for g in res:
+        for x, y_, tx, ty in ((g["a"], g["b"], g["ta"], g["tb"]), (g["b"], g["a"], g["tb"], g["ta"])):
+            e = h2h.setdefault(x, {}).setdefault(y_, dict(w=0, l=0, d=0, pf=0, pa=0, last=None))
+            e["w" if tx > ty else "l" if tx < ty else "d"] += 1
+            e["pf"] = round(e["pf"] + tx, 2); e["pa"] = round(e["pa"] + ty, 2); e["last"] = [g["s"], g["w"]]
+    return dict(top=top, bottom=bottom, career=career, records=records, h2h=h2h, n_scores=len(scores), n_games=len(res))
+
+
 def build(W):
     names = load("names")
     caps_in = json.load(open(f"{HERE}/captains.json")) if os.path.exists(f"{HERE}/captains.json") else {}
@@ -437,7 +585,7 @@ def build(W):
     for wk in weeks.values():
         for r in wk:
             r.pop("m", None); r.pop("starters", None)
-    data = dict(trends=season_trends(W), info=team_info(), copy=copy, week=W, season="2026", games=games, table=now,
+    data = dict(alltime=alltime(W, weeks), trends=season_trends(W), info=team_info(), copy=copy, week=W, season="2026", games=games, table=now,
                 rec=sorted(now, key=lambda d: d["rec_pos"]), rec_race=rec_race, award=award, race=race,
                 draft=[[r["next_pick"], r["team"], r["total"]] for r in draft])
     os.makedirs(OUT, exist_ok=True)
