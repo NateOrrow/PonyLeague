@@ -602,6 +602,10 @@ def build(W):
             drafts.from_draft(copy["draft_url"].rstrip("/").split("/")[-1], users_)
         except Exception as e:
             print("WARNING: could not save the draft from", copy["draft_url"], e)
+    # the drafts page for the season, through next week's draft when its link is in
+    import subprocess
+    nxt = W + 1 if "/draft/" in (copy.get("draft_url") or "") else W
+    subprocess.run([sys.executable, f"{HERE}/draft_page.py", str(nxt), str(W)], check=True, cwd=HERE)
     title = copy.get("headline") or f"Week {W}"
     desc = copy.get("dek") or f"PonyLeague week {W}: results, both championships and next week's draft."
     esc = lambda x: x.replace("&", "&amp;").replace('"', "&quot;").replace("<", "&lt;")
@@ -648,6 +652,7 @@ def publish(W):
     if W >= latest:
         shutil.copy(f"{OUT}/week-{W}.html", f"{docs}/index.html")
         shutil.copy(f"{OUT}/post-{W}.json", f"{docs}/latest.json")   # a new week here triggers the Discord post
+        shutil.copy(f"{OUT}/drafts.html", f"{docs}/drafts.html")
     print("copied week", W, "into docs/. Commit and push to make it live.")
 
 
