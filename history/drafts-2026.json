@@ -1,0 +1,7573 @@
+{
+ "1": {
+  "src": "Sleeper draft",
+  "order": {
+   "Rateus": 1,
+   "GregKett": 3,
+   "Nate_": 5,
+   "Oriain": 8,
+   "allanwithtwols": 10,
+   "FirstOverall": 6,
+   "p0nyboy1": 7,
+   "dontbeamelt": 4,
+   "CleanElvis": 9,
+   "Haz": 2
+  },
+  "notes": [],
+  "teams": {
+   "Rateus": [
+    {
+     "id": "9509",
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "nfl": "ATL",
+     "rnd": 1,
+     "pick": 1
+    },
+    {
+     "id": "8137",
+     "name": "George Pickens",
+     "pos": "WR",
+     "nfl": "DAL",
+     "rnd": 2,
+     "pick": 20
+    },
+    {
+     "id": "8144",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "nfl": "NO",
+     "rnd": 3,
+     "pick": 21
+    },
+    {
+     "id": "12508",
+     "name": "Jaxson Dart",
+     "pos": "QB",
+     "nfl": "NYG",
+     "rnd": 4,
+     "pick": 40
+    },
+    {
+     "id": "8267",
+     "name": "Nakobe Dean",
+     "pos": "LB",
+     "nfl": "LV",
+     "rnd": 5,
+     "pick": 41
+    },
+    {
+     "id": "7611",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "nfl": "NE",
+     "rnd": 6,
+     "pick": 60
+    },
+    {
+     "id": "9997",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "nfl": "BAL",
+     "rnd": 7,
+     "pick": 61
+    }
+   ],
+   "Haz": [
+    {
+     "id": "9221",
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "nfl": "DET",
+     "rnd": 1,
+     "pick": 2
+    },
+    {
+     "id": "7569",
+     "name": "Nico Collins",
+     "pos": "WR",
+     "nfl": "HOU",
+     "rnd": 2,
+     "pick": 19
+    },
+    {
+     "id": "11604",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "nfl": "LV",
+     "rnd": 3,
+     "pick": 22
+    },
+    {
+     "id": "5991",
+     "name": "Maxx Crosby",
+     "pos": "DE",
+     "nfl": "LV",
+     "rnd": 4,
+     "pick": 39
+    },
+    {
+     "id": "11566",
+     "name": "Jayden Daniels",
+     "pos": "QB",
+     "nfl": "WAS",
+     "rnd": 5,
+     "pick": 42
+    },
+    {
+     "id": "10229",
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "nfl": "KC",
+     "rnd": 6,
+     "pick": 59
+    },
+    {
+     "id": "559",
+     "name": "Tim Tebow",
+     "pos": "TE",
+     "nfl": null,
+     "rnd": 7,
+     "pick": 62
+    }
+   ],
+   "GregKett": [
+    {
+     "id": "9488",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "nfl": "SEA",
+     "rnd": 1,
+     "pick": 3
+    },
+    {
+     "id": "9224",
+     "name": "Chase Brown",
+     "pos": "RB",
+     "nfl": "CIN",
+     "rnd": 2,
+     "pick": 18
+    },
+    {
+     "id": "3198",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "nfl": "BAL",
+     "rnd": 3,
+     "pick": 23
+    },
+    {
+     "id": "6904",
+     "name": "Jalen Hurts",
+     "pos": "QB",
+     "nfl": "PHI",
+     "rnd": 4,
+     "pick": 38
+    },
+    {
+     "id": "6125",
+     "name": "Jeffery Simmons",
+     "pos": "DT",
+     "nfl": "CHI",
+     "rnd": 5,
+     "pick": 43
+    },
+    {
+     "id": "6801",
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "nfl": "CIN",
+     "rnd": 6,
+     "pick": 58
+    },
+    {
+     "id": "8146",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "nfl": "NYJ",
+     "rnd": 7,
+     "pick": 63
+    }
+   ],
+   "dontbeamelt": [
+    {
+     "id": "9226",
+     "name": "De'Von Achane",
+     "pos": "RB",
+     "nfl": "MIA",
+     "rnd": 1,
+     "pick": 4
+    },
+    {
+     "id": "8151",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "nfl": "KC",
+     "rnd": 2,
+     "pick": 17
+    },
+    {
+     "id": "4881",
+     "name": "Lamar Jackson",
+     "pos": "QB",
+     "nfl": "BAL",
+     "rnd": 3,
+     "pick": 24
+    },
+    {
+     "id": "11635",
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "nfl": "LAC",
+     "rnd": 4,
+     "pick": 37
+    },
+    {
+     "id": "8289",
+     "name": "Aidan Hutchinson",
+     "pos": "DL",
+     "nfl": "DET",
+     "rnd": 5,
+     "pick": 44
+    },
+    {
+     "id": "12517",
+     "name": "Colston Loveland",
+     "pos": "TE",
+     "nfl": "CHI",
+     "rnd": 6,
+     "pick": 57
+    },
+    {
+     "id": "4070",
+     "name": "T.J. Watt",
+     "pos": "LB",
+     "nfl": "PIT",
+     "rnd": 7,
+     "pick": 64
+    }
+   ],
+   "Nate_": [
+    {
+     "id": "6813",
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "nfl": "IND",
+     "rnd": 1,
+     "pick": 5
+    },
+    {
+     "id": "6794",
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "nfl": "MIN",
+     "rnd": 2,
+     "pick": 16
+    },
+    {
+     "id": "8112",
+     "name": "Drake London",
+     "pos": "WR",
+     "nfl": "ATL",
+     "rnd": 3,
+     "pick": 25
+    },
+    {
+     "id": "3294",
+     "name": "Dak Prescott",
+     "pos": "QB",
+     "nfl": "DAL",
+     "rnd": 4,
+     "pick": 36
+    },
+    {
+     "id": "4960",
+     "name": "Roquan Smith",
+     "pos": "LB",
+     "nfl": "BAL",
+     "rnd": 5,
+     "pick": 45
+    },
+    {
+     "id": "12514",
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "nfl": "TB",
+     "rnd": 6,
+     "pick": 56
+    },
+    {
+     "id": "12518",
+     "name": "Tyler Warren",
+     "pos": "TE",
+     "nfl": "IND",
+     "rnd": 7,
+     "pick": 65
+    }
+   ],
+   "FirstOverall": [
+    {
+     "id": "8138",
+     "name": "James Cook III",
+     "pos": "RB",
+     "nfl": "BUF",
+     "rnd": 1,
+     "pick": 6
+    },
+    {
+     "id": "12507",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "nfl": "LAC",
+     "rnd": 2,
+     "pick": 15
+    },
+    {
+     "id": "7543",
+     "name": "Travis Etienne Jr.",
+     "pos": "RB",
+     "nfl": "NO",
+     "rnd": 3,
+     "pick": 26
+    },
+    {
+     "id": "11560",
+     "name": "Caleb Williams",
+     "pos": "QB",
+     "nfl": "CHI",
+     "rnd": 4,
+     "pick": 35
+    },
+    {
+     "id": "12578",
+     "name": "Carson Schwesinger",
+     "pos": "LB",
+     "nfl": "CLE",
+     "rnd": 5,
+     "pick": 46
+    },
+    {
+     "id": "5892",
+     "name": "David Montgomery",
+     "pos": "RB",
+     "nfl": "HOU",
+     "rnd": 6,
+     "pick": 55
+    },
+    {
+     "id": "12512",
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "nfl": "CLE",
+     "rnd": 7,
+     "pick": 66
+    }
+   ],
+   "p0nyboy1": [
+    {
+     "id": "6786",
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "nfl": "DAL",
+     "rnd": 1,
+     "pick": 7
+    },
+    {
+     "id": "4984",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "nfl": "BUF",
+     "rnd": 2,
+     "pick": 14
+    },
+    {
+     "id": "8130",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "nfl": "ARI",
+     "rnd": 3,
+     "pick": 27
+    },
+    {
+     "id": "8150",
+     "name": "Kyren Williams",
+     "pos": "RB",
+     "nfl": "LAR",
+     "rnd": 4,
+     "pick": 34
+    },
+    {
+     "id": "6949",
+     "name": "Jordyn Brooks",
+     "pos": "LB",
+     "nfl": "MIA",
+     "rnd": 5,
+     "pick": 47
+    },
+    {
+     "id": "13287",
+     "name": "Jeremiyah Love",
+     "pos": "RB",
+     "nfl": "ARI",
+     "rnd": 6,
+     "pick": 54
+    },
+    {
+     "id": "167",
+     "name": "Tom Brady",
+     "pos": "QB",
+     "nfl": null,
+     "rnd": 7,
+     "pick": 67
+    }
+   ],
+   "Oriain": [
+    {
+     "id": "7547",
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "nfl": "DET",
+     "rnd": 1,
+     "pick": 8
+    },
+    {
+     "id": "5859",
+     "name": "A.J. Brown",
+     "pos": "WR",
+     "nfl": "NE",
+     "rnd": 2,
+     "pick": 13
+    },
+    {
+     "id": "11564",
+     "name": "Drake Maye",
+     "pos": "QB",
+     "nfl": "NE",
+     "rnd": 3,
+     "pick": 28
+    },
+    {
+     "id": "7526",
+     "name": "Jaylen Waddle",
+     "pos": "WR",
+     "nfl": "DEN",
+     "rnd": 4,
+     "pick": 33
+    },
+    {
+     "id": "10880",
+     "name": "Jack Campbell",
+     "pos": "LB",
+     "nfl": "DET",
+     "rnd": 5,
+     "pick": 48
+    },
+    {
+     "id": "12526",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "nfl": "CAR",
+     "rnd": 6,
+     "pick": 53
+    },
+    {
+     "id": "4983",
+     "name": "DJ Moore",
+     "pos": "WR",
+     "nfl": "BUF",
+     "rnd": 7,
+     "pick": 68
+    }
+   ],
+   "CleanElvis": [
+    {
+     "id": "4034",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "nfl": "SF",
+     "rnd": 1,
+     "pick": 9
+    },
+    {
+     "id": "4866",
+     "name": "Saquon Barkley",
+     "pos": "RB",
+     "nfl": "PHI",
+     "rnd": 2,
+     "pick": 12
+    },
+    {
+     "id": "6770",
+     "name": "Joe Burrow",
+     "pos": "QB",
+     "nfl": "CIN",
+     "rnd": 3,
+     "pick": 29
+    },
+    {
+     "id": "11632",
+     "name": "Malik Nabers",
+     "pos": "WR",
+     "nfl": "NYG",
+     "rnd": 4,
+     "pick": 32
+    },
+    {
+     "id": "5332",
+     "name": "Foyesade Oluokun",
+     "pos": "LB",
+     "nfl": "JAX",
+     "rnd": 5,
+     "pick": 49
+    },
+    {
+     "id": "12527",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "nfl": "LV",
+     "rnd": 6,
+     "pick": 52
+    },
+    {
+     "id": "9484",
+     "name": "Tucker Kraft",
+     "pos": "TE",
+     "nfl": "GB",
+     "rnd": 7,
+     "pick": 69
+    }
+   ],
+   "allanwithtwols": [
+    {
+     "id": "7564",
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "nfl": "CIN",
+     "rnd": 1,
+     "pick": 10
+    },
+    {
+     "id": "9493",
+     "name": "Puka Nacua",
+     "pos": "WR",
+     "nfl": "LAR",
+     "rnd": 2,
+     "pick": 11
+    },
+    {
+     "id": "3973",
+     "name": "Myles Garrett",
+     "pos": "DE",
+     "nfl": "LAR",
+     "rnd": 3,
+     "pick": 30
+    },
+    {
+     "id": "7588",
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "nfl": "DAL",
+     "rnd": 4,
+     "pick": 31
+    },
+    {
+     "id": "7525",
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "nfl": "PHI",
+     "rnd": 5,
+     "pick": 50
+    },
+    {
+     "id": "6797",
+     "name": "Justin Herbert",
+     "pos": "QB",
+     "nfl": "LAC",
+     "rnd": 6,
+     "pick": 51
+    },
+    {
+     "id": "5862",
+     "name": "Brian Burns",
+     "pos": "DE",
+     "nfl": "NYG",
+     "rnd": 7,
+     "pick": 70
+    }
+   ]
+  }
+ },
+ "2": {
+  "src": "rebuilt from adds",
+  "order": {},
+  "notes": [],
+  "teams": {
+   "Haz": [
+    {
+     "id": "7547",
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "nfl": "DET",
+     "at": 1789685345632,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8151",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "nfl": "KC",
+     "at": 1789685356088,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6790",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "nfl": "CHI",
+     "at": 1789685388475,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12481",
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "nfl": "NYG",
+     "at": 1789685396577,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11560",
+     "name": "Caleb Williams",
+     "pos": "QB",
+     "nfl": "CHI",
+     "at": 1789685404872,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5991",
+     "name": "Maxx Crosby",
+     "pos": "DE",
+     "nfl": "LV",
+     "at": 1789685415107,
+     "kind": "free_agent"
+    }
+   ],
+   "GregKett": [
+    {
+     "id": "6813",
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "nfl": "IND",
+     "at": 1789508472986,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4866",
+     "name": "Saquon Barkley",
+     "pos": "RB",
+     "nfl": "PHI",
+     "at": 1789508479406,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8112",
+     "name": "Drake London",
+     "pos": "WR",
+     "nfl": "ATL",
+     "at": 1789585913760,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11564",
+     "name": "Drake Maye",
+     "pos": "QB",
+     "nfl": "NE",
+     "at": 1789624420453,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6815",
+     "name": "Zack Baun",
+     "pos": "LB",
+     "nfl": "PHI",
+     "at": 1789674726665,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7525",
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "nfl": "PHI",
+     "at": 1789676073379,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6801",
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1789794697956,
+     "kind": "free_agent"
+    }
+   ],
+   "allanwithtwols": [
+    {
+     "id": "9221",
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "nfl": "DET",
+     "at": 1789592184425,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4881",
+     "name": "Lamar Jackson",
+     "pos": "QB",
+     "nfl": "BAL",
+     "at": 1789592193822,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8144",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "nfl": "NO",
+     "at": 1789592211030,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13379",
+     "name": "Josiah Trotter",
+     "pos": "LB",
+     "nfl": "TB",
+     "at": 1789658787593,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8167",
+     "name": "Christian Watson",
+     "pos": "WR",
+     "nfl": "GB",
+     "at": 1789658805939,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5041",
+     "name": "Fred Warner",
+     "pos": "LB",
+     "nfl": "SF",
+     "at": 1789722094987,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8146",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "nfl": "NYJ",
+     "at": 1789722142524,
+     "kind": "free_agent"
+    }
+   ],
+   "Nate_": [
+    {
+     "id": "4034",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "nfl": "SF",
+     "at": 1789508555982,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7564",
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1789552401637,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7588",
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "nfl": "DAL",
+     "at": 1789678933338,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3294",
+     "name": "Dak Prescott",
+     "pos": "QB",
+     "nfl": "DAL",
+     "at": 1789678941165,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12578",
+     "name": "Carson Schwesinger",
+     "pos": "LB",
+     "nfl": "CLE",
+     "at": 1789678949601,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5022",
+     "name": "Dallas Goedert",
+     "pos": "TE",
+     "nfl": "PHI",
+     "at": 1789678956484,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12530",
+     "name": "Travis Hunter",
+     "pos": "DB",
+     "nfl": "JAX",
+     "at": 1789737625162,
+     "kind": "free_agent"
+    }
+   ],
+   "Oriain": [
+    {
+     "id": "9488",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "nfl": "SEA",
+     "at": 1789552466013,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6904",
+     "name": "Jalen Hurts",
+     "pos": "QB",
+     "nfl": "PHI",
+     "at": 1789626478212,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8130",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "nfl": "ARI",
+     "at": 1789626483473,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8289",
+     "name": "Aidan Hutchinson",
+     "pos": "DL",
+     "nfl": "DET",
+     "at": 1789675369166,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4983",
+     "name": "DJ Moore",
+     "pos": "WR",
+     "nfl": "BUF",
+     "at": 1789675469468,
+     "kind": "free_agent"
+    }
+   ],
+   "p0nyboy1": [
+    {
+     "id": "6794",
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "nfl": "MIN",
+     "at": 1789507417719,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12527",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "nfl": "LV",
+     "at": 1789507429407,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11563",
+     "name": "Bo Nix",
+     "pos": "QB",
+     "nfl": "DEN",
+     "at": 1789624680275,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8137",
+     "name": "George Pickens",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1789624699375,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8267",
+     "name": "Nakobe Dean",
+     "pos": "LB",
+     "nfl": "LV",
+     "at": 1789674773657,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11604",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "nfl": "LV",
+     "at": 1789674838089,
+     "kind": "free_agent"
+    },
+    {
+     "id": "559",
+     "name": "Tim Tebow",
+     "pos": "TE",
+     "nfl": null,
+     "at": 1789737680354,
+     "kind": "free_agent"
+    }
+   ],
+   "Rateus": [
+    {
+     "id": "7569",
+     "name": "Nico Collins",
+     "pos": "WR",
+     "nfl": "HOU",
+     "at": 1789507373012,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6786",
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1789507379861,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12526",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "nfl": "CAR",
+     "at": 1789623694751,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8183",
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "nfl": "SF",
+     "at": 1789623705551,
+     "kind": "free_agent"
+    },
+    {
+     "id": "10880",
+     "name": "Jack Campbell",
+     "pos": "LB",
+     "nfl": "DET",
+     "at": 1789674834901,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8150",
+     "name": "Kyren Williams",
+     "pos": "RB",
+     "nfl": "LAR",
+     "at": 1789674849890,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2216",
+     "name": "Mike Evans",
+     "pos": "WR",
+     "nfl": "SF",
+     "at": 1789734884140,
+     "kind": "free_agent"
+    }
+   ],
+   "dontbeamelt": [
+    {
+     "id": "11566",
+     "name": "Jayden Daniels",
+     "pos": "QB",
+     "nfl": "WAS",
+     "at": 1789712937559,
+     "kind": "commissioner"
+    },
+    {
+     "id": "13287",
+     "name": "Jeremiyah Love",
+     "pos": "RB",
+     "nfl": "ARI",
+     "at": 1789712937559,
+     "kind": "commissioner"
+    },
+    {
+     "id": "4070",
+     "name": "T.J. Watt",
+     "pos": "LB",
+     "nfl": "PIT",
+     "at": 1789712937559,
+     "kind": "commissioner"
+    },
+    {
+     "id": "9226",
+     "name": "De'Von Achane",
+     "pos": "RB",
+     "nfl": "MIA",
+     "at": 1789712937559,
+     "kind": "commissioner"
+    },
+    {
+     "id": "9493",
+     "name": "Puka Nacua",
+     "pos": "WR",
+     "nfl": "LAR",
+     "at": 1789712937559,
+     "kind": "commissioner"
+    }
+   ],
+   "CleanElvis": [
+    {
+     "id": "4984",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "nfl": "BUF",
+     "at": 1789626318148,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3198",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "nfl": "BAL",
+     "at": 1789626328437,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12507",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "nfl": "LAC",
+     "at": 1789626342299,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6949",
+     "name": "Jordyn Brooks",
+     "pos": "LB",
+     "nfl": "MIA",
+     "at": 1789672675916,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11632",
+     "name": "Malik Nabers",
+     "pos": "WR",
+     "nfl": "NYG",
+     "at": 1789672682778,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4151",
+     "name": "Jake Butt",
+     "pos": "TE",
+     "nfl": null,
+     "at": 1789721963950,
+     "kind": "free_agent"
+    }
+   ],
+   "FirstOverall": [
+    {
+     "id": "9509",
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "nfl": "ATL",
+     "at": 1789556868177,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5892",
+     "name": "David Montgomery",
+     "pos": "RB",
+     "nfl": "HOU",
+     "at": 1789568284907,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4960",
+     "name": "Roquan Smith",
+     "pos": "LB",
+     "nfl": "BAL",
+     "at": 1789676139399,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12508",
+     "name": "Jaxson Dart",
+     "pos": "QB",
+     "nfl": "NYG",
+     "at": 1789676145849,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9224",
+     "name": "Chase Brown",
+     "pos": "RB",
+     "nfl": "CIN",
+     "at": 1789676182796,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8155",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "nfl": "NYJ",
+     "at": 1789713093508,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2133",
+     "name": "Davante Adams",
+     "pos": "WR",
+     "nfl": "LAR",
+     "at": 1789721958367,
+     "kind": "free_agent"
+    }
+   ]
+  }
+ },
+ "3": {
+  "src": "rebuilt from adds",
+  "order": {},
+  "notes": [],
+  "teams": {
+   "Haz": [
+    {
+     "id": "5849",
+     "name": "Kyler Murray",
+     "pos": "QB",
+     "nfl": "MIN",
+     "at": 1790295902089,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7564",
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1790295912598,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6794",
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "nfl": "MIN",
+     "at": 1790295915984,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7525",
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "nfl": "PHI",
+     "at": 1790295919140,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5041",
+     "name": "Fred Warner",
+     "pos": "LB",
+     "nfl": "SF",
+     "at": 1790295943075,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4866",
+     "name": "Saquon Barkley",
+     "pos": "RB",
+     "nfl": "PHI",
+     "at": 1790295950279,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2133",
+     "name": "Davante Adams",
+     "pos": "WR",
+     "nfl": "LAR",
+     "at": 1790328838703,
+     "kind": "free_agent"
+    }
+   ],
+   "GregKett": [
+    {
+     "id": "9488",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "nfl": "SEA",
+     "at": 1790096066797,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9224",
+     "name": "Chase Brown",
+     "pos": "RB",
+     "nfl": "CIN",
+     "at": 1790161376128,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12507",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "nfl": "LAC",
+     "at": 1790192242775,
+     "kind": "free_agent"
+    },
+    {
+     "id": "421",
+     "name": "Matthew Stafford",
+     "pos": "QB",
+     "nfl": "LAR",
+     "at": 1790256831644,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7627",
+     "name": "Greg Rousseau",
+     "pos": "DE",
+     "nfl": "BUF",
+     "at": 1790278335600,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11687",
+     "name": "Edgerrin Cooper",
+     "pos": "LB",
+     "nfl": "GB",
+     "at": 1790278381966,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8112",
+     "name": "Drake London",
+     "pos": "WR",
+     "nfl": "ATL",
+     "at": 1790323858958,
+     "kind": "free_agent"
+    }
+   ],
+   "allanwithtwols": [
+    {
+     "id": "8183",
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "nfl": "SF",
+     "at": 1790280198342,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8151",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "nfl": "KC",
+     "at": 1790280202533,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6786",
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1790280230615,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8167",
+     "name": "Christian Watson",
+     "pos": "WR",
+     "nfl": "GB",
+     "at": 1790280263133,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8289",
+     "name": "Aidan Hutchinson",
+     "pos": "DL",
+     "nfl": "DET",
+     "at": 1790280282833,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8146",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "nfl": "NYJ",
+     "at": 1790326778235,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12578",
+     "name": "Carson Schwesinger",
+     "pos": "LB",
+     "nfl": "CLE",
+     "at": 1790326785604,
+     "kind": "free_agent"
+    }
+   ],
+   "Nate_": [
+    {
+     "id": "4034",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "nfl": "SF",
+     "at": 1790169216428,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8138",
+     "name": "James Cook III",
+     "pos": "RB",
+     "nfl": "BUF",
+     "at": 1790169220052,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3163",
+     "name": "Jared Goff",
+     "pos": "QB",
+     "nfl": "DET",
+     "at": 1790205955017,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8150",
+     "name": "Kyren Williams",
+     "pos": "RB",
+     "nfl": "LAR",
+     "at": 1790205967501,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4960",
+     "name": "Roquan Smith",
+     "pos": "LB",
+     "nfl": "BAL",
+     "at": 1790317877170,
+     "kind": "free_agent"
+    },
+    {
+     "id": "536",
+     "name": "Antonio Brown",
+     "pos": "WR",
+     "nfl": null,
+     "at": 1790329942859,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12518",
+     "name": "Tyler Warren",
+     "pos": "TE",
+     "nfl": "IND",
+     "at": 1790330019745,
+     "kind": "free_agent"
+    }
+   ],
+   "Oriain": [
+    {
+     "id": "4046",
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "nfl": "KC",
+     "at": 1790191019444,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7547",
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "nfl": "DET",
+     "at": 1790191022535,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8144",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "nfl": "NO",
+     "at": 1790191024700,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8330",
+     "name": "Quentin Lake",
+     "pos": "DB",
+     "nfl": "LAR",
+     "at": 1790270142582,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7594",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "nfl": "CAR",
+     "at": 1790270154816,
+     "kind": "free_agent"
+    },
+    {
+     "id": "1466",
+     "name": "Travis Kelce",
+     "pos": "TE",
+     "nfl": "KC",
+     "at": 1790326482536,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12481",
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "nfl": "NYG",
+     "at": 1790326487965,
+     "kind": "free_agent"
+    }
+   ],
+   "p0nyboy1": [
+    {
+     "id": "6813",
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "nfl": "IND",
+     "at": 1790269615272,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6904",
+     "name": "Jalen Hurts",
+     "pos": "QB",
+     "nfl": "PHI",
+     "at": 1790269623115,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12526",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "nfl": "CAR",
+     "at": 1790269632061,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7553",
+     "name": "Kyle Pitts Sr.",
+     "pos": "TE",
+     "nfl": "ATL",
+     "at": 1790269931124,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2617",
+     "name": "Alex Singleton",
+     "pos": "LB",
+     "nfl": "DEN",
+     "at": 1790323026995,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5998",
+     "name": "Clifton Duck",
+     "pos": "CB",
+     "nfl": null,
+     "at": 1790323037697,
+     "kind": "free_agent"
+    }
+   ],
+   "Rateus": [
+    {
+     "id": "3198",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "nfl": "BAL",
+     "at": 1790107799282,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8130",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "nfl": "ARI",
+     "at": 1790107806889,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6770",
+     "name": "Joe Burrow",
+     "pos": "QB",
+     "nfl": "CIN",
+     "at": 1790201262542,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11646",
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "nfl": "CAR",
+     "at": 1790201274896,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8155",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "nfl": "NYJ",
+     "at": 1790271964787,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7648",
+     "name": "Nick Bolton",
+     "pos": "LB",
+     "nfl": "KC",
+     "at": 1790271973651,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7588",
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "nfl": "DAL",
+     "at": 1790330403920,
+     "kind": "free_agent"
+    }
+   ],
+   "dontbeamelt": [
+    {
+     "id": "4881",
+     "name": "Lamar Jackson",
+     "pos": "QB",
+     "nfl": "BAL",
+     "at": 1790317634909,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9509",
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "nfl": "ATL",
+     "at": 1790317639236,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9226",
+     "name": "De'Von Achane",
+     "pos": "RB",
+     "nfl": "MIA",
+     "at": 1790317647209,
+     "kind": "free_agent"
+    },
+    {
+     "id": "10229",
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "nfl": "KC",
+     "at": 1790317662309,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11667",
+     "name": "Dallas Turner",
+     "pos": "LB",
+     "nfl": "MIN",
+     "at": 1790317674804,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8228",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "nfl": "PIT",
+     "at": 1790515388196,
+     "kind": "free_agent"
+    }
+   ],
+   "CleanElvis": [
+    {
+     "id": "4984",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "nfl": "BUF",
+     "at": 1790196137960,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12527",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "nfl": "LV",
+     "at": 1790196148083,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6801",
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1790316218622,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11635",
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "nfl": "LAC",
+     "at": 1790316226797,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6949",
+     "name": "Jordyn Brooks",
+     "pos": "LB",
+     "nfl": "MIA",
+     "at": 1790316235452,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9487",
+     "name": "Parker Washington",
+     "pos": "WR",
+     "nfl": "JAX",
+     "at": 1790316242863,
+     "kind": "free_agent"
+    }
+   ],
+   "FirstOverall": [
+    {
+     "id": "9221",
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "nfl": "DET",
+     "at": 1790171277533,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8137",
+     "name": "George Pickens",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1790171283762,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3294",
+     "name": "Dak Prescott",
+     "pos": "QB",
+     "nfl": "DAL",
+     "at": 1790171293840,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5892",
+     "name": "David Montgomery",
+     "pos": "RB",
+     "nfl": "HOU",
+     "at": 1790269985080,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7526",
+     "name": "Jaylen Waddle",
+     "pos": "WR",
+     "nfl": "DEN",
+     "at": 1790270004803,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11665",
+     "name": "Jared Verse",
+     "pos": "DL",
+     "nfl": "CLE",
+     "at": 1790311151017,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6790",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "nfl": "CHI",
+     "at": 1790311160519,
+     "kind": "free_agent"
+    }
+   ]
+  }
+ },
+ "4": {
+  "src": "rebuilt from adds",
+  "order": {},
+  "notes": [],
+  "teams": {
+   "Haz": [
+    {
+     "id": "9488",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "nfl": "SEA",
+     "at": 1790878336208,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8146",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "nfl": "NYJ",
+     "at": 1790878339413,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9487",
+     "name": "Parker Washington",
+     "pos": "WR",
+     "nfl": "JAX",
+     "at": 1790878346698,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8167",
+     "name": "Christian Watson",
+     "pos": "WR",
+     "nfl": "GB",
+     "at": 1790878350956,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4070",
+     "name": "T.J. Watt",
+     "pos": "LB",
+     "nfl": "PIT",
+     "at": 1790878362042,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3163",
+     "name": "Jared Goff",
+     "pos": "QB",
+     "nfl": "DET",
+     "at": 1790878372223,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11604",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "nfl": "LV",
+     "at": 1790878379163,
+     "kind": "free_agent"
+    }
+   ],
+   "GregKett": [
+    {
+     "id": "6786",
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1790702507020,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3198",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "nfl": "BAL",
+     "at": 1790702516208,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8183",
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "nfl": "SF",
+     "at": 1790785252104,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9493",
+     "name": "Puka Nacua",
+     "pos": "WR",
+     "nfl": "LAR",
+     "at": 1790785261837,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8267",
+     "name": "Nakobe Dean",
+     "pos": "LB",
+     "nfl": "LV",
+     "at": 1790851742282,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12526",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "nfl": "CAR",
+     "at": 1790851750187,
+     "kind": "free_agent"
+    }
+   ],
+   "allanwithtwols": [
+    {
+     "id": "8112",
+     "name": "Drake London",
+     "pos": "WR",
+     "nfl": "ATL",
+     "at": 1790707467083,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4984",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "nfl": "BUF",
+     "at": 1790707472801,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7525",
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "nfl": "PHI",
+     "at": 1790789685692,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9224",
+     "name": "Chase Brown",
+     "pos": "RB",
+     "nfl": "CIN",
+     "at": 1790789699777,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7569",
+     "name": "Nico Collins",
+     "pos": "WR",
+     "nfl": "HOU",
+     "at": 1790852454221,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8680",
+     "name": "Jack Gibbens",
+     "pos": "LB",
+     "nfl": "ARI",
+     "at": 1790852464162,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12573",
+     "name": "Mason Graham",
+     "pos": "DL",
+     "nfl": "CLE",
+     "at": 1790881379172,
+     "kind": "free_agent"
+    }
+   ],
+   "Nate_": [
+    {
+     "id": "4034",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "nfl": "SF",
+     "at": 1790751714650,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8138",
+     "name": "James Cook III",
+     "pos": "RB",
+     "nfl": "BUF",
+     "at": 1790751718496,
+     "kind": "free_agent"
+    },
+    {
+     "id": "421",
+     "name": "Matthew Stafford",
+     "pos": "QB",
+     "nfl": "LAR",
+     "at": 1790789163053,
+     "kind": "free_agent"
+    },
+    {
+     "id": "10229",
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "nfl": "KC",
+     "at": 1790789173612,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13453",
+     "name": "Jacob Rodriguez",
+     "pos": "LB",
+     "nfl": "MIA",
+     "at": 1790862165166,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4866",
+     "name": "Saquon Barkley",
+     "pos": "RB",
+     "nfl": "PHI",
+     "at": 1790928296579,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7553",
+     "name": "Kyle Pitts Sr.",
+     "pos": "TE",
+     "nfl": "ATL",
+     "at": 1790928325554,
+     "kind": "free_agent"
+    }
+   ],
+   "Oriain": [
+    {
+     "id": "8144",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "nfl": "NO",
+     "at": 1790708453942,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8130",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "nfl": "ARI",
+     "at": 1790708457808,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7523",
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "nfl": "JAX",
+     "at": 1790760168447,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12490",
+     "name": "Bhayshul Tuten",
+     "pos": "RB",
+     "nfl": "JAX",
+     "at": 1790792601528,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11584",
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "nfl": "TB",
+     "at": 1790874201245,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7627",
+     "name": "Greg Rousseau",
+     "pos": "DE",
+     "nfl": "BUF",
+     "at": 1790874216603,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12501",
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "nfl": "GB",
+     "at": 1790880549135,
+     "kind": "free_agent"
+    }
+   ],
+   "p0nyboy1": [
+    {
+     "id": "9221",
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "nfl": "DET",
+     "at": 1790689547252,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8150",
+     "name": "Kyren Williams",
+     "pos": "RB",
+     "nfl": "LAR",
+     "at": 1790729610660,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4881",
+     "name": "Lamar Jackson",
+     "pos": "QB",
+     "nfl": "BAL",
+     "at": 1790729620829,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12481",
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "nfl": "NYG",
+     "at": 1790849567041,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2617",
+     "name": "Alex Singleton",
+     "pos": "LB",
+     "nfl": "DEN",
+     "at": 1790849575222,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12518",
+     "name": "Tyler Warren",
+     "pos": "TE",
+     "nfl": "IND",
+     "at": 1790965201395,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12517",
+     "name": "Colston Loveland",
+     "pos": "TE",
+     "nfl": "CHI",
+     "at": 1790965220284,
+     "kind": "free_agent"
+    }
+   ],
+   "Rateus": [
+    {
+     "id": "6813",
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "nfl": "IND",
+     "at": 1790696539845,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9997",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "nfl": "BAL",
+     "at": 1790707422422,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2133",
+     "name": "Davante Adams",
+     "pos": "WR",
+     "nfl": "LAR",
+     "at": 1790760147366,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6770",
+     "name": "Joe Burrow",
+     "pos": "QB",
+     "nfl": "CIN",
+     "at": 1790791467107,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7648",
+     "name": "Nick Bolton",
+     "pos": "LB",
+     "nfl": "KC",
+     "at": 1790851251862,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7594",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "nfl": "CAR",
+     "at": 1790852225556,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8228",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "nfl": "PIT",
+     "at": 1790880693755,
+     "kind": "free_agent"
+    }
+   ],
+   "dontbeamelt": [
+    {
+     "id": "9509",
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "nfl": "ATL",
+     "at": 1790861335835,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13287",
+     "name": "Jeremiyah Love",
+     "pos": "RB",
+     "nfl": "ARI",
+     "at": 1790861343205,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7588",
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "nfl": "DAL",
+     "at": 1790861347001,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4943",
+     "name": "Sam Darnold",
+     "pos": "QB",
+     "nfl": "SEA",
+     "at": 1790861374740,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6794",
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "nfl": "MIN",
+     "at": 1790861381578,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8289",
+     "name": "Aidan Hutchinson",
+     "pos": "DL",
+     "nfl": "DET",
+     "at": 1790861388551,
+     "kind": "free_agent"
+    }
+   ],
+   "CleanElvis": [
+    {
+     "id": "12527",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "nfl": "LV",
+     "at": 1790921294575,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8151",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "nfl": "KC",
+     "at": 1790921301919,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3294",
+     "name": "Dak Prescott",
+     "pos": "QB",
+     "nfl": "DAL",
+     "at": 1790921308623,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6949",
+     "name": "Jordyn Brooks",
+     "pos": "LB",
+     "nfl": "MIA",
+     "at": 1790921320661,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2216",
+     "name": "Mike Evans",
+     "pos": "WR",
+     "nfl": "SF",
+     "at": 1790921330197,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6801",
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1790921390490,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12519",
+     "name": "Luther Burden III",
+     "pos": "WR",
+     "nfl": "CHI",
+     "at": 1790921401258,
+     "kind": "free_agent"
+    }
+   ],
+   "FirstOverall": [
+    {
+     "id": "4046",
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "nfl": "KC",
+     "at": 1790851637929,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7564",
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1790851645832,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4960",
+     "name": "Roquan Smith",
+     "pos": "LB",
+     "nfl": "BAL",
+     "at": 1790851652658,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7526",
+     "name": "Jaylen Waddle",
+     "pos": "WR",
+     "nfl": "DEN",
+     "at": 1790851679990,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8137",
+     "name": "George Pickens",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1790851685806,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7547",
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "nfl": "DET",
+     "at": 1790851691230,
+     "kind": "free_agent"
+    }
+   ]
+  }
+ },
+ "5": {
+  "src": "rebuilt from adds",
+  "order": {},
+  "notes": [],
+  "teams": {
+   "Haz": [],
+   "GregKett": [
+    {
+     "id": "4034",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "nfl": "SF",
+     "at": 1791399959415,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8138",
+     "name": "James Cook III",
+     "pos": "RB",
+     "nfl": "BUF",
+     "at": 1791399966868,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11564",
+     "name": "Drake Maye",
+     "pos": "QB",
+     "nfl": "NE",
+     "at": 1791468966243,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8137",
+     "name": "George Pickens",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1791468996829,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8267",
+     "name": "Nakobe Dean",
+     "pos": "LB",
+     "nfl": "LV",
+     "at": 1791534925250,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2133",
+     "name": "Davante Adams",
+     "pos": "WR",
+     "nfl": "LAR",
+     "at": 1791535679579,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13279",
+     "name": "Carnell Tate",
+     "pos": "WR",
+     "nfl": "TEN",
+     "at": 1791561164020,
+     "kind": "free_agent"
+    }
+   ],
+   "allanwithtwols": [
+    {
+     "id": "7547",
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "nfl": "DET",
+     "at": 1791448897627,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8112",
+     "name": "Drake London",
+     "pos": "WR",
+     "nfl": "ATL",
+     "at": 1791448907141,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7564",
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1791485875882,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3163",
+     "name": "Jared Goff",
+     "pos": "QB",
+     "nfl": "DET",
+     "at": 1791485885099,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4070",
+     "name": "T.J. Watt",
+     "pos": "LB",
+     "nfl": "PIT",
+     "at": 1791541597668,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8167",
+     "name": "Christian Watson",
+     "pos": "WR",
+     "nfl": "GB",
+     "at": 1791560747019,
+     "kind": "free_agent"
+    },
+    {
+     "id": "23",
+     "name": "Jason Witten",
+     "pos": "TE",
+     "nfl": null,
+     "at": 1791560754925,
+     "kind": "free_agent"
+    }
+   ],
+   "Nate_": [
+    {
+     "id": "9509",
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "nfl": "ATL",
+     "at": 1791399913647,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8144",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "nfl": "NO",
+     "at": 1791462373266,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6770",
+     "name": "Joe Burrow",
+     "pos": "QB",
+     "nfl": "CIN",
+     "at": 1791467931073,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7627",
+     "name": "Greg Rousseau",
+     "pos": "DE",
+     "nfl": "BUF",
+     "at": 1791485150954,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9997",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "nfl": "BAL",
+     "at": 1791544602025,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5846",
+     "name": "DK Metcalf",
+     "pos": "WR",
+     "nfl": "PIT",
+     "at": 1791544607089,
+     "kind": "free_agent"
+    }
+   ],
+   "Oriain": [
+    {
+     "id": "9488",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "nfl": "SEA",
+     "at": 1791462824884,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7588",
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "nfl": "DAL",
+     "at": 1791462828261,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3294",
+     "name": "Dak Prescott",
+     "pos": "QB",
+     "nfl": "DAL",
+     "at": 1791486190058,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11435",
+     "name": "Emanuel Wilson",
+     "pos": "RB",
+     "nfl": "SEA",
+     "at": 1791486209059,
+     "kind": "free_agent"
+    },
+    {
+     "id": "10892",
+     "name": "Will Anderson Jr.",
+     "pos": "DL",
+     "nfl": "HOU",
+     "at": 1791486217133,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12501",
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "nfl": "GB",
+     "at": 1791544663332,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8148",
+     "name": "Jameson Williams",
+     "pos": "WR",
+     "nfl": "DET",
+     "at": 1791544667471,
+     "kind": "free_agent"
+    }
+   ],
+   "p0nyboy1": [
+    {
+     "id": "6794",
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "nfl": "MIN",
+     "at": 1791467967980,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12507",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "nfl": "LAC",
+     "at": 1791467976730,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12527",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "nfl": "LV",
+     "at": 1791468617584,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11563",
+     "name": "Bo Nix",
+     "pos": "QB",
+     "nfl": "DEN",
+     "at": 1791468916571,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2617",
+     "name": "Alex Singleton",
+     "pos": "LB",
+     "nfl": "DEN",
+     "at": 1791531044791,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11559",
+     "name": "Michael Penix Jr.",
+     "pos": "QB",
+     "nfl": "ATL",
+     "at": 1791536750012,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4217",
+     "name": "George Kittle",
+     "pos": "TE",
+     "nfl": "SF",
+     "at": 1791559712478,
+     "kind": "free_agent"
+    }
+   ],
+   "Rateus": [
+    {
+     "id": "6813",
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "nfl": "IND",
+     "at": 1791396354590,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8130",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "nfl": "ARI",
+     "at": 1791399908243,
+     "kind": "free_agent"
+    },
+    {
+     "id": "10232",
+     "name": "Michael Wilson",
+     "pos": "WR",
+     "nfl": "ARI",
+     "at": 1791468568284,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3257",
+     "name": "Jacoby Brissett",
+     "pos": "QB",
+     "nfl": "BAL",
+     "at": 1791468914118,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13377",
+     "name": "Arvell Reese",
+     "pos": "LB",
+     "nfl": "NYG",
+     "at": 1791521112383,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6790",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "nfl": "CHI",
+     "at": 1791536727255,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13287",
+     "name": "Jeremiyah Love",
+     "pos": "RB",
+     "nfl": "ARI",
+     "at": 1791559541278,
+     "kind": "free_agent"
+    }
+   ],
+   "dontbeamelt": [
+    {
+     "id": "6786",
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1791485374111,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7569",
+     "name": "Nico Collins",
+     "pos": "WR",
+     "nfl": "HOU",
+     "at": 1791485381885,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11566",
+     "name": "Jayden Daniels",
+     "pos": "QB",
+     "nfl": "WAS",
+     "at": 1791485395956,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7526",
+     "name": "Jaylen Waddle",
+     "pos": "WR",
+     "nfl": "DEN",
+     "at": 1791733914044,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12512",
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "nfl": "CLE",
+     "at": 1791733923265,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12517",
+     "name": "Colston Loveland",
+     "pos": "TE",
+     "nfl": "CHI",
+     "at": 1791733933534,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13453",
+     "name": "Jacob Rodriguez",
+     "pos": "LB",
+     "nfl": "MIA",
+     "at": 1791733948955,
+     "kind": "free_agent"
+    }
+   ],
+   "CleanElvis": [
+    {
+     "id": "8228",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "nfl": "PIT",
+     "at": 1791468944617,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8150",
+     "name": "Kyren Williams",
+     "pos": "RB",
+     "nfl": "LAR",
+     "at": 1791468953713,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3198",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "nfl": "BAL",
+     "at": 1791468972751,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7523",
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "nfl": "JAX",
+     "at": 1791468982589,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5041",
+     "name": "Fred Warner",
+     "pos": "LB",
+     "nfl": "SF",
+     "at": 1791748836530,
+     "kind": "free_agent"
+    }
+   ],
+   "FirstOverall": [
+    {
+     "id": "9221",
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "nfl": "DET",
+     "at": 1791469067716,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4984",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "nfl": "BUF",
+     "at": 1791469074303,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9224",
+     "name": "Chase Brown",
+     "pos": "RB",
+     "nfl": "CIN",
+     "at": 1791469080781,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11584",
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "nfl": "TB",
+     "at": 1791530441334,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4960",
+     "name": "Roquan Smith",
+     "pos": "LB",
+     "nfl": "BAL",
+     "at": 1791530454851,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5892",
+     "name": "David Montgomery",
+     "pos": "RB",
+     "nfl": "HOU",
+     "at": 1791544520398,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12518",
+     "name": "Tyler Warren",
+     "pos": "TE",
+     "nfl": "IND",
+     "at": 1791544528991,
+     "kind": "free_agent"
+    }
+   ]
+  }
+ },
+ "6": {
+  "src": "rebuilt from adds",
+  "order": {},
+  "notes": [
+   "Haz: Brock Bowers added then removed within minutes, ignored",
+   "Haz: Malik Nabers added then removed within minutes, ignored",
+   "Haz: Bhayshul Tuten added then removed within minutes, ignored",
+   "Haz: Travis Hunter added then removed within minutes, ignored",
+   "Haz: Matthew Stafford added then removed within minutes, ignored",
+   "Haz: Aidan Hutchinson added then removed within minutes, ignored",
+   "Haz: Puka Nacua added then removed within minutes, ignored"
+  ],
+  "teams": {
+   "Haz": [
+    {
+     "id": "11564",
+     "name": "Drake Maye",
+     "pos": "QB",
+     "nfl": "NE",
+     "at": 1792059714210,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8112",
+     "name": "Drake London",
+     "pos": "WR",
+     "nfl": "ATL",
+     "at": 1792059722161,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3198",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "nfl": "BAL",
+     "at": 1792059740446,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11584",
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "nfl": "TB",
+     "at": 1792059754314,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4070",
+     "name": "T.J. Watt",
+     "pos": "LB",
+     "nfl": "PIT",
+     "at": 1792106861662,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12514",
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "nfl": "TB",
+     "at": 1792106881970,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8131",
+     "name": "Isaiah Likely",
+     "pos": "TE",
+     "nfl": "NYG",
+     "at": 1792177302682,
+     "kind": "free_agent"
+    }
+   ],
+   "GregKett": [
+    {
+     "id": "4034",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "nfl": "SF",
+     "at": 1791985733647,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11604",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "nfl": "LV",
+     "at": 1791997932270,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9997",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "nfl": "BAL",
+     "at": 1792048279709,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4046",
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "nfl": "KC",
+     "at": 1792051683284,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7648",
+     "name": "Nick Bolton",
+     "pos": "LB",
+     "nfl": "KC",
+     "at": 1792092445864,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8146",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "nfl": "NYJ",
+     "at": 1792096107937,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3172",
+     "name": "DeForest Buckner",
+     "pos": "DT",
+     "nfl": "SF",
+     "at": 1792162799101,
+     "kind": "free_agent"
+    }
+   ],
+   "allanwithtwols": [
+    {
+     "id": "8151",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "nfl": "KC",
+     "at": 1792100341126,
+     "kind": "free_agent"
+    },
+    {
+     "id": "421",
+     "name": "Matthew Stafford",
+     "pos": "QB",
+     "nfl": "LAR",
+     "at": 1792100344678,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8144",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "nfl": "NO",
+     "at": 1792100348842,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12527",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "nfl": "LV",
+     "at": 1792100363866,
+     "kind": "free_agent"
+    },
+    {
+     "id": "10232",
+     "name": "Michael Wilson",
+     "pos": "WR",
+     "nfl": "ARI",
+     "at": 1792100368983,
+     "kind": "free_agent"
+    },
+    {
+     "id": "10892",
+     "name": "Will Anderson Jr.",
+     "pos": "DL",
+     "nfl": "HOU",
+     "at": 1792100403045,
+     "kind": "free_agent"
+    }
+   ],
+   "Nate_": [
+    {
+     "id": "9493",
+     "name": "Puka Nacua",
+     "pos": "WR",
+     "nfl": "LAR",
+     "at": 1791978538658,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8228",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "nfl": "PIT",
+     "at": 1792009678142,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8183",
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "nfl": "SF",
+     "at": 1792009918010,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5041",
+     "name": "Fred Warner",
+     "pos": "LB",
+     "nfl": "SF",
+     "at": 1792091673321,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12518",
+     "name": "Tyler Warren",
+     "pos": "TE",
+     "nfl": "IND",
+     "at": 1792093144169,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13279",
+     "name": "Carnell Tate",
+     "pos": "WR",
+     "nfl": "TEN",
+     "at": 1792134593185,
+     "kind": "free_agent"
+    }
+   ],
+   "Oriain": [
+    {
+     "id": "8138",
+     "name": "James Cook III",
+     "pos": "RB",
+     "nfl": "BUF",
+     "at": 1791981819899,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12501",
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "nfl": "GB",
+     "at": 1792020479834,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6804",
+     "name": "Jordan Love",
+     "pos": "QB",
+     "nfl": "GB",
+     "at": 1792020501883,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11646",
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "nfl": "CAR",
+     "at": 1792057382850,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8339",
+     "name": "Kyle Hamilton",
+     "pos": "DB",
+     "nfl": "BAL",
+     "at": 1792091647820,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11581",
+     "name": "MarShawn Lloyd",
+     "pos": "RB",
+     "nfl": "GB",
+     "at": 1792097485903,
+     "kind": "free_agent"
+    }
+   ],
+   "p0nyboy1": [
+    {
+     "id": "9488",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "nfl": "SEA",
+     "at": 1791999368383,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8130",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "nfl": "ARI",
+     "at": 1792009762477,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11632",
+     "name": "Malik Nabers",
+     "pos": "WR",
+     "nfl": "NYG",
+     "at": 1792009822294,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2617",
+     "name": "Alex Singleton",
+     "pos": "LB",
+     "nfl": "DEN",
+     "at": 1792079920406,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7523",
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "nfl": "JAX",
+     "at": 1792079928220,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7553",
+     "name": "Kyle Pitts Sr.",
+     "pos": "TE",
+     "nfl": "ATL",
+     "at": 1792161209536,
+     "kind": "free_agent"
+    },
+    {
+     "id": "515",
+     "name": "Rob Gronkowski",
+     "pos": "TE",
+     "nfl": null,
+     "at": 1792161218556,
+     "kind": "free_agent"
+    }
+   ],
+   "Rateus": [
+    {
+     "id": "6813",
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "nfl": "IND",
+     "at": 1791982646284,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8167",
+     "name": "Christian Watson",
+     "pos": "WR",
+     "nfl": "GB",
+     "at": 1792001307376,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7611",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "nfl": "NE",
+     "at": 1792043152665,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3294",
+     "name": "Dak Prescott",
+     "pos": "QB",
+     "nfl": "DAL",
+     "at": 1792051813660,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8267",
+     "name": "Nakobe Dean",
+     "pos": "LB",
+     "nfl": "LV",
+     "at": 1792092173407,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2133",
+     "name": "Davante Adams",
+     "pos": "WR",
+     "nfl": "LAR",
+     "at": 1792097084163,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4217",
+     "name": "George Kittle",
+     "pos": "TE",
+     "nfl": "SF",
+     "at": 1792162338528,
+     "kind": "free_agent"
+    }
+   ],
+   "dontbeamelt": [
+    {
+     "id": "9509",
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "nfl": "ATL",
+     "at": 1792077911626,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7569",
+     "name": "Nico Collins",
+     "pos": "WR",
+     "nfl": "HOU",
+     "at": 1792077917026,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9228",
+     "name": "Bryce Young",
+     "pos": "QB",
+     "nfl": "CAR",
+     "at": 1792077924187,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4960",
+     "name": "Roquan Smith",
+     "pos": "LB",
+     "nfl": "BAL",
+     "at": 1792077930379,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8137",
+     "name": "George Pickens",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1792077941490,
+     "kind": "free_agent"
+    }
+   ],
+   "CleanElvis": [
+    {
+     "id": "8150",
+     "name": "Kyren Williams",
+     "pos": "RB",
+     "nfl": "LAR",
+     "at": 1792051766194,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7588",
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "nfl": "DAL",
+     "at": 1792051769610,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7594",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "nfl": "CAR",
+     "at": 1792051776857,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11566",
+     "name": "Jayden Daniels",
+     "pos": "QB",
+     "nfl": "WAS",
+     "at": 1792051783318,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9487",
+     "name": "Parker Washington",
+     "pos": "WR",
+     "nfl": "JAX",
+     "at": 1792100776806,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7672",
+     "name": "Ernest Jones IV",
+     "pos": "LB",
+     "nfl": "SEA",
+     "at": 1792100786072,
+     "kind": "free_agent"
+    }
+   ],
+   "FirstOverall": [
+    {
+     "id": "4984",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "nfl": "BUF",
+     "at": 1792050163245,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6786",
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1792050169726,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12526",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "nfl": "CAR",
+     "at": 1792050178609,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7627",
+     "name": "Greg Rousseau",
+     "pos": "DE",
+     "nfl": "BUF",
+     "at": 1792093240665,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2216",
+     "name": "Mike Evans",
+     "pos": "WR",
+     "nfl": "SF",
+     "at": 1792093285366,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6790",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "nfl": "CHI",
+     "at": 1792328823849,
+     "kind": "free_agent"
+    }
+   ]
+  }
+ },
+ "7": {
+  "src": "rebuilt from adds",
+  "order": {},
+  "notes": [],
+  "teams": {
+   "Haz": [
+    {
+     "id": "9221",
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "nfl": "DET",
+     "at": 1792589417938,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11604",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "nfl": "LV",
+     "at": 1792611033896,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8137",
+     "name": "George Pickens",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1792611045885,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4046",
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "nfl": "KC",
+     "at": 1792672247395,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8289",
+     "name": "Aidan Hutchinson",
+     "pos": "DL",
+     "nfl": "DET",
+     "at": 1792672262087,
+     "kind": "free_agent"
+    },
+    {
+     "id": "10859",
+     "name": "Sam LaPorta",
+     "pos": "TE",
+     "nfl": "DET",
+     "at": 1792746768375,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6801",
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1792746779623,
+     "kind": "free_agent"
+    }
+   ],
+   "GregKett": [
+    {
+     "id": "6813",
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "nfl": "IND",
+     "at": 1792599148638,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3198",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "nfl": "BAL",
+     "at": 1792599151585,
+     "kind": "free_agent"
+    },
+    {
+     "id": "421",
+     "name": "Matthew Stafford",
+     "pos": "QB",
+     "nfl": "LAR",
+     "at": 1792660995689,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8130",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "nfl": "ARI",
+     "at": 1792661002390,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8267",
+     "name": "Nakobe Dean",
+     "pos": "LB",
+     "nfl": "LV",
+     "at": 1792695663432,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12527",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "nfl": "LV",
+     "at": 1792695672430,
+     "kind": "free_agent"
+    }
+   ],
+   "allanwithtwols": [
+    {
+     "id": "8150",
+     "name": "Kyren Williams",
+     "pos": "RB",
+     "nfl": "LAR",
+     "at": 1792689595034,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8151",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "nfl": "KC",
+     "at": 1792689598360,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6804",
+     "name": "Jordan Love",
+     "pos": "QB",
+     "nfl": "GB",
+     "at": 1792689601697,
+     "kind": "free_agent"
+    },
+    {
+     "id": "10892",
+     "name": "Will Anderson Jr.",
+     "pos": "DL",
+     "nfl": "HOU",
+     "at": 1792689612542,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6790",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "nfl": "CHI",
+     "at": 1792689863005,
+     "kind": "free_agent"
+    }
+   ],
+   "Nate_": [
+    {
+     "id": "4034",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "nfl": "SF",
+     "at": 1792609514792,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7569",
+     "name": "Nico Collins",
+     "pos": "WR",
+     "nfl": "HOU",
+     "at": 1792661134383,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12526",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "nfl": "CAR",
+     "at": 1792661139331,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12545",
+     "name": "Tyler Shough",
+     "pos": "QB",
+     "nfl": "NO",
+     "at": 1792672322222,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7672",
+     "name": "Ernest Jones IV",
+     "pos": "LB",
+     "nfl": "SEA",
+     "at": 1792672357052,
+     "kind": "free_agent"
+    }
+   ],
+   "Oriain": [
+    {
+     "id": "7547",
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "nfl": "DET",
+     "at": 1792599096077,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12501",
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "nfl": "GB",
+     "at": 1792599101883,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8148",
+     "name": "Jameson Williams",
+     "pos": "WR",
+     "nfl": "DET",
+     "at": 1792660991338,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11564",
+     "name": "Drake Maye",
+     "pos": "QB",
+     "nfl": "NE",
+     "at": 1792661000931,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11646",
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "nfl": "CAR",
+     "at": 1792692972177,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8339",
+     "name": "Kyle Hamilton",
+     "pos": "DB",
+     "nfl": "BAL",
+     "at": 1792692995226,
+     "kind": "free_agent"
+    }
+   ],
+   "p0nyboy1": [
+    {
+     "id": "6786",
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1792599115474,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6794",
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "nfl": "MIN",
+     "at": 1792599127088,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8131",
+     "name": "Isaiah Likely",
+     "pos": "TE",
+     "nfl": "NYG",
+     "at": 1792660918419,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6770",
+     "name": "Joe Burrow",
+     "pos": "QB",
+     "nfl": "CIN",
+     "at": 1792660926348,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2617",
+     "name": "Alex Singleton",
+     "pos": "LB",
+     "nfl": "DEN",
+     "at": 1792689546544,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12519",
+     "name": "Luther Burden III",
+     "pos": "WR",
+     "nfl": "CHI",
+     "at": 1792689554975,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7128",
+     "name": "John Penisini",
+     "pos": "NT",
+     "nfl": null,
+     "at": 1792764398684,
+     "kind": "free_agent"
+    }
+   ],
+   "Rateus": [
+    {
+     "id": "9493",
+     "name": "Puka Nacua",
+     "pos": "WR",
+     "nfl": "LAR",
+     "at": 1792596591074,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9997",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "nfl": "BAL",
+     "at": 1792609707236,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8167",
+     "name": "Christian Watson",
+     "pos": "WR",
+     "nfl": "GB",
+     "at": 1792621908789,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3163",
+     "name": "Jared Goff",
+     "pos": "QB",
+     "nfl": "DET",
+     "at": 1792666585140,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8329",
+     "name": "Devin Lloyd",
+     "pos": "LB",
+     "nfl": "CAR",
+     "at": 1792672310093,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11584",
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "nfl": "TB",
+     "at": 1792699221141,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4881",
+     "name": "Lamar Jackson",
+     "pos": "QB",
+     "nfl": "BAL",
+     "at": 1792747089623,
+     "kind": "free_agent"
+    }
+   ],
+   "dontbeamelt": [
+    {
+     "id": "7564",
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1792672870658,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11632",
+     "name": "Malik Nabers",
+     "pos": "WR",
+     "nfl": "NYG",
+     "at": 1792672874472,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8228",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "nfl": "PIT",
+     "at": 1792672879386,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3294",
+     "name": "Dak Prescott",
+     "pos": "QB",
+     "nfl": "DAL",
+     "at": 1792672886712,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13453",
+     "name": "Jacob Rodriguez",
+     "pos": "LB",
+     "nfl": "MIA",
+     "at": 1792672917486,
+     "kind": "free_agent"
+    }
+   ],
+   "CleanElvis": [
+    {
+     "id": "9509",
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "nfl": "ATL",
+     "at": 1792601555036,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7588",
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "nfl": "DAL",
+     "at": 1792601561844,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7594",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "nfl": "CAR",
+     "at": 1792661501204,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8183",
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "nfl": "SF",
+     "at": 1792661508905,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5041",
+     "name": "Fred Warner",
+     "pos": "LB",
+     "nfl": "SF",
+     "at": 1792707382367,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7525",
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "nfl": "PHI",
+     "at": 1792707396311,
+     "kind": "free_agent"
+    }
+   ],
+   "FirstOverall": [
+    {
+     "id": "8112",
+     "name": "Drake London",
+     "pos": "WR",
+     "nfl": "ATL",
+     "at": 1792652979890,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8144",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "nfl": "NO",
+     "at": 1792652985007,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9488",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "nfl": "SEA",
+     "at": 1792653000095,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11560",
+     "name": "Caleb Williams",
+     "pos": "QB",
+     "nfl": "CHI",
+     "at": 1792668621543,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6183",
+     "name": "Andrew Van Ginkel",
+     "pos": "LB",
+     "nfl": "MIN",
+     "at": 1792683289431,
+     "kind": "free_agent"
+    }
+   ]
+  }
+ },
+ "8": {
+  "src": "rebuilt from adds",
+  "order": {},
+  "notes": [],
+  "teams": {
+   "Haz": [
+    {
+     "id": "9509",
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "nfl": "ATL",
+     "at": 1793180165653,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12527",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "nfl": "LV",
+     "at": 1793194560120,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3198",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "nfl": "BAL",
+     "at": 1793213420205,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12578",
+     "name": "Carson Schwesinger",
+     "pos": "LB",
+     "nfl": "CLE",
+     "at": 1793308204852,
+     "kind": "free_agent"
+    },
+    {
+     "id": "421",
+     "name": "Matthew Stafford",
+     "pos": "QB",
+     "nfl": "LAR",
+     "at": 1793308233234,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12518",
+     "name": "Tyler Warren",
+     "pos": "TE",
+     "nfl": "IND",
+     "at": 1793382610317,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7553",
+     "name": "Kyle Pitts Sr.",
+     "pos": "TE",
+     "nfl": "ATL",
+     "at": 1793382622629,
+     "kind": "free_agent"
+    }
+   ],
+   "GregKett": [
+    {
+     "id": "7564",
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1793186049218,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8150",
+     "name": "Kyren Williams",
+     "pos": "RB",
+     "nfl": "LAR",
+     "at": 1793189060565,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5850",
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "nfl": "GB",
+     "at": 1793258669353,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4881",
+     "name": "Lamar Jackson",
+     "pos": "QB",
+     "nfl": "BAL",
+     "at": 1793278163557,
+     "kind": "free_agent"
+    },
+    {
+     "id": "10880",
+     "name": "Jack Campbell",
+     "pos": "LB",
+     "nfl": "DET",
+     "at": 1793312580513,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6790",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "nfl": "CHI",
+     "at": 1793362666384,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4046",
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "nfl": "KC",
+     "at": 1793385250791,
+     "kind": "free_agent"
+    }
+   ],
+   "allanwithtwols": [
+    {
+     "id": "9488",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "nfl": "SEA",
+     "at": 1793211949205,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4984",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "nfl": "BUF",
+     "at": 1793211953458,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6801",
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1793211972854,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2617",
+     "name": "Alex Singleton",
+     "pos": "LB",
+     "nfl": "DEN",
+     "at": 1793288854962,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7594",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "nfl": "CAR",
+     "at": 1793288869974,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7611",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "nfl": "NE",
+     "at": 1793386214998,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6125",
+     "name": "Jeffery Simmons",
+     "pos": "DT",
+     "nfl": "CHI",
+     "at": 1793386226184,
+     "kind": "free_agent"
+    }
+   ],
+   "Nate_": [
+    {
+     "id": "9221",
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "nfl": "DET",
+     "at": 1793211403688,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11584",
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "nfl": "TB",
+     "at": 1793211412940,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8112",
+     "name": "Drake London",
+     "pos": "WR",
+     "nfl": "ATL",
+     "at": 1793211419548,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11566",
+     "name": "Jayden Daniels",
+     "pos": "QB",
+     "nfl": "WAS",
+     "at": 1793288181207,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7627",
+     "name": "Greg Rousseau",
+     "pos": "DE",
+     "nfl": "BUF",
+     "at": 1793289549503,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8148",
+     "name": "Jameson Williams",
+     "pos": "WR",
+     "nfl": "DET",
+     "at": 1793380853429,
+     "kind": "free_agent"
+    },
+    {
+     "id": "559",
+     "name": "Tim Tebow",
+     "pos": "TE",
+     "nfl": null,
+     "at": 1793385403054,
+     "kind": "free_agent"
+    }
+   ],
+   "Oriain": [
+    {
+     "id": "8228",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "nfl": "PIT",
+     "at": 1793190838261,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9997",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "nfl": "BAL",
+     "at": 1793190844120,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6770",
+     "name": "Joe Burrow",
+     "pos": "QB",
+     "nfl": "CIN",
+     "at": 1793286382959,
+     "kind": "free_agent"
+    },
+    {
+     "id": "10232",
+     "name": "Michael Wilson",
+     "pos": "WR",
+     "nfl": "ARI",
+     "at": 1793286388222,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6217",
+     "name": "Blake Cashman",
+     "pos": "LB",
+     "nfl": "MIN",
+     "at": 1793309467363,
+     "kind": "free_agent"
+    }
+   ],
+   "p0nyboy1": [
+    {
+     "id": "8130",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "nfl": "ARI",
+     "at": 1793191168096,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8138",
+     "name": "James Cook III",
+     "pos": "RB",
+     "nfl": "BUF",
+     "at": 1793191188487,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9487",
+     "name": "Parker Washington",
+     "pos": "WR",
+     "nfl": "JAX",
+     "at": 1793270402401,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7523",
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "nfl": "JAX",
+     "at": 1793270409396,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13365",
+     "name": "Anthony Hill Jr.",
+     "pos": "LB",
+     "nfl": "TEN",
+     "at": 1793357633582,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12519",
+     "name": "Luther Burden III",
+     "pos": "WR",
+     "nfl": "CHI",
+     "at": 1793357640829,
+     "kind": "free_agent"
+    }
+   ],
+   "Rateus": [
+    {
+     "id": "6786",
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1793178333282,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6794",
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "nfl": "MIN",
+     "at": 1793190842247,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9224",
+     "name": "Chase Brown",
+     "pos": "RB",
+     "nfl": "CIN",
+     "at": 1793214353008,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6804",
+     "name": "Jordan Love",
+     "pos": "QB",
+     "nfl": "GB",
+     "at": 1793283719416,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8267",
+     "name": "Nakobe Dean",
+     "pos": "LB",
+     "nfl": "LV",
+     "at": 1793304747231,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12495",
+     "name": "Ollie Gordon II",
+     "pos": "RB",
+     "nfl": "MIA",
+     "at": 1793366350776,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5967",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "nfl": "TEN",
+     "at": 1793383855628,
+     "kind": "free_agent"
+    }
+   ],
+   "dontbeamelt": [
+    {
+     "id": "9493",
+     "name": "Puka Nacua",
+     "pos": "WR",
+     "nfl": "LAR",
+     "at": 1793302554012,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11604",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "nfl": "LV",
+     "at": 1793302560177,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4866",
+     "name": "Saquon Barkley",
+     "pos": "RB",
+     "nfl": "PHI",
+     "at": 1793302570933,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11560",
+     "name": "Caleb Williams",
+     "pos": "QB",
+     "nfl": "CHI",
+     "at": 1793302582309,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13453",
+     "name": "Jacob Rodriguez",
+     "pos": "LB",
+     "nfl": "MIA",
+     "at": 1793302600523,
+     "kind": "free_agent"
+    }
+   ],
+   "CleanElvis": [
+    {
+     "id": "12490",
+     "name": "Bhayshul Tuten",
+     "pos": "RB",
+     "nfl": "JAX",
+     "at": 1793283755123,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8151",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "nfl": "KC",
+     "at": 1793283761815,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7588",
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "nfl": "DAL",
+     "at": 1793283768399,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11564",
+     "name": "Drake Maye",
+     "pos": "QB",
+     "nfl": "NE",
+     "at": 1793283776760,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7672",
+     "name": "Ernest Jones IV",
+     "pos": "LB",
+     "nfl": "SEA",
+     "at": 1793311393159,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12514",
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "nfl": "TB",
+     "at": 1793385594801,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4381",
+     "name": "Taysom Hill",
+     "pos": "TE",
+     "nfl": null,
+     "at": 1793385601375,
+     "kind": "free_agent"
+    }
+   ],
+   "FirstOverall": [
+    {
+     "id": "7547",
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "nfl": "DET",
+     "at": 1793302762240,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6813",
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "nfl": "IND",
+     "at": 1793302774980,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8137",
+     "name": "George Pickens",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1793302787727,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3294",
+     "name": "Dak Prescott",
+     "pos": "QB",
+     "nfl": "DAL",
+     "at": 1793302793265,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4960",
+     "name": "Roquan Smith",
+     "pos": "LB",
+     "nfl": "BAL",
+     "at": 1793389853558,
+     "kind": "free_agent"
+    },
+    {
+     "id": "425",
+     "name": "Clay Matthews",
+     "pos": "LB",
+     "nfl": null,
+     "at": 1793389867484,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8146",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "nfl": "NYJ",
+     "at": 1793389876751,
+     "kind": "free_agent"
+    }
+   ]
+  }
+ },
+ "9": {
+  "src": "rebuilt from adds",
+  "order": {},
+  "notes": [],
+  "teams": {
+   "Haz": [
+    {
+     "id": "9488",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "nfl": "SEA",
+     "at": 1793720515295,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7569",
+     "name": "Nico Collins",
+     "pos": "WR",
+     "nfl": "HOU",
+     "at": 1793781644453,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11584",
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "nfl": "TB",
+     "at": 1793781658257,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3163",
+     "name": "Jared Goff",
+     "pos": "QB",
+     "nfl": "DET",
+     "at": 1793866558096,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5041",
+     "name": "Fred Warner",
+     "pos": "LB",
+     "nfl": "SF",
+     "at": 1793866571902,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12517",
+     "name": "Colston Loveland",
+     "pos": "TE",
+     "nfl": "CHI",
+     "at": 1793901239566,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13286",
+     "name": "Jadarian Price",
+     "pos": "RB",
+     "nfl": "SEA",
+     "at": 1793901251271,
+     "kind": "free_agent"
+    }
+   ],
+   "GregKett": [
+    {
+     "id": "9493",
+     "name": "Puka Nacua",
+     "pos": "WR",
+     "nfl": "LAR",
+     "at": 1793722631032,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8138",
+     "name": "James Cook III",
+     "pos": "RB",
+     "nfl": "BUF",
+     "at": 1793781158078,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6794",
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "nfl": "MIN",
+     "at": 1793793984763,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11560",
+     "name": "Caleb Williams",
+     "pos": "QB",
+     "nfl": "CHI",
+     "at": 1793829184281,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8267",
+     "name": "Nakobe Dean",
+     "pos": "LB",
+     "nfl": "LV",
+     "at": 1793870181742,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12526",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "nfl": "CAR",
+     "at": 1793899448746,
+     "kind": "free_agent"
+    },
+    {
+     "id": "421",
+     "name": "Matthew Stafford",
+     "pos": "QB",
+     "nfl": "LAR",
+     "at": 1793981820349,
+     "kind": "free_agent"
+    }
+   ],
+   "allanwithtwols": [
+    {
+     "id": "4034",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "nfl": "SF",
+     "at": 1793743096002,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11632",
+     "name": "Malik Nabers",
+     "pos": "WR",
+     "nfl": "NYG",
+     "at": 1793743117328,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8183",
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "nfl": "SF",
+     "at": 1793815970365,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8144",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "nfl": "NO",
+     "at": 1793816001641,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2617",
+     "name": "Alex Singleton",
+     "pos": "LB",
+     "nfl": "DEN",
+     "at": 1793816027252,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9224",
+     "name": "Chase Brown",
+     "pos": "RB",
+     "nfl": "CIN",
+     "at": 1793906996763,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11566",
+     "name": "Jayden Daniels",
+     "pos": "QB",
+     "nfl": "WAS",
+     "at": 1793915702533,
+     "kind": "free_agent"
+    }
+   ],
+   "Nate_": [
+    {
+     "id": "6786",
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1793808553482,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8150",
+     "name": "Kyren Williams",
+     "pos": "RB",
+     "nfl": "LAR",
+     "at": 1793808565496,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5850",
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "nfl": "GB",
+     "at": 1793808569274,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3294",
+     "name": "Dak Prescott",
+     "pos": "QB",
+     "nfl": "DAL",
+     "at": 1793871516984,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7672",
+     "name": "Ernest Jones IV",
+     "pos": "LB",
+     "nfl": "SEA",
+     "at": 1793875629675,
+     "kind": "free_agent"
+    }
+   ],
+   "Oriain": [
+    {
+     "id": "6770",
+     "name": "Joe Burrow",
+     "pos": "QB",
+     "nfl": "CIN",
+     "at": 1793901242590,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7547",
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "nfl": "DET",
+     "at": 1793901250267,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8148",
+     "name": "Jameson Williams",
+     "pos": "WR",
+     "nfl": "DET",
+     "at": 1793901255465,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12501",
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "nfl": "GB",
+     "at": 1793901260907,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8289",
+     "name": "Aidan Hutchinson",
+     "pos": "DL",
+     "nfl": "DET",
+     "at": 1793901275596,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8131",
+     "name": "Isaiah Likely",
+     "pos": "TE",
+     "nfl": "NYG",
+     "at": 1793901280175,
+     "kind": "free_agent"
+    }
+   ],
+   "p0nyboy1": [
+    {
+     "id": "7564",
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1793786332551,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11604",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "nfl": "LV",
+     "at": 1793786340799,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12519",
+     "name": "Luther Burden III",
+     "pos": "WR",
+     "nfl": "CHI",
+     "at": 1793805738855,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7523",
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "nfl": "JAX",
+     "at": 1793826626905,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13453",
+     "name": "Jacob Rodriguez",
+     "pos": "LB",
+     "nfl": "MIA",
+     "at": 1793883300854,
+     "kind": "free_agent"
+    },
+    {
+     "id": "24",
+     "name": "Matt Ryan",
+     "pos": "QB",
+     "nfl": null,
+     "carried": true
+    }
+   ],
+   "Rateus": [
+    {
+     "id": "9509",
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "nfl": "ATL",
+     "at": 1793722263501,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6801",
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1793781164291,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8112",
+     "name": "Drake London",
+     "pos": "WR",
+     "nfl": "ATL",
+     "at": 1793790699994,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4046",
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "nfl": "KC",
+     "at": 1793828932057,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12617",
+     "name": "Demetrius Knight Jr.",
+     "pos": "LB",
+     "nfl": "CIN",
+     "at": 1793868388311,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4217",
+     "name": "George Kittle",
+     "pos": "TE",
+     "nfl": "SF",
+     "at": 1793900896887,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13345",
+     "name": "Jonah Coleman",
+     "pos": "RB",
+     "nfl": "DEN",
+     "at": 1793902662966,
+     "kind": "free_agent"
+    }
+   ],
+   "dontbeamelt": [
+    {
+     "id": "4984",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "nfl": "BUF",
+     "at": 1793913960928,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8130",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "nfl": "ARI",
+     "at": 1793913966428,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9487",
+     "name": "Parker Washington",
+     "pos": "WR",
+     "nfl": "JAX",
+     "at": 1793913971789,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7594",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "nfl": "CAR",
+     "at": 1793913976553,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6949",
+     "name": "Jordyn Brooks",
+     "pos": "LB",
+     "nfl": "MIA",
+     "at": 1793913992619,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12530",
+     "name": "Travis Hunter",
+     "pos": "DB",
+     "nfl": "JAX",
+     "at": 1793914036109,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12527",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "nfl": "LV",
+     "at": 1793914046612,
+     "kind": "free_agent"
+    }
+   ],
+   "CleanElvis": [
+    {
+     "id": "8151",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "nfl": "KC",
+     "at": 1793829693108,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7588",
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "nfl": "DAL",
+     "at": 1793829706050,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12490",
+     "name": "Bhayshul Tuten",
+     "pos": "RB",
+     "nfl": "JAX",
+     "at": 1793829719388,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11564",
+     "name": "Drake Maye",
+     "pos": "QB",
+     "nfl": "NE",
+     "at": 1793829752225,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6217",
+     "name": "Blake Cashman",
+     "pos": "LB",
+     "nfl": "MIN",
+     "at": 1793882787685,
+     "kind": "free_agent"
+    }
+   ],
+   "FirstOverall": [
+    {
+     "id": "9221",
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "nfl": "DET",
+     "at": 1793867137318,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6813",
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "nfl": "IND",
+     "at": 1793867143254,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6790",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "nfl": "CHI",
+     "at": 1793867149629,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6804",
+     "name": "Jordan Love",
+     "pos": "QB",
+     "nfl": "GB",
+     "at": 1793867156394,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13377",
+     "name": "Arvell Reese",
+     "pos": "LB",
+     "nfl": "NYG",
+     "at": 1793867171433,
+     "kind": "free_agent"
+    }
+   ]
+  }
+ },
+ "10": {
+  "src": "rebuilt from adds",
+  "order": {},
+  "notes": [],
+  "teams": {
+   "Haz": [
+    {
+     "id": "9509",
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "nfl": "ATL",
+     "at": 1794392297850,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11632",
+     "name": "Malik Nabers",
+     "pos": "WR",
+     "nfl": "NYG",
+     "at": 1794432582555,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6770",
+     "name": "Joe Burrow",
+     "pos": "QB",
+     "nfl": "CIN",
+     "at": 1794432593204,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12527",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "nfl": "LV",
+     "at": 1794497984126,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3973",
+     "name": "Myles Garrett",
+     "pos": "DE",
+     "nfl": "LAR",
+     "at": 1794497993469,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8146",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "nfl": "NYJ",
+     "at": 1794566008543,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12518",
+     "name": "Tyler Warren",
+     "pos": "TE",
+     "nfl": "IND",
+     "at": 1794566016873,
+     "kind": "free_agent"
+    }
+   ],
+   "GregKett": [
+    {
+     "id": "6794",
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "nfl": "MIN",
+     "at": 1794397480945,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4984",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "nfl": "BUF",
+     "at": 1794406621250,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8150",
+     "name": "Kyren Williams",
+     "pos": "RB",
+     "nfl": "LAR",
+     "at": 1794435208381,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8112",
+     "name": "Drake London",
+     "pos": "WR",
+     "nfl": "ATL",
+     "at": 1794435443901,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8267",
+     "name": "Nakobe Dean",
+     "pos": "LB",
+     "nfl": "LV",
+     "at": 1794498310787,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9997",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "nfl": "BAL",
+     "at": 1794500073554,
+     "kind": "free_agent"
+    }
+   ],
+   "allanwithtwols": [
+    {
+     "id": "9488",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "nfl": "SEA",
+     "at": 1794491854568,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11564",
+     "name": "Drake Maye",
+     "pos": "QB",
+     "nfl": "NE",
+     "at": 1794491858970,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6801",
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1794491866027,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13377",
+     "name": "Arvell Reese",
+     "pos": "LB",
+     "nfl": "NYG",
+     "at": 1794491886973,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12501",
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "nfl": "GB",
+     "at": 1794491900555,
+     "kind": "free_agent"
+    }
+   ],
+   "Nate_": [
+    {
+     "id": "4034",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "nfl": "SF",
+     "at": 1794392115589,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6813",
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "nfl": "IND",
+     "at": 1794432432948,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5864",
+     "name": "Byron Murphy Jr.",
+     "pos": "CB",
+     "nfl": "MIN",
+     "at": 1794492868871,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8183",
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "nfl": "SF",
+     "at": 1794492880665,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8148",
+     "name": "Jameson Williams",
+     "pos": "WR",
+     "nfl": "DET",
+     "at": 1794492904246,
+     "kind": "free_agent"
+    }
+   ],
+   "Oriain": [
+    {
+     "id": "7547",
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "nfl": "DET",
+     "at": 1794496952357,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8144",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "nfl": "NO",
+     "at": 1794496967790,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3163",
+     "name": "Jared Goff",
+     "pos": "QB",
+     "nfl": "DET",
+     "at": 1794496984582,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9501",
+     "name": "DeMario Douglas",
+     "pos": "WR",
+     "nfl": "NE",
+     "at": 1794497028271,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7672",
+     "name": "Ernest Jones IV",
+     "pos": "LB",
+     "nfl": "SEA",
+     "at": 1794528872792,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13286",
+     "name": "Jadarian Price",
+     "pos": "RB",
+     "nfl": "SEA",
+     "at": 1794528882620,
+     "kind": "free_agent"
+    }
+   ],
+   "p0nyboy1": [
+    {
+     "id": "3294",
+     "name": "Dak Prescott",
+     "pos": "QB",
+     "nfl": "DAL",
+     "at": 1794435455258,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6786",
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1794435461849,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3198",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "nfl": "BAL",
+     "at": 1794435473123,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7569",
+     "name": "Nico Collins",
+     "pos": "WR",
+     "nfl": "HOU",
+     "at": 1794435479877,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4070",
+     "name": "T.J. Watt",
+     "pos": "LB",
+     "nfl": "PIT",
+     "at": 1794528147506,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12517",
+     "name": "Colston Loveland",
+     "pos": "TE",
+     "nfl": "CHI",
+     "at": 1794564947069,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3170",
+     "name": "Paxton Lynch",
+     "pos": "QB",
+     "nfl": null,
+     "at": 1794564955395,
+     "kind": "free_agent"
+    }
+   ],
+   "Rateus": [
+    {
+     "id": "8151",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "nfl": "KC",
+     "at": 1794391186981,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8228",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "nfl": "PIT",
+     "at": 1794427350809,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7588",
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "nfl": "DAL",
+     "at": 1794433107479,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9228",
+     "name": "Bryce Young",
+     "pos": "QB",
+     "nfl": "CAR",
+     "at": 1794478556569,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5041",
+     "name": "Fred Warner",
+     "pos": "LB",
+     "nfl": "SF",
+     "at": 1794492831680,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4217",
+     "name": "George Kittle",
+     "pos": "TE",
+     "nfl": "SF",
+     "at": 1794501038726,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7648",
+     "name": "Nick Bolton",
+     "pos": "LB",
+     "nfl": "KC",
+     "at": 1794560972156,
+     "kind": "free_agent"
+    }
+   ],
+   "dontbeamelt": [
+    {
+     "id": "9221",
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "nfl": "DET",
+     "at": 1794514161057,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11566",
+     "name": "Jayden Daniels",
+     "pos": "QB",
+     "nfl": "WAS",
+     "at": 1794514165958,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11604",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "nfl": "LV",
+     "at": 1794514174790,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8130",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "nfl": "ARI",
+     "at": 1794514178935,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13453",
+     "name": "Jacob Rodriguez",
+     "pos": "LB",
+     "nfl": "MIA",
+     "at": 1794514207820,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12481",
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "nfl": "NYG",
+     "at": 1794514257907,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5846",
+     "name": "DK Metcalf",
+     "pos": "WR",
+     "nfl": "PIT",
+     "at": 1794514268337,
+     "kind": "free_agent"
+    }
+   ],
+   "CleanElvis": [
+    {
+     "id": "7523",
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "nfl": "JAX",
+     "at": 1794435607716,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12490",
+     "name": "Bhayshul Tuten",
+     "pos": "RB",
+     "nfl": "JAX",
+     "at": 1794435615573,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8138",
+     "name": "James Cook III",
+     "pos": "RB",
+     "nfl": "BUF",
+     "at": 1794435827038,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7594",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "nfl": "CAR",
+     "at": 1794435865443,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12578",
+     "name": "Carson Schwesinger",
+     "pos": "LB",
+     "nfl": "CLE",
+     "at": 1794500021880,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6217",
+     "name": "Blake Cashman",
+     "pos": "LB",
+     "nfl": "MIN",
+     "at": 1794500031005,
+     "kind": "free_agent"
+    }
+   ],
+   "FirstOverall": [
+    {
+     "id": "7564",
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1794527666336,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8167",
+     "name": "Christian Watson",
+     "pos": "WR",
+     "nfl": "GB",
+     "at": 1794527672353,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6804",
+     "name": "Jordan Love",
+     "pos": "QB",
+     "nfl": "GB",
+     "at": 1794527679955,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12526",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "nfl": "CAR",
+     "at": 1794527686272,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6183",
+     "name": "Andrew Van Ginkel",
+     "pos": "LB",
+     "nfl": "MIN",
+     "at": 1794527696545,
+     "kind": "free_agent"
+    }
+   ]
+  }
+ },
+ "11": {
+  "src": "rebuilt from adds",
+  "order": {},
+  "notes": [],
+  "teams": {
+   "Haz": [
+    {
+     "id": "6813",
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "nfl": "IND",
+     "at": 1794942467351,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8137",
+     "name": "George Pickens",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1794995395473,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11560",
+     "name": "Caleb Williams",
+     "pos": "QB",
+     "nfl": "CHI",
+     "at": 1795008953561,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12526",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "nfl": "CAR",
+     "at": 1795037100741,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5041",
+     "name": "Fred Warner",
+     "pos": "LB",
+     "nfl": "SF",
+     "at": 1795038504662,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8155",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "nfl": "NYJ",
+     "at": 1795105580580,
+     "kind": "free_agent"
+    }
+   ],
+   "GregKett": [
+    {
+     "id": "4034",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "nfl": "SF",
+     "at": 1794919832995,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6790",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "nfl": "CHI",
+     "at": 1794998527195,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3294",
+     "name": "Dak Prescott",
+     "pos": "QB",
+     "nfl": "DAL",
+     "at": 1795000629213,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8267",
+     "name": "Nakobe Dean",
+     "pos": "LB",
+     "nfl": "LV",
+     "at": 1795037431879,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8144",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "nfl": "NO",
+     "at": 1795037460177,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11632",
+     "name": "Malik Nabers",
+     "pos": "WR",
+     "nfl": "NYG",
+     "at": 1795105116610,
+     "kind": "free_agent"
+    }
+   ],
+   "allanwithtwols": [
+    {
+     "id": "10892",
+     "name": "Will Anderson Jr.",
+     "pos": "DL",
+     "nfl": "HOU",
+     "at": 1795038100608,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6786",
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1795038116555,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9758",
+     "name": "C.J. Stroud",
+     "pos": "QB",
+     "nfl": "HOU",
+     "at": 1795038120519,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6801",
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1795038125479,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5967",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "nfl": "TEN",
+     "at": 1795038140316,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8228",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "nfl": "PIT",
+     "at": 1795126506521,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12545",
+     "name": "Tyler Shough",
+     "pos": "QB",
+     "nfl": "NO",
+     "at": 1795126513888,
+     "kind": "free_agent"
+    }
+   ],
+   "Nate_": [
+    {
+     "id": "3198",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "nfl": "BAL",
+     "at": 1794941473359,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6794",
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "nfl": "MIN",
+     "at": 1794941481928,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4046",
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "nfl": "KC",
+     "at": 1795027923257,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8146",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "nfl": "NYJ",
+     "at": 1795027932497,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13375",
+     "name": "Sonny Styles",
+     "pos": "LB",
+     "nfl": "WAS",
+     "at": 1795088371018,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9500",
+     "name": "Josh Downs",
+     "pos": "WR",
+     "nfl": "KC",
+     "at": 1795088387422,
+     "kind": "free_agent"
+    }
+   ],
+   "Oriain": [
+    {
+     "id": "7564",
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1795030379677,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6770",
+     "name": "Joe Burrow",
+     "pos": "QB",
+     "nfl": "CIN",
+     "at": 1795030389389,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9487",
+     "name": "Parker Washington",
+     "pos": "WR",
+     "nfl": "JAX",
+     "at": 1795030398303,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13363",
+     "name": "David Bailey",
+     "pos": "LB",
+     "nfl": "NYJ",
+     "at": 1795030410241,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12519",
+     "name": "Luther Burden III",
+     "pos": "WR",
+     "nfl": "CHI",
+     "at": 1795030418222,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12534",
+     "name": "Kyle Monangai",
+     "pos": "RB",
+     "nfl": "CHI",
+     "at": 1795121754467,
+     "kind": "free_agent"
+    }
+   ],
+   "p0nyboy1": [
+    {
+     "id": "4984",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "nfl": "BUF",
+     "at": 1795085360562,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7569",
+     "name": "Nico Collins",
+     "pos": "WR",
+     "nfl": "HOU",
+     "at": 1795085367387,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8130",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "nfl": "ARI",
+     "at": 1795085375164,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2617",
+     "name": "Alex Singleton",
+     "pos": "LB",
+     "nfl": "DEN",
+     "at": 1795085381480,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7526",
+     "name": "Jaylen Waddle",
+     "pos": "WR",
+     "nfl": "DEN",
+     "at": 1795085387390,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4983",
+     "name": "DJ Moore",
+     "pos": "WR",
+     "nfl": "BUF",
+     "at": 1795176686555,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2549",
+     "name": "Trevor Siemian",
+     "pos": "QB",
+     "nfl": null,
+     "at": 1795176694235,
+     "kind": "free_agent"
+    }
+   ],
+   "Rateus": [
+    {
+     "id": "9221",
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "nfl": "DET",
+     "at": 1794921528644,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11584",
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "nfl": "TB",
+     "at": 1795000331199,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13345",
+     "name": "Jonah Coleman",
+     "pos": "RB",
+     "nfl": "DEN",
+     "at": 1795000336085,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11566",
+     "name": "Jayden Daniels",
+     "pos": "QB",
+     "nfl": "WAS",
+     "at": 1795029488170,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5332",
+     "name": "Foyesade Oluokun",
+     "pos": "LB",
+     "nfl": "JAX",
+     "at": 1795029496418,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12617",
+     "name": "Demetrius Knight Jr.",
+     "pos": "LB",
+     "nfl": "CIN",
+     "at": 1795107073358,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8131",
+     "name": "Isaiah Likely",
+     "pos": "TE",
+     "nfl": "NYG",
+     "at": 1795107094591,
+     "kind": "free_agent"
+    }
+   ],
+   "dontbeamelt": [
+    {
+     "id": "7547",
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "nfl": "DET",
+     "at": 1795121588022,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11604",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "nfl": "LV",
+     "at": 1795121593679,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12481",
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "nfl": "NYG",
+     "at": 1795121597225,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12530",
+     "name": "Travis Hunter",
+     "pos": "DB",
+     "nfl": "JAX",
+     "at": 1795121604954,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11563",
+     "name": "Bo Nix",
+     "pos": "QB",
+     "nfl": "DEN",
+     "at": 1795283073656,
+     "kind": "free_agent"
+    },
+    {
+     "id": "10229",
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "nfl": "KC",
+     "at": 1795283118814,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7648",
+     "name": "Nick Bolton",
+     "pos": "LB",
+     "nfl": "KC",
+     "at": 1795283128815,
+     "kind": "free_agent"
+    }
+   ],
+   "CleanElvis": [
+    {
+     "id": "7588",
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "nfl": "DAL",
+     "at": 1794939693985,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7594",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "nfl": "CAR",
+     "at": 1794939700363,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12490",
+     "name": "Bhayshul Tuten",
+     "pos": "RB",
+     "nfl": "JAX",
+     "at": 1795036350743,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7523",
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "nfl": "JAX",
+     "at": 1795036357615,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13377",
+     "name": "Arvell Reese",
+     "pos": "LB",
+     "nfl": "NYG",
+     "at": 1795086697605,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9997",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "nfl": "BAL",
+     "at": 1795087103444,
+     "kind": "free_agent"
+    }
+   ],
+   "FirstOverall": [
+    {
+     "id": "8138",
+     "name": "James Cook III",
+     "pos": "RB",
+     "nfl": "BUF",
+     "at": 1795030265724,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8151",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "nfl": "KC",
+     "at": 1795030271506,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13337",
+     "name": "Emmett Johnson",
+     "pos": "RB",
+     "nfl": "KC",
+     "at": 1795030277748,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9224",
+     "name": "Chase Brown",
+     "pos": "RB",
+     "nfl": "CIN",
+     "at": 1795030285749,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3163",
+     "name": "Jared Goff",
+     "pos": "QB",
+     "nfl": "DET",
+     "at": 1795121813835,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4070",
+     "name": "T.J. Watt",
+     "pos": "LB",
+     "nfl": "PIT",
+     "at": 1795121821226,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2078",
+     "name": "Odell Beckham Jr.",
+     "pos": "WR",
+     "nfl": "MIN",
+     "at": 1795121864218,
+     "kind": "free_agent"
+    }
+   ]
+  }
+ },
+ "12": {
+  "src": "rebuilt from adds",
+  "order": {},
+  "notes": [
+   "FirstOverall: Tyler Shough came in for Brock Purdy, so Brock Purdy is counted as the pick",
+   "dontbeamelt: Travis Hunter added then removed within minutes, ignored"
+  ],
+  "teams": {
+   "Haz": [
+    {
+     "id": "9509",
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "nfl": "ATL",
+     "at": 1795546437181,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4984",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "nfl": "BUF",
+     "at": 1795594509385,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11632",
+     "name": "Malik Nabers",
+     "pos": "WR",
+     "nfl": "NYG",
+     "at": 1795624237989,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8112",
+     "name": "Drake London",
+     "pos": "WR",
+     "nfl": "ATL",
+     "at": 1795651293986,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12578",
+     "name": "Carson Schwesinger",
+     "pos": "LB",
+     "nfl": "CLE",
+     "at": 1795697380908,
+     "kind": "free_agent"
+    }
+   ],
+   "GregKett": [
+    {
+     "id": "6794",
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "nfl": "MIN",
+     "at": 1795550425295,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7588",
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "nfl": "DAL",
+     "at": 1795554019405,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11604",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "nfl": "LV",
+     "at": 1795634710996,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11566",
+     "name": "Jayden Daniels",
+     "pos": "QB",
+     "nfl": "WAS",
+     "at": 1795648875939,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13377",
+     "name": "Arvell Reese",
+     "pos": "LB",
+     "nfl": "NYG",
+     "at": 1795715877051,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6813",
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "nfl": "IND",
+     "at": 1795716614089,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13375",
+     "name": "Sonny Styles",
+     "pos": "LB",
+     "nfl": "WAS",
+     "at": 1795795670137,
+     "kind": "free_agent"
+    }
+   ],
+   "allanwithtwols": [
+    {
+     "id": "9487",
+     "name": "Parker Washington",
+     "pos": "WR",
+     "nfl": "JAX",
+     "at": 1795602228490,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8138",
+     "name": "James Cook III",
+     "pos": "RB",
+     "nfl": "BUF",
+     "at": 1795602239463,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7523",
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "nfl": "JAX",
+     "at": 1795645988936,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2617",
+     "name": "Alex Singleton",
+     "pos": "LB",
+     "nfl": "DEN",
+     "at": 1795698799809,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12527",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "nfl": "LV",
+     "at": 1795750634328,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9997",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "nfl": "BAL",
+     "at": 1795750643059,
+     "kind": "free_agent"
+    }
+   ],
+   "Nate_": [
+    {
+     "id": "6786",
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1795548300004,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7569",
+     "name": "Nico Collins",
+     "pos": "WR",
+     "nfl": "HOU",
+     "at": 1795594294170,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11560",
+     "name": "Caleb Williams",
+     "pos": "QB",
+     "nfl": "CHI",
+     "at": 1795683321658,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3198",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "nfl": "BAL",
+     "at": 1795683329695,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5041",
+     "name": "Fred Warner",
+     "pos": "LB",
+     "nfl": "SF",
+     "at": 1795693312368,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12490",
+     "name": "Bhayshul Tuten",
+     "pos": "RB",
+     "nfl": "JAX",
+     "at": 1795718249646,
+     "kind": "free_agent"
+    }
+   ],
+   "Oriain": [
+    {
+     "id": "7547",
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "nfl": "DET",
+     "at": 1795626389740,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8137",
+     "name": "George Pickens",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1795626396521,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9758",
+     "name": "C.J. Stroud",
+     "pos": "QB",
+     "nfl": "HOU",
+     "at": 1795626405250,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13301",
+     "name": "Antonio Williams",
+     "pos": "WR",
+     "nfl": "WAS",
+     "at": 1795655186763,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7648",
+     "name": "Nick Bolton",
+     "pos": "LB",
+     "nfl": "KC",
+     "at": 1795714696621,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12533",
+     "name": "Jacory Croskey-Merritt",
+     "pos": "RB",
+     "nfl": "WAS",
+     "at": 1795790146118,
+     "kind": "free_agent"
+    }
+   ],
+   "p0nyboy1": [
+    {
+     "id": "9488",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "nfl": "SEA",
+     "at": 1795545016043,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8150",
+     "name": "Kyren Williams",
+     "pos": "RB",
+     "nfl": "LAR",
+     "at": 1795610858903,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8130",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "nfl": "ARI",
+     "at": 1795610865276,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11563",
+     "name": "Bo Nix",
+     "pos": "QB",
+     "nfl": "DEN",
+     "at": 1795661275244,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8267",
+     "name": "Nakobe Dean",
+     "pos": "LB",
+     "nfl": "LV",
+     "at": 1795712096511,
+     "kind": "free_agent"
+    }
+   ],
+   "Rateus": [
+    {
+     "id": "11584",
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "nfl": "TB",
+     "at": 1795552581224,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12481",
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "nfl": "NYG",
+     "at": 1795552590895,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8144",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "nfl": "NO",
+     "at": 1795647041842,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3294",
+     "name": "Dak Prescott",
+     "pos": "QB",
+     "nfl": "DAL",
+     "at": 1795647132728,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5332",
+     "name": "Foyesade Oluokun",
+     "pos": "LB",
+     "nfl": "JAX",
+     "at": 1795719185637,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6217",
+     "name": "Blake Cashman",
+     "pos": "LB",
+     "nfl": "MIN",
+     "at": 1795719349459,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8146",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "nfl": "NYJ",
+     "at": 1795797619270,
+     "kind": "free_agent"
+    }
+   ],
+   "dontbeamelt": [
+    {
+     "id": "9221",
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "nfl": "DET",
+     "at": 1795712182795,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6801",
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1795712195592,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9224",
+     "name": "Chase Brown",
+     "pos": "RB",
+     "nfl": "CIN",
+     "at": 1795712299822,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4046",
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "nfl": "KC",
+     "at": 1795712318987,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13453",
+     "name": "Jacob Rodriguez",
+     "pos": "LB",
+     "nfl": "MIA",
+     "at": 1795712364786,
+     "kind": "free_agent"
+    },
+    {
+     "id": "10219",
+     "name": "Chris Rodriguez Jr.",
+     "pos": "RB",
+     "nfl": "JAX",
+     "at": 1795975104965,
+     "kind": "commissioner"
+    }
+   ],
+   "CleanElvis": [
+    {
+     "id": "4034",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "nfl": "SF",
+     "at": 1795561535872,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13345",
+     "name": "Jonah Coleman",
+     "pos": "RB",
+     "nfl": "DEN",
+     "at": 1795622561784,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6770",
+     "name": "Joe Burrow",
+     "pos": "QB",
+     "nfl": "CIN",
+     "at": 1795622570760,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7594",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "nfl": "CAR",
+     "at": 1795683010451,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6949",
+     "name": "Jordyn Brooks",
+     "pos": "LB",
+     "nfl": "MIA",
+     "at": 1795693397142,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8148",
+     "name": "Jameson Williams",
+     "pos": "WR",
+     "nfl": "DET",
+     "at": 1795790117714,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4381",
+     "name": "Taysom Hill",
+     "pos": "TE",
+     "nfl": null,
+     "at": 1795790124706,
+     "kind": "free_agent"
+    }
+   ],
+   "FirstOverall": [
+    {
+     "id": "7564",
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1795636388844,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8151",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "nfl": "KC",
+     "at": 1795636396067,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13337",
+     "name": "Emmett Johnson",
+     "pos": "RB",
+     "nfl": "KC",
+     "at": 1795636402385,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8155",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "nfl": "NYJ",
+     "at": 1795655923586,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8183",
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "nfl": "SF",
+     "at": 1795940296786,
+     "kind": "free_agent"
+    },
+    {
+     "id": "10892",
+     "name": "Will Anderson Jr.",
+     "pos": "DL",
+     "nfl": "HOU",
+     "at": 1795940303556,
+     "kind": "free_agent"
+    },
+    {
+     "id": "96",
+     "name": "Aaron Rodgers",
+     "pos": "QB",
+     "nfl": null,
+     "at": 1795940309859,
+     "kind": "free_agent"
+    }
+   ]
+  }
+ },
+ "13": {
+  "src": "rebuilt from adds",
+  "order": {},
+  "notes": [
+   "Haz: Kahzin Daniels added then removed within minutes, ignored"
+  ],
+  "teams": {
+   "Haz": [
+    {
+     "id": "9509",
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "nfl": "ATL",
+     "at": 1796133686857,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6786",
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "nfl": "DAL",
+     "at": 1796140548171,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6770",
+     "name": "Joe Burrow",
+     "pos": "QB",
+     "nfl": "CIN",
+     "at": 1796165200114,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13482",
+     "name": "Kendal Daniels",
+     "pos": "LB",
+     "nfl": "ATL",
+     "at": 1796233971143,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9753",
+     "name": "Zach Charbonnet",
+     "pos": "RB",
+     "nfl": "SEA",
+     "at": 1796239442228,
+     "kind": "free_agent"
+    }
+   ],
+   "GregKett": [
+    {
+     "id": "9488",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "nfl": "SEA",
+     "at": 1796134228173,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8130",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "nfl": "ARI",
+     "at": 1796142227844,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7569",
+     "name": "Nico Collins",
+     "pos": "WR",
+     "nfl": "HOU",
+     "at": 1796156878300,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11566",
+     "name": "Jayden Daniels",
+     "pos": "QB",
+     "nfl": "WAS",
+     "at": 1796237657057,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7672",
+     "name": "Ernest Jones IV",
+     "pos": "LB",
+     "nfl": "SEA",
+     "at": 1796237890200,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6801",
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1796345278875,
+     "kind": "free_agent"
+    }
+   ],
+   "allanwithtwols": [
+    {
+     "id": "11584",
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "nfl": "TB",
+     "at": 1796165112482,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8112",
+     "name": "Drake London",
+     "pos": "WR",
+     "nfl": "ATL",
+     "at": 1796165119303,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7594",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "nfl": "CAR",
+     "at": 1796165137801,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12578",
+     "name": "Carson Schwesinger",
+     "pos": "LB",
+     "nfl": "CLE",
+     "at": 1796233285892,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6804",
+     "name": "Jordan Love",
+     "pos": "QB",
+     "nfl": "GB",
+     "at": 1796288323462,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8167",
+     "name": "Christian Watson",
+     "pos": "WR",
+     "nfl": "GB",
+     "at": 1796337419033,
+     "kind": "free_agent"
+    }
+   ],
+   "Nate_": [
+    {
+     "id": "7547",
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "nfl": "DET",
+     "at": 1796203243797,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11632",
+     "name": "Malik Nabers",
+     "pos": "WR",
+     "nfl": "NYG",
+     "at": 1796203249977,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8148",
+     "name": "Jameson Williams",
+     "pos": "WR",
+     "nfl": "DET",
+     "at": 1796203255214,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13377",
+     "name": "Arvell Reese",
+     "pos": "LB",
+     "nfl": "NYG",
+     "at": 1796237868319,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3294",
+     "name": "Dak Prescott",
+     "pos": "QB",
+     "nfl": "DAL",
+     "at": 1796237880735,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2449",
+     "name": "Stefon Diggs",
+     "pos": "WR",
+     "nfl": "WAS",
+     "at": 1796311065854,
+     "kind": "free_agent"
+    }
+   ],
+   "Oriain": [
+    {
+     "id": "11557",
+     "name": "Joe Milton",
+     "pos": "QB",
+     "nfl": "PHI",
+     "at": 1796219430225,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4034",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "nfl": "SF",
+     "at": 1796219435750,
+     "kind": "free_agent"
+    },
+    {
+     "id": "8144",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "nfl": "NO",
+     "at": 1796219441550,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11586",
+     "name": "Blake Corum",
+     "pos": "RB",
+     "nfl": "LAR",
+     "at": 1796219450492,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7648",
+     "name": "Nick Bolton",
+     "pos": "LB",
+     "nfl": "KC",
+     "at": 1796322812321,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11620",
+     "name": "Rome Odunze",
+     "pos": "WR",
+     "nfl": "CHI",
+     "at": 1796322820852,
+     "kind": "free_agent"
+    }
+   ],
+   "p0nyboy1": [
+    {
+     "id": "8151",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "nfl": "KC",
+     "at": 1796134759361,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12526",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "nfl": "CAR",
+     "at": 1796170313866,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7611",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "nfl": "NE",
+     "at": 1796170325893,
+     "kind": "free_agent"
+    },
+    {
+     "id": "2617",
+     "name": "Alex Singleton",
+     "pos": "LB",
+     "nfl": "DEN",
+     "at": 1796233188769,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7523",
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "nfl": "JAX",
+     "at": 1796242107578,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12492",
+     "name": "Pat Bryant",
+     "pos": "WR",
+     "nfl": "DEN",
+     "at": 1796323127252,
+     "kind": "free_agent"
+    },
+    {
+     "id": "24",
+     "name": "Matt Ryan",
+     "pos": "QB",
+     "nfl": null,
+     "at": 1796323135691,
+     "kind": "free_agent"
+    }
+   ],
+   "Rateus": [
+    {
+     "id": "8138",
+     "name": "James Cook III",
+     "pos": "RB",
+     "nfl": "BUF",
+     "at": 1796134725598,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6794",
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "nfl": "MIN",
+     "at": 1796136635625,
+     "kind": "free_agent"
+    },
+    {
+     "id": "12519",
+     "name": "Luther Burden III",
+     "pos": "WR",
+     "nfl": "CHI",
+     "at": 1796203927654,
+     "kind": "free_agent"
+    },
+    {
+     "id": "3163",
+     "name": "Jared Goff",
+     "pos": "QB",
+     "nfl": "DET",
+     "at": 1796219101835,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13279",
+     "name": "Carnell Tate",
+     "pos": "WR",
+     "nfl": "TEN",
+     "at": 1796253201233,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5332",
+     "name": "Foyesade Oluokun",
+     "pos": "LB",
+     "nfl": "JAX",
+     "at": 1796295652944,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13375",
+     "name": "Sonny Styles",
+     "pos": "LB",
+     "nfl": "WAS",
+     "at": 1796323499464,
+     "kind": "free_agent"
+    }
+   ],
+   "dontbeamelt": [
+    {
+     "id": "4984",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "nfl": "BUF",
+     "at": 1796326397415,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13345",
+     "name": "Jonah Coleman",
+     "pos": "RB",
+     "nfl": "DEN",
+     "at": 1796326401265,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13296",
+     "name": "Caleb Douglas",
+     "pos": "WR",
+     "nfl": "MIA",
+     "at": 1796326420791,
+     "kind": "free_agent"
+    },
+    {
+     "id": "10219",
+     "name": "Chris Rodriguez Jr.",
+     "pos": "RB",
+     "nfl": "JAX",
+     "at": 1796326432139,
+     "kind": "free_agent"
+    },
+    {
+     "id": "13453",
+     "name": "Jacob Rodriguez",
+     "pos": "LB",
+     "nfl": "MIA",
+     "at": 1796326435006,
+     "kind": "free_agent"
+    }
+   ],
+   "CleanElvis": [
+    {
+     "id": "7588",
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "nfl": "DAL",
+     "at": 1796323191990,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7564",
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "nfl": "CIN",
+     "at": 1796323200271,
+     "kind": "free_agent"
+    },
+    {
+     "id": "11560",
+     "name": "Caleb Williams",
+     "pos": "QB",
+     "nfl": "CHI",
+     "at": 1796323210379,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5850",
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "nfl": "GB",
+     "at": 1796323223404,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5967",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "nfl": "TEN",
+     "at": 1796323255381,
+     "kind": "free_agent"
+    },
+    {
+     "id": "5041",
+     "name": "Fred Warner",
+     "pos": "LB",
+     "nfl": "SF",
+     "at": 1796323268550,
+     "kind": "free_agent"
+    },
+    {
+     "id": "4381",
+     "name": "Taysom Hill",
+     "pos": "TE",
+     "nfl": null,
+     "at": 1796323277652,
+     "kind": "free_agent"
+    }
+   ],
+   "FirstOverall": [
+    {
+     "id": "9221",
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "nfl": "DET",
+     "at": 1796285473595,
+     "kind": "free_agent"
+    },
+    {
+     "id": "9758",
+     "name": "C.J. Stroud",
+     "pos": "QB",
+     "nfl": "HOU",
+     "at": 1796285478177,
+     "kind": "free_agent"
+    },
+    {
+     "id": "7525",
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "nfl": "PHI",
+     "at": 1796285488921,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6183",
+     "name": "Andrew Van Ginkel",
+     "pos": "LB",
+     "nfl": "MIN",
+     "at": 1796285525323,
+     "kind": "free_agent"
+    },
+    {
+     "id": "6790",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "nfl": "CHI",
+     "at": 1796285540105,
+     "kind": "free_agent"
+    }
+   ]
+  }
+ },
+ "14": {
+  "src": "Sleeper draft",
+  "order": {
+   "Rateus": 10,
+   "GregKett": 1,
+   "Nate_": 2,
+   "Oriain": 7,
+   "allanwithtwols": 8,
+   "FirstOverall": 3,
+   "Haz": 5,
+   "p0nyboy1": 9,
+   "dontbeamelt": 6,
+   "CleanElvis": 4
+  },
+  "notes": [],
+  "teams": {
+   "GregKett": [
+    {
+     "id": "9488",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "nfl": "SEA",
+     "rnd": 1,
+     "pick": 1
+    },
+    {
+     "id": "11604",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "nfl": "LV",
+     "rnd": 2,
+     "pick": 20
+    },
+    {
+     "id": "11632",
+     "name": "Malik Nabers",
+     "pos": "WR",
+     "nfl": "NYG",
+     "rnd": 3,
+     "pick": 21
+    },
+    {
+     "id": "8267",
+     "name": "Nakobe Dean",
+     "pos": "LB",
+     "nfl": "LV",
+     "rnd": 4,
+     "pick": 40
+    },
+    {
+     "id": "7523",
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "nfl": "JAX",
+     "rnd": 5,
+     "pick": 41
+    },
+    {
+     "id": "9753",
+     "name": "Zach Charbonnet",
+     "pos": "RB",
+     "nfl": "SEA",
+     "rnd": 6,
+     "pick": 60
+    },
+    {
+     "id": "559",
+     "name": "Tim Tebow",
+     "pos": "TE",
+     "nfl": null,
+     "rnd": 7,
+     "pick": 61
+    }
+   ],
+   "Nate_": [
+    {
+     "id": "8151",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "nfl": "KC",
+     "rnd": 1,
+     "pick": 2
+    },
+    {
+     "id": "7569",
+     "name": "Nico Collins",
+     "pos": "WR",
+     "nfl": "HOU",
+     "rnd": 2,
+     "pick": 19
+    },
+    {
+     "id": "6790",
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "nfl": "CHI",
+     "rnd": 3,
+     "pick": 22
+    },
+    {
+     "id": "11563",
+     "name": "Bo Nix",
+     "pos": "QB",
+     "nfl": "DEN",
+     "rnd": 4,
+     "pick": 39
+    },
+    {
+     "id": "13377",
+     "name": "Arvell Reese",
+     "pos": "LB",
+     "nfl": "NYG",
+     "rnd": 5,
+     "pick": 42
+    },
+    {
+     "id": "3198",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "nfl": "BAL",
+     "rnd": 6,
+     "pick": 59
+    },
+    {
+     "id": "333",
+     "name": "Ryan Fitzpatrick",
+     "pos": "QB",
+     "nfl": null,
+     "rnd": 7,
+     "pick": 62
+    }
+   ],
+   "FirstOverall": [
+    {
+     "id": "4034",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "nfl": "SF",
+     "rnd": 1,
+     "pick": 3
+    },
+    {
+     "id": "4866",
+     "name": "Saquon Barkley",
+     "pos": "RB",
+     "nfl": "PHI",
+     "rnd": 2,
+     "pick": 18
+    },
+    {
+     "id": "8167",
+     "name": "Christian Watson",
+     "pos": "WR",
+     "nfl": "GB",
+     "rnd": 3,
+     "pick": 23
+    },
+    {
+     "id": "11560",
+     "name": "Caleb Williams",
+     "pos": "QB",
+     "nfl": "CHI",
+     "rnd": 4,
+     "pick": 38
+    },
+    {
+     "id": "7640",
+     "name": "Micah Parsons",
+     "pos": "LB",
+     "nfl": "GB",
+     "rnd": 5,
+     "pick": 43
+    },
+    {
+     "id": "7543",
+     "name": "Travis Etienne Jr.",
+     "pos": "RB",
+     "nfl": "NO",
+     "rnd": 6,
+     "pick": 58
+    },
+    {
+     "id": "515",
+     "name": "Rob Gronkowski",
+     "pos": "TE",
+     "nfl": null,
+     "rnd": 7,
+     "pick": 63
+    }
+   ],
+   "CleanElvis": [
+    {
+     "id": "9221",
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "nfl": "DET",
+     "rnd": 1,
+     "pick": 4
+    },
+    {
+     "id": "13345",
+     "name": "Jonah Coleman",
+     "pos": "RB",
+     "nfl": "DEN",
+     "rnd": 2,
+     "pick": 17
+    },
+    {
+     "id": "11586",
+     "name": "Blake Corum",
+     "pos": "RB",
+     "nfl": "LAR",
+     "rnd": 3,
+     "pick": 24
+    },
+    {
+     "id": "6770",
+     "name": "Joe Burrow",
+     "pos": "QB",
+     "nfl": "CIN",
+     "rnd": 4,
+     "pick": 37
+    },
+    {
+     "id": "5041",
+     "name": "Fred Warner",
+     "pos": "LB",
+     "nfl": "SF",
+     "rnd": 5,
+     "pick": 44
+    },
+    {
+     "id": "5967",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "nfl": "TEN",
+     "rnd": 6,
+     "pick": 57
+    },
+    {
+     "id": "4381",
+     "name": "Taysom Hill",
+     "pos": "TE",
+     "nfl": null,
+     "rnd": 7,
+     "pick": 64
+    }
+   ],
+   "Haz": [
+    {
+     "id": "9509",
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "nfl": "ATL",
+     "rnd": 1,
+     "pick": 5
+    },
+    {
+     "id": "4984",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "nfl": "BUF",
+     "rnd": 2,
+     "pick": 16
+    },
+    {
+     "id": "12507",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "nfl": "LAC",
+     "rnd": 3,
+     "pick": 25
+    },
+    {
+     "id": "8146",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "nfl": "NYJ",
+     "rnd": 4,
+     "pick": 36
+    },
+    {
+     "id": "13482",
+     "name": "Kendal Daniels",
+     "pos": "LB",
+     "nfl": "ATL",
+     "rnd": 5,
+     "pick": 45
+    },
+    {
+     "id": "24",
+     "name": "Matt Ryan",
+     "pos": "QB",
+     "nfl": null,
+     "rnd": 6,
+     "pick": 56
+    },
+    {
+     "id": "947",
+     "name": "Julio Jones",
+     "pos": "WR",
+     "nfl": null,
+     "rnd": 7,
+     "pick": 65
+    }
+   ],
+   "dontbeamelt": [
+    {
+     "id": "6813",
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "nfl": "IND",
+     "rnd": 1,
+     "pick": 6
+    },
+    {
+     "id": "12527",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "nfl": "LV",
+     "rnd": 2,
+     "pick": 15
+    },
+    {
+     "id": "6804",
+     "name": "Jordan Love",
+     "pos": "QB",
+     "nfl": "GB",
+     "rnd": 3,
+     "pick": 26
+    },
+    {
+     "id": "12526",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "nfl": "CAR",
+     "rnd": 4,
+     "pick": 35
+    },
+    {
+     "id": "12517",
+     "name": "Colston Loveland",
+     "pos": "TE",
+     "nfl": "CHI",
+     "rnd": 5,
+     "pick": 46
+    },
+    {
+     "id": "13453",
+     "name": "Jacob Rodriguez",
+     "pos": "LB",
+     "nfl": "MIA",
+     "rnd": 6,
+     "pick": 55
+    },
+    {
+     "id": "12530",
+     "name": "Travis Hunter",
+     "pos": "DB",
+     "nfl": "JAX",
+     "rnd": 7,
+     "pick": 66
+    }
+   ],
+   "Oriain": [
+    {
+     "id": "7547",
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "nfl": "DET",
+     "rnd": 1,
+     "pick": 7
+    },
+    {
+     "id": "13279",
+     "name": "Carnell Tate",
+     "pos": "WR",
+     "nfl": "TEN",
+     "rnd": 2,
+     "pick": 14
+    },
+    {
+     "id": "8183",
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "nfl": "SF",
+     "rnd": 3,
+     "pick": 27
+    },
+    {
+     "id": "11620",
+     "name": "Rome Odunze",
+     "pos": "WR",
+     "nfl": "CHI",
+     "rnd": 4,
+     "pick": 34
+    },
+    {
+     "id": "7648",
+     "name": "Nick Bolton",
+     "pos": "LB",
+     "nfl": "KC",
+     "rnd": 5,
+     "pick": 47
+    },
+    {
+     "id": "13298",
+     "name": "KC Concepcion Jr.",
+     "pos": "WR",
+     "nfl": "CLE",
+     "rnd": 6,
+     "pick": 54
+    },
+    {
+     "id": "9226",
+     "name": "De'Von Achane",
+     "pos": "RB",
+     "nfl": "MIA",
+     "rnd": 7,
+     "pick": 67
+    }
+   ],
+   "allanwithtwols": [
+    {
+     "id": "6794",
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "nfl": "MIN",
+     "rnd": 1,
+     "pick": 8
+    },
+    {
+     "id": "7594",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "nfl": "CAR",
+     "rnd": 2,
+     "pick": 13
+    },
+    {
+     "id": "3163",
+     "name": "Jared Goff",
+     "pos": "QB",
+     "nfl": "DET",
+     "rnd": 3,
+     "pick": 28
+    },
+    {
+     "id": "7525",
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "nfl": "PHI",
+     "rnd": 4,
+     "pick": 33
+    },
+    {
+     "id": "12501",
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "nfl": "GB",
+     "rnd": 5,
+     "pick": 48
+    },
+    {
+     "id": "6125",
+     "name": "Jeffery Simmons",
+     "pos": "DT",
+     "nfl": "CHI",
+     "rnd": 6,
+     "pick": 53
+    },
+    {
+     "id": "5850",
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "nfl": "GB",
+     "rnd": 7,
+     "pick": 68
+    }
+   ],
+   "p0nyboy1": [
+    {
+     "id": "8112",
+     "name": "Drake London",
+     "pos": "WR",
+     "nfl": "ATL",
+     "rnd": 1,
+     "pick": 9
+    },
+    {
+     "id": "7564",
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "nfl": "CIN",
+     "rnd": 2,
+     "pick": 12
+    },
+    {
+     "id": "8130",
+     "name": "Trey McBride",
+     "pos": "TE",
+     "nfl": "ARI",
+     "rnd": 3,
+     "pick": 29
+    },
+    {
+     "id": "2617",
+     "name": "Alex Singleton",
+     "pos": "LB",
+     "nfl": "DEN",
+     "rnd": 4,
+     "pick": 32
+    },
+    {
+     "id": "8144",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "nfl": "NO",
+     "rnd": 5,
+     "pick": 49
+    },
+    {
+     "id": "4046",
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "nfl": "KC",
+     "rnd": 6,
+     "pick": 52
+    },
+    {
+     "id": "167",
+     "name": "Tom Brady",
+     "pos": "QB",
+     "nfl": null,
+     "rnd": 7,
+     "pick": 69
+    }
+   ],
+   "Rateus": [
+    {
+     "id": "8138",
+     "name": "James Cook III",
+     "pos": "RB",
+     "nfl": "BUF",
+     "rnd": 1,
+     "pick": 10
+    },
+    {
+     "id": "11584",
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "nfl": "TB",
+     "rnd": 2,
+     "pick": 11
+    },
+    {
+     "id": "9758",
+     "name": "C.J. Stroud",
+     "pos": "QB",
+     "nfl": "HOU",
+     "rnd": 3,
+     "pick": 30
+    },
+    {
+     "id": "9997",
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "nfl": "BAL",
+     "rnd": 4,
+     "pick": 31
+    },
+    {
+     "id": "4960",
+     "name": "Roquan Smith",
+     "pos": "LB",
+     "nfl": "BAL",
+     "rnd": 5,
+     "pick": 50
+    },
+    {
+     "id": "12519",
+     "name": "Luther Burden III",
+     "pos": "WR",
+     "nfl": "CHI",
+     "rnd": 6,
+     "pick": 51
+    },
+    {
+     "id": "5332",
+     "name": "Foyesade Oluokun",
+     "pos": "LB",
+     "nfl": "JAX",
+     "rnd": 7,
+     "pick": 70
+    }
+   ]
+  }
+ }
+}

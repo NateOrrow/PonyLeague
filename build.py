@@ -594,6 +594,14 @@ def build(W):
     os.makedirs(OUT, exist_ok=True)
     tpl = open(f"{HERE}/template.html").read()
     html = tpl.replace("/*DATA*/null", json.dumps(data).replace("</", "<\\/")).replace("{{WEEK}}", str(W))
+    if "/draft/" in (copy.get("draft_url") or ""):
+        # Sleeper deletes drafts around week 12: keep a copy of next week's draft in history/ now
+        try:
+            import drafts
+            users_ = {u["user_id"]: u["display_name"] for u in load("users")}
+            drafts.from_draft(copy["draft_url"].rstrip("/").split("/")[-1], users_)
+        except Exception as e:
+            print("WARNING: could not save the draft from", copy["draft_url"], e)
     title = copy.get("headline") or f"Week {W}"
     desc = copy.get("dek") or f"PonyLeague week {W}: results, both championships and next week's draft."
     esc = lambda x: x.replace("&", "&amp;").replace('"', "&quot;").replace("<", "&lt;")

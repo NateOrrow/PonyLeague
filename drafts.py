@@ -9,7 +9,22 @@ import json, os, sys, urllib.request
 import build
 
 L = build.LEAGUE
-DRAFT_LINKS = {1: "1389388000403685377", 14: "1435963730587324416"}   # week -> Sleeper draft id
+DRAFT_LINKS = {1: "1389388000403685377"}   # week 1 is the league's own draft; later weeks come from copy/week-(N-1).json draft_url
+JOKE = {"Taysom Hill"}   # banter picks that still have an NFL team; anyone without a team counts too
+
+
+def draft_links():
+    links = dict(DRAFT_LINKS)
+    for f in os.listdir(f"{build.HERE}/copy"):
+        if f.startswith("week-") and f.endswith(".json"):
+            url = json.load(open(f"{build.HERE}/copy/{f}")).get("draft_url") or ""
+            if "/draft/" in url:
+                links[int(f[5:-5]) + 1] = url.rstrip("/").split("/")[-1]
+    return links
+
+
+def is_joke(p):
+    return not p.get("nfl") or p["name"] in JOKE
 P = None
 
 
@@ -30,7 +45,7 @@ def who(pid):
 
 
 def tx(w):
-    path = f"{build.DATA}/tx/{w}.json"
+    path = f"{build.HERE}/history/tx-2026/{w}.json"
     if not os.path.exists(path):
         os.makedirs(os.path.dirname(path), exist_ok=True)
         json.dump(build.get(f"/league/{L}/transactions/{w}"), open(path, "w"))
@@ -38,9 +53,13 @@ def tx(w):
 
 
 def from_draft(did, users):
-    path = f"{build.DATA}/draft_{did}.json"
+    """A Sleeper draft. Sleeper deletes old drafts around week 12, so each one is kept in history/ (committed)."""
+    path = f"{build.HERE}/history/sleeper-draft-{did}.json"
     if not os.path.exists(path):
-        json.dump(dict(meta=build.get(f"/draft/{did}"), picks=build.get(f"/draft/{did}/picks")), open(path, "w"))
+        old = f"{build.DATA}/draft_{did}.json"
+        d = json.load(open(old)) if os.path.exists(old) else dict(meta=build.get(f"/draft/{did}"), picks=build.get(f"/draft/{did}/picks"))
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        json.dump(d, open(path, "w"))
     d = json.load(open(path))
     teams = {}
     for p in sorted(d["picks"], key=lambda p: p["pick_no"]):
@@ -97,17 +116,17 @@ def sheet_order():
 def all_drafts(upto):
     users = {u["user_id"]: u["display_name"] for u in build.load("users")}
     team = {r["roster_id"]: build.SHEET_NAME.get(users[r["owner_id"]], users[r["owner_id"]]) for r in build.load("rosters")}
-    out, order = {}, sheet_order()
+    out, order, links = {}, sheet_order(), draft_links()
     for w in range(1, upto + 1):
-        if w in DRAFT_LINKS:
-            teams, order, notes = from_draft(DRAFT_LINKS[w], users)
+        if w in links:
+            teams, _, notes = from_draft(links[w], users)
             src = "Sleeper draft"
         else:
             teams, _, notes = from_adds(w, team, users)
             src = "rebuilt from adds"
         o = dict(order.get(w, {}))
-        if w in DRAFT_LINKS:
-            got = from_draft(DRAFT_LINKS[w], users)[1]
+        if w in links:
+            got = from_draft(links[w], users)[1]
             for t, s in got.items():
                 if t in o and o[t] != s:
                     notes.append(f"{t}: picked {s} in Sleeper's draft, the sheet says {o[t]}")
